@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Contacto" description="Contacta al equipo de Noticias IA y NexusTechHub">
+  <article class="page">
+    <h2>Contacto</h2>
+
+    <section class="contact-info">
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p><a href="mailto:contacto@nexustechhub.com">contacto@nexustechhub.com</a></p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Ubicacion</h3>
+        <p>Ciudad Juarez, Chihuahua<br>Mexico</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Redes</h3>
+        <p>
+          <a href="https://linkedin.com/company/nexustechhub" target="_blank" rel="noopener">LinkedIn</a><br>
+          <a href="https://github.com/noedominguez73-create" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="notice">
+      <h3>Para Medios y Prensa</h3>
+      <p>
+        Si deseas citar nuestro contenido, puedes hacerlo libremente siempre que incluyas
+        atribucion a "Noticias IA" o "NexusTechHub" con enlace a la fuente original.
+      </p>
+      <p>
+        Para entrevistas o colaboraciones, escribe a: <a href="mailto:prensa@nexustechhub.com">prensa@nexustechhub.com</a>
+      </p>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .page h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--negro);
+    padding-bottom: 0.5rem;
+  }
+
+  .contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .contact-card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+  }
+
+  .contact-card h3 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gris);
+    margin-bottom: 0.75rem;
+  }
+
+  .contact-card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  .notice {
+    background: #f5f5f0;
+    padding: 2rem;
+    border-left: 4px solid var(--rojo);
+  }
+
+  .notice h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .notice p {
+    margin-bottom: 1rem;
+  }
+</style>
