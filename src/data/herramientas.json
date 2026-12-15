@@ -1,7 +1,7 @@
 [
  {"id":"synthesia","nombre":"Synthesia","url":"https://www.synthesia.io/","afiliado":"",
   "uso":{"es":"Crear videos con avatares de IA a partir de texto.","en":"Create videos with AI avatars from text.","pt":"Criar vídeos com avatares de IA a partir de texto."}},
- {"id":"elevenlabs","nombre":"ElevenLabs","url":"https://elevenlabs.io/","afiliado":"",
+ {"id":"elevenlabs","nombre":"ElevenLabs","url":"https://elevenlabs.io/","afiliado":"https://try.elevenlabs.io/r5b3ff18105x",
   "uso":{"es":"Generar voces y doblaje con IA.","en":"Generate AI voices and dubbing.","pt":"Gerar vozes e dublagem com IA."}},
  {"id":"jasper","nombre":"Jasper","url":"https://www.jasper.ai/","afiliado":"",
   "uso":{"es":"Escribir textos de marketing con IA.","en":"Write marketing copy with AI.","pt":"Escrever textos de marketing com IA."}},
