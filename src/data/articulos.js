@@ -5,6 +5,202 @@
 
 export default [
   {
+    id: 'openai-lanza-skydive',
+    seccion: 'noticias',
+    tipo: 'NewsArticle',
+    presentacion: 'comparativa',
+    fecha: '2026-12-15',
+    oferta: {
+      nombre: 'ChatGPT Skydive',
+      sistema: 'macOS',
+      planes: [['ChatGPT Pro 100', 100], ['ChatGPT Pro 200', 200], ['ChatGPT Pro 500', 500], ['ChatGPT Business Premium (mensual)', 125]],
+    },
+    slug: {
+      es: 'openai-lanza-skydive-precio-en-pesos-y-disponibilidad',
+      en: 'openai-launches-skydive-price-and-availability',
+      pt: 'openai-lanca-skydive-preco-em-reais-e-disponibilidade',
+    },
+    titulo: {
+      es: 'OpenAI lanza Skydive: cuánto cuesta en pesos y reales y qué tan rápido maneja tu Mac',
+      en: 'OpenAI launches Skydive: what it costs, who gets it and how fast it really is',
+      pt: 'OpenAI lança Skydive: quanto custa em reais e quão rápido ele controla seu Mac',
+    },
+    resumen: {
+      es: 'Skydive, presentado por OpenAI el 14 de diciembre de 2026, controla la Mac por voz o texto y termina tareas en unos 2 minutos frente a 11 del sistema anterior. Ya está disponible en México y toda América Latina para usuarios Pro, desde US$100 al mes (unos 1,980 pesos).',
+      en: 'Skydive, unveiled by OpenAI on December 14, 2026, controls a Mac by voice or text and finishes tasks in about 2 minutes versus 11 for the previous system. It is available to Pro users across the Americas, starting at US$100 a month.',
+      pt: 'O Skydive, apresentado pela OpenAI em 14 de dezembro de 2026, controla o Mac por voz ou texto e conclui tarefas em cerca de 2 minutos, contra 11 do sistema anterior. Já está disponível no Brasil para usuários Pro, a partir de US$ 100 por mês (cerca de R$ 578).',
+    },
+    cuerpo: {
+      es: `OpenAI empezó a liberar **Skydive** el 14 de diciembre de 2026 en la app de ChatGPT para Mac. Es un asistente que ve tu pantalla en tiempo real y mueve el cursor y el teclado mientras le hablas o le escribes. Según OpenAI, responde 17 veces más rápido que su uso de computadora anterior y hasta 26 veces más en el modo más veloz. TechCrunch reportó que en ese modo puede hacer unos 300 clics por minuto. Si quieres activarlo, sigue nuestra [guía paso a paso de Skydive](/es/tutoriales/como-usar-openai-skydive-en-mac/).
+
+## Cuánto cuesta en tu moneda
+
+Skydive viene incluido en los planes de ChatGPT, sin cargo aparte. OpenAI cobra en dólares; las conversiones son nuestras, con el tipo de cambio del 15 de diciembre de 2026 (19.80 pesos mexicanos, 5.78 reales y 3,502.50 pesos colombianos por dólar). No incluyen IVA ni comisiones del banco.
+
+| Plan | Horas de Skydive por semana | US$ al mes | MXN | BRL | COP |
+|---|---|---|---|---|---|
+| Pro 100 | 5 | 100 | 1,980 | 578 | 350,250 |
+| Pro 200 | 10 | 200 | 3,960 | 1,156 | 700,500 |
+| Pro 500 (velocidad normal) | 25 | 500 | 9,900 | 2,891 | 1,751,250 |
+| Pro 500 (velocidad máxima) | 2.7 | 500 | 9,900 | 2,891 | 1,751,250 |
+| Business Premium (pago mensual) | 5 | 125 | 2,475 | 723 | 437,813 |
+
+Las horas son el máximo si usas todo tu límite del plan solo en Skydive.
+
+## Skydive contra el agente de Gemini
+
+Google lanzó su propio agente el mismo día. Son productos distintos:
+
+| | OpenAI Skydive | Agente de Gemini |
+|---|---|---|
+| Qué controla | Tu Mac: cualquier app de escritorio | Gmail, Calendar, Drive y la web, en la nube |
+| Dónde funciona | Solo macOS (Windows "pronto") | Android, iOS, web, macOS y Windows |
+| Precio | Desde US$100 al mes | Gratis para usuarios elegibles |
+| ¿Disponible en América Latina? | Sí, para usuarios Pro | No todavía: solo EE. UU., Canadá, Australia y Corea del Sur |
+
+Más detalles en nuestra nota sobre el [agente de Gemini](/es/herramientas/google-lanza-gemini-agent-gratis/).
+
+## ¿Cuándo llega a tu país?
+
+Ya llegó. OpenAI lo abrió a todos los usuarios Pro **fuera** del Espacio Económico Europeo, Reino Unido y Suiza, y a los de Business Premium en todo el mundo. Eso incluye a México, Brasil, Colombia, Argentina y el resto del continente. Esta vez, América Latina la recibe antes que Europa.
+
+## ¿Entiende español y portugués?
+
+OpenAI no lo dice. Su anuncio solo habla de instrucciones "escritas o por voz" y no publica una lista de idiomas. Lo probaremos y actualizaremos esta nota.
+
+## Qué necesitas para usarlo
+
+- Una Mac. No hay versión para Windows ni para teléfono.
+- Una tarjeta que acepte cobros en dólares. En México, a los servicios digitales extranjeros se les suele sumar IVA, así que el cargo final puede ser mayor que la tabla.
+- No hace falta VPN.
+
+## Qué cuidar con tus datos
+
+Skydive ve todo lo que hay en tu pantalla. OpenAI dice que no guarda las imágenes, el video ni el audio, salvo una transcripción y un registro de acciones cuando sus filtros detectan un problema. Si en tu pantalla hay datos de clientes, en México aplica la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y en Brasil la LGPD: quien comparte la pantalla sigue siendo responsable de esos datos.
+
+## Un dato que no cuadra: ¿qué modelo usa?
+
+Varios textos dicen que Skydive "funciona con GPT-6.1 Terra". OpenAI no lo afirma así: dice que usa avances de la familia GPT-6 y compara sus resultados contra el uso de computadora anterior con GPT-6.1 Terra. TechCrunch menciona otro modelo, "Astra". Hasta que OpenAI lo aclare, no lo damos por hecho.
+
+## Nuestra lectura
+
+Para una empresa de la región, US$100 al mes por 5 horas semanales es caro como asistente personal, pero puede pagarse solo en trabajo de oficina repetitivo: capturas en sistemas viejos sin API, conciliaciones o reportes que pasan de un programa a otro. Ese tipo de tarea abunda en las áreas administrativas de las maquiladoras de Ciudad Juárez y del norte de México. El límite real hoy es otro: casi todas esas oficinas usan Windows, y Skydive solo corre en Mac.`,
+      en: `OpenAI began rolling out **Skydive** on December 14, 2026, in the ChatGPT app for Mac. It watches your screen in real time and drives the cursor and keyboard while you talk or type. OpenAI says it responds 17 times faster than its previous computer use, and up to 26 times faster on the fastest setting. TechCrunch reported it can make around 300 clicks per minute in that mode. To set it up, see our [step-by-step Skydive guide](/en/tutorials/how-to-use-openai-skydive-on-mac/).
+
+## Plans and limits
+
+Skydive is included in ChatGPT plans at no extra charge.
+
+| Plan | Skydive hours per week | US$ per month |
+|---|---|---|
+| Pro 100 | 5 | 100 |
+| Pro 200 | 10 | 200 |
+| Pro 500 (Default speed) | 25 | 500 |
+| Pro 500 (Fastest speed) | 2.7 | 500 |
+| Business Premium (monthly billing) | 5 | 125 |
+
+Hours are the maximum if you spend your whole plan allowance on Skydive. Taxes are not included.
+
+## Skydive versus the Gemini agent
+
+Google launched its own agent the same day. They are different products:
+
+| | OpenAI Skydive | Gemini agent |
+|---|---|---|
+| What it controls | Your Mac: any desktop app | Gmail, Calendar, Drive and the web, in the cloud |
+| Where it runs | macOS only (Windows "soon") | Android, iOS, web, macOS and Windows |
+| Price | From US$100 a month | Free for eligible users |
+| Available in Latin America? | Yes, for Pro users | Not yet: US, Canada, Australia and South Korea only |
+
+More in our article on the [Gemini agent](/en/tools/google-launches-free-gemini-agent/).
+
+## Where it is available
+
+Everywhere in the Americas. OpenAI opened it to all Pro users **outside** the European Economic Area, the UK and Switzerland, and to Business Premium users worldwide. That covers the United States, Canada and all of Latin America. This time, Latin America gets it before Europe.
+
+## Languages
+
+OpenAI does not say. Its announcement only mentions "typed or voice instructions" and publishes no language list. We will test Spanish and Portuguese and update this article.
+
+## Privacy
+
+Skydive sees everything on your screen. OpenAI says screen images, video and audio are not saved, except for a transcript and an action record when its safety checks flag a concern. If customer data is on screen, whoever shares the screen remains responsible for it under local privacy law.
+
+## A disputed detail: which model?
+
+Several write-ups say Skydive "runs on GPT-6.1 Terra." OpenAI does not say that outright: it credits advances in the GPT-6 family and benchmarks Skydive against previous computer use with GPT-6.1 Terra. TechCrunch mentions a different model, "Astra." Until OpenAI clarifies, we are not treating it as settled.
+
+## Our take
+
+The speed claim is the story: going from 11 minutes to about 2 on the same benchmark turns computer use from a demo into something you can work alongside. The catch is reach. At US$100 a month and Mac only, it is a tool for professionals and small teams, not for the Windows-based back offices where repetitive data entry is most common.`,
+      pt: `A OpenAI começou a liberar o **Skydive** em 14 de dezembro de 2026 no app do ChatGPT para Mac. Ele vê sua tela em tempo real e controla cursor e teclado enquanto você fala ou digita. Segundo a OpenAI, responde 17 vezes mais rápido que o uso de computador anterior, e até 26 vezes no modo mais veloz. O TechCrunch informou que nesse modo ele faz cerca de 300 cliques por minuto. Para ativar, veja nosso [guia passo a passo do Skydive](/pt/tutoriais/como-usar-openai-skydive-no-mac/).
+
+## Quanto custa em reais
+
+O Skydive vem incluído nos planos do ChatGPT, sem cobrança extra. A OpenAI cobra em dólar; as conversões são nossas, com o dólar comercial de fechamento de 15 de dezembro de 2026 (R$ 5,78), e não incluem IOF nem impostos.
+
+| Plano | Horas de Skydive por semana | US$ por mês | R$ por mês |
+|---|---|---|---|
+| Pro 100 | 5 | 100 | 578 |
+| Pro 200 | 10 | 200 | 1.156 |
+| Pro 500 (velocidade padrão) | 25 | 500 | 2.891 |
+| Pro 500 (velocidade máxima) | 2,7 | 500 | 2.891 |
+| Business Premium (cobrança mensal) | 5 | 125 | 723 |
+
+As horas são o máximo se você usar todo o limite do plano só no Skydive. Em pesos mexicanos (19,80 por dólar), o Pro 100 sai por cerca de MXN 1.980.
+
+## Skydive contra o agente do Gemini
+
+O Google lançou seu próprio agente no mesmo dia. São produtos diferentes:
+
+| | OpenAI Skydive | Agente do Gemini |
+|---|---|---|
+| O que controla | Seu Mac: qualquer app de desktop | Gmail, Agenda, Drive e a web, na nuvem |
+| Onde funciona | Só macOS (Windows "em breve") | Android, iOS, web, macOS e Windows |
+| Preço | A partir de US$ 100 por mês | Grátis para usuários elegíveis |
+| Disponível no Brasil? | Sim, para usuários Pro | Ainda não: só EUA, Canadá, Austrália e Coreia do Sul |
+
+Mais detalhes na nossa matéria sobre o [agente do Gemini](/pt/ferramentas/google-lanca-gemini-agent-gratis/).
+
+## Quando chega ao Brasil?
+
+Já chegou. A OpenAI liberou para todos os usuários Pro **fora** do Espaço Econômico Europeu, Reino Unido e Suíça, e para o Business Premium no mundo todo. Isso inclui Brasil, México e toda a América Latina. Desta vez, a América Latina recebe antes da Europa.
+
+## Entende português?
+
+A OpenAI não diz. O anúncio fala apenas em instruções "digitadas ou por voz" e não publica lista de idiomas. Vamos testar e atualizar esta matéria.
+
+## O que você precisa para usar
+
+- Um Mac. Não há versão para Windows nem para celular.
+- Um cartão internacional que aceite cobrança em dólar; o IOF entra na fatura.
+- Não precisa de VPN.
+
+## LGPD e seus dados
+
+O Skydive vê tudo o que está na tela. A OpenAI diz que não guarda imagens, vídeo nem áudio, exceto uma transcrição e um registro de ações quando os filtros de segurança detectam um problema. Se houver dados de clientes na tela, a LGPD continua valendo: a empresa que compartilha a tela segue responsável por eles.
+
+## Um dado que não fecha: qual modelo?
+
+Vários textos dizem que o Skydive "roda no GPT-6.1 Terra". A OpenAI não afirma isso: fala em avanços da família GPT-6 e compara o Skydive com o uso de computador anterior, feito com o GPT-6.1 Terra. O TechCrunch cita outro modelo, "Astra". Até a OpenAI esclarecer, não damos como certo.
+
+## Nossa leitura
+
+Para uma empresa brasileira, quase R$ 600 por mês por 5 horas semanais é caro como assistente pessoal, mas pode se pagar em trabalho de escritório repetitivo: lançamentos em sistemas antigos sem API, conciliações, relatórios que passam de um programa para outro. O limite hoje é outro: a maioria desses escritórios usa Windows, e o Skydive só roda no Mac.`,
+    },
+    fuentes: [
+      { nombre: 'OpenAI: Meet Skydive (14/12/2026), anuncio oficial', url: 'https://openai.com/index/meet-skydive/' },
+      { nombre: 'OpenAI Help Center: About ChatGPT Pro tiers (precios de Pro 100, 200 y 500)', url: 'https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers' },
+      { nombre: 'TechCrunch (Tim Fernholz): OpenAI’s Skydive offers high-speed voice-controlled computer use (14/12/2026)', url: 'https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/' },
+      { nombre: 'Data Studios: ChatGPT Skydive for Mac, plans from $100 (precio de Business Premium) (15/12/2026)', url: 'https://www.datastudios.org/post/chatgpt-skydive-mac-control-pro-business-premium' },
+      { nombre: 'Infobae México: precio del dólar, apertura del 15/12/2026 (19.80 MXN)', url: 'https://www.infobae.com/mexico/2026/12/15/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-15-de-diciembre/' },
+      { nombre: 'Jovem Pan: Dólar fecha a R$ 5,7823 em 15/12/2026', url: 'https://jovempan.com.br/economia/dolar-fecha-15-12-2026/' },
+      { nombre: 'Dólar Colombia: TRM del 15/12/2026 (3.502,50 COP)', url: 'https://www.dolar-colombia.com/2026-12-14' },
+    ],
+    relacionados: [{ mx: true }, { mx: true, estado: 'chihuahua' }, { pais: 'br' }, { pais: 'co' }, { pais: 'us' }, { pais: 'ca' }],
+  },
+
+  {
     id: 'g20-trump-rechaza-regulacion-global-ia',
     seccion: 'noticias',
     tipo: 'NewsArticle',

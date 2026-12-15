@@ -20,6 +20,7 @@ export const fechaLarga = (iso, lang) =>
 // Enlaces a páginas de ubicación del sitio.
 export function relacionados(a, lang) {
   return a.relacionados.map((r) => {
+    if (r.mx && r.estado) { const e = mexico.regiones.find((x) => x.slug === r.estado); if (!e) throw new Error(`Estado desconocido: ${r.estado}`); return { nombre: `${e.nombre}, ${mexico.nombre[lang]}`, url: `${rutaMexico(lang)}${e.slug}/` }; }
     if (r.mx) return { nombre: mexico.nombre[lang], url: rutaMexico(lang) };
     const p = paises.find((x) => x.id === r.pais);
     if (!p) throw new Error(`País desconocido: ${r.pais}`);
@@ -101,6 +102,11 @@ export function jsonldExtra(a, lang) {
   if (a.presentacion === 'evento') {
     const e = a.evento;
     extra.push({ '@context': 'https://schema.org', '@type': 'Event', name: 'GITEX AI LATAM 2027', startDate: e.inicio, endDate: e.fin, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', url: e.web, location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } }, description: a.resumen[lang] });
+  }
+  if (a.presentacion === 'comparativa') {
+    const o = a.oferta;
+    extra.push({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: o.nombre, applicationCategory: 'BusinessApplication', operatingSystem: o.sistema, publisher: { '@type': 'Organization', name: 'OpenAI' },
+      offers: o.planes.map(([n, usd]) => ({ '@type': 'Offer', name: n, price: usd, priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: usd, priceCurrency: 'USD', billingDuration: 'P1M' } })) });
   }
   if (a.presentacion === 'catalogo') extra.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: a.titulo[lang], itemListElement: a.cursos.map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Course', name: c.nombre, inLanguage: 'es', isAccessibleForFree: true, provider: { '@type': 'GovernmentOrganization', name: 'MITIC Paraguay', url: 'https://cursos.gov.py/' }, timeRequired: `PT${c.horas}H` } })) });
   return extra;

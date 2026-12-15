@@ -77,6 +77,7 @@ export const T = {
   firma: { es: 'La redacción de Noticias IA', en: 'The Noticias IA newsroom', pt: 'A redação do Noticias IA' },
   lectura: { es: 'min de lectura', en: 'min read', pt: 'min de leitura' },
   editor: { es: 'editor', en: 'editor', pt: 'editor' },
+  enUnaFrase: { es: 'En una frase', en: 'In one sentence', pt: 'Em uma frase' },
   ultimas: { es: 'Últimas publicaciones', en: 'Latest articles', pt: 'Últimas publicações' },
 };
 
