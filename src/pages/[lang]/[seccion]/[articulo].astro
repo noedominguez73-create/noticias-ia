@@ -1,0 +1,33 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { LANGS, T } from '../../../lib/i18n.js';
+import { todos, seccionDe, rutaArticulo, rutaArticuloMd, mdAHtml, jsonldArticulo, relacionados, fechaLarga } from '../../../lib/articulos.js';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => todos.map((a) => ({ params: { lang, seccion: seccionDe(a).slug[lang], articulo: a.slug[lang] }, props: { a } })));
+}
+const { lang } = Astro.params;
+const { a } = Astro.props;
+const s = seccionDe(a);
+const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaArticulo(l, a)]));
+const rel = relacionados(a, lang);
+const breadcrumb = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: T.portada[lang], item: `https://noticias-ia.com/${lang}/` },
+    { '@type': 'ListItem', position: 2, name: s.nombre[lang], item: `https://noticias-ia.com/${lang}/${s.slug[lang]}/` },
+    { '@type': 'ListItem', position: 3, name: a.titulo[lang] },
+  ],
+};
+---
+<Base lang={lang} titulo={a.titulo[lang]} descripcion={a.resumen[lang]} alternos={alternos} jsonld={[jsonldArticulo(a, lang), breadcrumb]} mdUrl={rutaArticuloMd(lang, a)}>
+  <article>
+    <p><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></p>
+    <h1>{a.titulo[lang]}</h1>
+    <p><strong>{a.resumen[lang]}</strong></p>
+    <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fechaLarga(a.fecha, lang)}</time> · {T.redaccion[lang]}</p>
+    <Fragment set:html={mdAHtml(a.cuerpo[lang])} />
+    <h2>{T.fuentes[lang]}</h2>
+    <ol>{a.fuentes.map((f) => <li><a href={f.url} rel="nofollow">{f.nombre}</a></li>)}</ol>
+    {rel.length > 0 && (<><h2>{T.relacionados[lang]}</h2><ul>{rel.map((r) => <li><a href={r.url}>{r.nombre}</a></li>)}</ul></>)}
+  </article>
+</Base>

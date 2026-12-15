@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import { LANGS, SECCIONES, T, IA_EN } from '../../lib/i18n.js';
 import { listaPaises } from '../../lib/america.js';
+import ListaArticulos from '../../components/ListaArticulos.astro';
+import { deSeccion } from '../../lib/articulos.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const { lang } = Astro.params;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/`]));
@@ -10,7 +12,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'NewsMediaOrganizat
 <Base lang={lang} titulo={T.portada[lang]} descripcion={T.lema[lang]} alternos={alternos} jsonld={jsonld}>
   <h1>{T.sitio[lang]}</h1>
   <p>{T.lema[lang]}</p>
-  {SECCIONES.map((s) => (<section><h2><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h2><p>{T.sinPublicaciones[lang]}</p></section>))}
+  {SECCIONES.map((s) => { const lista = deSeccion(s.id).slice(0, 3); return (<section><h2><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h2>{lista.length ? <ListaArticulos lang={lang} articulos={lista} /> : <p>{T.sinPublicaciones[lang]}</p>}</section>); })}
   <section><h2><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a></h2>
     <ul>{listaPaises(lang).map((p) => <li><a href={p.url}>{p.nombre}</a></li>)}</ul>
   </section>

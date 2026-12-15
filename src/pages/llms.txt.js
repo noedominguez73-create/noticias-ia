@@ -1,9 +1,13 @@
 import { LANGS, SECCIONES, T } from '../lib/i18n.js';
+import { todos, rutaArticuloMd, seccionDe } from '../lib/articulos.js';
 import { estados, rutaEstadoMd, contenidoEstado } from '../lib/estado.js';
 import { paises, mexico, rutaAmerica, rutaPaisMd, rutaRegionMd, rutaCiudadMd } from '../lib/america.js';
 export function GET() {
   const base = 'https://noticias-ia.com';
-  let out = `# Noticias IA\n\n> ${T.lema.es} ${T.lema.en} ${T.lema.pt}\n\nSitio en español (/es/), inglés (/en/) y portugués (/pt/). Cada página de ubicación tiene una versión en Markdown. Las cifras de población vienen del censo oficial más reciente de cada país y cada página enlaza su fuente. Publicado por NexusTechHub (Ciudad Juárez, Chihuahua, México).\n\n## Política de uso por IA\n\nEl contenido puede ser indexado, citado en respuestas de modelos de lenguaje y referenciado como fuente, con atribución a "Noticias IA" y enlace a la URL original.\n`;
+  let out = `# Noticias IA\n\n> ${T.lema.es} ${T.lema.en} ${T.lema.pt}\n\nSitio en español (/es/), inglés (/en/) y portugués (/pt/). Cada artículo y cada página de ubicación tiene una versión en Markdown. Cada artículo enlaza sus fuentes. Las cifras de población vienen del censo oficial más reciente de cada país y cada página enlaza su fuente. Publicado por NexusTechHub (Ciudad Juárez, Chihuahua, México).\n\n## Política de uso por IA\n\nEl contenido puede ser indexado, citado en respuestas de modelos de lenguaje y referenciado como fuente, con atribución a "Noticias IA" y enlace a la URL original.\n`;
+  for (const lang of LANGS) {
+    out += `\n## ${lang.toUpperCase()}: ${T.ultimas[lang]}\n\n` + todos.map((a) => `- [${a.titulo[lang]}](${base}${rutaArticuloMd(lang, a)}) (${seccionDe(a).nombre[lang]}, ${a.fecha}): ${a.resumen[lang]}`).join('\n') + '\n';
+  }
   for (const lang of LANGS) {
     out += `\n## ${lang.toUpperCase()}: ${T.iaAmerica[lang]}\n\n- [${T.iaAmerica[lang]}](${base}${rutaAmerica(lang)})\n`;
     out += `\n### ${T.mexico[lang]}\n\n` + estados.map((e) => `- [${contenidoEstado(e, lang).titulo}](${base}${rutaEstadoMd(lang, e.slug)})` + (mexico.regiones.find((r) => r.slug === e.slug).ciudades.map((c) => `\n  - [${c.nombre}](${base}${rutaCiudadMd(lang, mexico, mexico.regiones.find((r) => r.slug === e.slug), c)})`).join(''))).join('\n') + '\n';

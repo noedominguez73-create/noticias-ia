@@ -63,6 +63,14 @@ export const T = {
   calculo: { es: 'Cálculo propio con datos del censo', en: 'Own calculation from census data', pt: 'Cálculo próprio com dados do censo' },
   lugarAmerica: { es: 'Lugar por población en América', en: 'Population rank in the Americas', pt: 'Posição por população nas Américas' },
   divisiones: { es: 'Divisiones', en: 'Divisions', pt: 'Divisões' },
+  seccion: { es: 'Sección', en: 'Section', pt: 'Seção' },
+  publicado: { es: 'Publicado', en: 'Published', pt: 'Publicado' },
+  autor: { es: 'Autor', en: 'Author', pt: 'Autor' },
+  redaccion: { es: 'Redacción Noticias IA', en: 'Noticias IA newsroom', pt: 'Redação Noticias IA' },
+  fuentes: { es: 'Fuentes', en: 'Sources', pt: 'Fontes' },
+  relacionados: { es: 'Páginas relacionadas', en: 'Related pages', pt: 'Páginas relacionadas' },
+  verTodo: { es: 'Ver toda la sección', en: 'See the whole section', pt: 'Ver toda a seção' },
+  ultimas: { es: 'Últimas publicaciones', en: 'Latest articles', pt: 'Últimas publicações' },
 };
 
 export const ACTUALIZADO = '2026-12-15';

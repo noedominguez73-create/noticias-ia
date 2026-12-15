@@ -1,14 +1,21 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import ListaArticulos from '../../../components/ListaArticulos.astro';
 import { LANGS, SECCIONES, T } from '../../../lib/i18n.js';
+import { deSeccion, rutaArticulo } from '../../../lib/articulos.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => SECCIONES.map((s) => ({ params: { lang, seccion: s.slug[lang] }, props: { s } })));
 }
 const { lang } = Astro.params;
 const { s } = Astro.props;
+const lista = deSeccion(s.id);
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/${s.slug[l]}/`]));
+const jsonld = lista.length ? [{
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: s.nombre[lang], inLanguage: lang,
+  hasPart: lista.map((a) => ({ '@type': a.tipo, headline: a.titulo[lang], url: `https://noticias-ia.com${rutaArticulo(lang, a)}`, datePublished: a.fecha })),
+}] : [];
 ---
-<Base lang={lang} titulo={s.nombre[lang]} descripcion={`${s.nombre[lang]} · ${T.lema[lang]}`} alternos={alternos}>
+<Base lang={lang} titulo={s.nombre[lang]} descripcion={`${s.nombre[lang]} · ${T.lema[lang]}`} alternos={alternos} jsonld={jsonld}>
   <h1>{s.nombre[lang]}</h1>
-  <p>{T.sinPublicaciones[lang]}</p>
+  {lista.length ? <ListaArticulos lang={lang} articulos={lista} nivel="h2" /> : <p>{T.sinPublicaciones[lang]}</p>}
 </Base>
