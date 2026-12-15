@@ -5,6 +5,222 @@
 
 export default [
   {
+    id: 'g20-mexico-eeuu-sin-acuerdo-aranceles',
+    seccion: 'noticias',
+    tipo: 'AnalysisNewsArticle',
+    presentacion: 'explicador',
+    fecha: '2026-12-15',
+    temas: ['T-MEC / USMCA', 'Aranceles de la Sección 232', 'Investigación de la Sección 301 contra México', 'Industria maquiladora'],
+    sabemos: {
+      es: [
+        'México y Estados Unidos no firmaron un acuerdo comercial provisional en la cumbre del G20 en Miami (14 y 15 de diciembre de 2026).',
+        'Claudia Sheinbaum dijo que ambos gobiernos acordaron no firmar todavía y que habrá nuevas reuniones la próxima semana.',
+        'México pide bajar los aranceles a autos, acero y aluminio; EE. UU. pide más freno a productos e inversión de China.',
+        'El 11 de diciembre la Oficina del Representante Comercial de EE. UU. (USTR) calificó de "irrazonables" las políticas manufactureras de México.',
+      ],
+      en: [
+        'Mexico and the United States did not sign an interim trade deal at the G20 summit in Miami (December 14 and 15, 2026).',
+        'Claudia Sheinbaum said both governments agreed not to sign yet and that talks resume next week.',
+        'Mexico wants lower tariffs on cars, steel and aluminum; the US wants tighter limits on Chinese goods and investment.',
+        'On December 11 the Office of the US Trade Representative (USTR) found Mexico\'s manufacturing policies "unreasonable".',
+      ],
+      pt: [
+        'México e Estados Unidos não assinaram um acordo comercial provisório na cúpula do G20 em Miami (14 e 15 de dezembro de 2026).',
+        'Claudia Sheinbaum disse que os dois governos combinaram não assinar ainda e que as conversas voltam na próxima semana.',
+        'O México quer tarifas menores para carros, aço e alumínio; os EUA querem mais limites a produtos e investimentos da China.',
+        'Em 11 de dezembro, o Escritório do Representante Comercial dos EUA (USTR) classificou como "irrazoáveis" as políticas industriais do México.',
+      ],
+    },
+    noSabemos: {
+      es: [
+        'Cuándo habrá acuerdo: un funcionario mexicano habló de semanas o meses, según Reuters.',
+        'Qué castigo propondrá EE. UU. por la Sección 301: el USTR dijo que lo definirá en un procedimiento posterior.',
+        'Si Sheinbaum y Trump tendrán una reunión a solas: no hay fecha.',
+      ],
+      en: [
+        'When a deal will come: a Mexican official spoke of weeks or months, according to Reuters.',
+        'What penalty the US will propose under Section 301: USTR said that will come in a later proceeding.',
+        'Whether Sheinbaum and Trump will hold a one-on-one meeting: no date has been set.',
+      ],
+      pt: [
+        'Quando sai o acordo: um funcionário mexicano falou em semanas ou meses, segundo a Reuters.',
+        'Que punição os EUA vão propor pela Seção 301: o USTR disse que isso virá num procedimento posterior.',
+        'Se Sheinbaum e Trump terão uma reunião bilateral: não há data.',
+      ],
+    },
+    slug: {
+      es: 'g20-mexico-y-eeuu-sin-acuerdo-de-aranceles-que-pasa-con-el-tmec',
+      en: 'g20-mexico-and-us-leave-without-tariff-deal-what-it-means',
+      pt: 'g20-mexico-e-eua-saem-sem-acordo-de-tarifas-o-que-muda',
+    },
+    titulo: {
+      es: 'México sale del G20 sin acuerdo de aranceles con EE. UU.: qué se sabe, qué falta y qué significa para las maquilas de Juárez',
+      en: 'Mexico leaves the G20 without a US tariff deal: what we know, what we don\'t, and what it means for border factories',
+      pt: 'México sai do G20 sem acordo tarifário com os EUA: o que se sabe e o que isso significa para o Brasil e a região',
+    },
+    resumen: {
+      es: 'México y Estados Unidos cerraron la cumbre del G20 en Miami sin el acuerdo provisional que buscaba México para bajar los aranceles a autos, acero y aluminio. Las pláticas siguen la próxima semana, mientras EE. UU. acusa a México de prácticas manufactureras "irrazonables" y la revisión del T-MEC se vuelve anual.',
+      en: 'Mexico and the United States ended the G20 summit in Miami without the interim deal Mexico wanted to cut tariffs on cars, steel and aluminum. Talks resume next week, while the US accuses Mexico of "unreasonable" manufacturing practices and the USMCA moves to annual reviews.',
+      pt: 'México e Estados Unidos encerraram a cúpula do G20 em Miami sem o acordo provisório que o México buscava para reduzir tarifas sobre carros, aço e alumínio. Ao mesmo tempo, México, Brasil e Canadá prometeram ampliar o comércio entre si, com foco em minerais críticos.',
+    },
+    cuerpo: {
+      es: `Ni firma ni foto. México se fue de la cumbre del G20 en Trump National Doral, cerca de Miami, sin el acuerdo provisional que esperaba para bajar los aranceles que Estados Unidos cobra a sus exportaciones. La presidenta Claudia Sheinbaum dijo que los dos gobiernos acordaron no firmar todavía porque aún no hay condiciones aceptables para ambos, y que "la próxima semana va a haber nuevas reuniones". También descartó un encuentro a solas con Donald Trump: "más que el saludo formal y ya en su momento nos reuniremos con él". El acuerdo, dijo, "no puede ser en contra de México".
+
+Lo que pasó en el resto de la cumbre, incluida la postura de Trump sobre la inteligencia artificial, está en nuestra [crónica del G20 en Florida](/es/noticias/g20-trump-rechaza-regulacion-global-ia/).
+
+## Quién pide qué
+
+| | México pide | Estados Unidos pide |
+|---|---|---|
+| Autos | Bajar el arancel de 25 % a 15 %, el mismo trato que tienen Japón, Corea del Sur y la Unión Europea | Más contenido estadounidense; podría subir la regla para autos de 75 % a 80 % |
+| Acero y aluminio | Reducir o quitar el arancel de 50 % | No hay propuesta pública |
+| China | Sin postura pública en la cumbre | Freno a piezas chinas en lo que México exporta y más límites a la inversión china |
+
+Fuentes: Reuters y Associated Press, 15 de diciembre de 2026.
+
+## Los aranceles que hoy pagan los envíos mexicanos
+
+Según AP, hoy Estados Unidos cobra 50 % al acero y al aluminio de México, 25 % a los camiones medianos y pesados y 10 % a los productos que no cumplen las reglas del T-MEC. Para darse una idea: un envío de acero de 10,000 dólares paga 5,000 dólares de arancel, unos 99,000 pesos al tipo de cambio de 19.80 del 15 de diciembre (cálculo nuestro).
+
+El comercio entre los dos países llegó a un récord de 872,000 millones de dólares el año pasado, y en octubre el déficit de EE. UU. con México fue de 30,400 millones, de acuerdo con AP.
+
+## El otro frente: la Sección 301
+
+El viernes 11 de diciembre, tres días antes de la cumbre, el USTR publicó que las políticas de México sobre "exceso estructural de capacidad" en la manufactura son irrazonables y pueden castigarse bajo la Sección 301 de la Ley de Comercio de 1974. Su informe de 208 páginas menciona salarios bajos, protección laboral débil, programas de diferimiento de aranceles, incentivos fiscales a la exportación y medidas insuficientes contra importaciones e inversión de economías que no son de mercado, en especial China. La investigación se abrió el 11 de marzo de 2026, junto con otras 15 economías. Todavía no hay arancel nuevo: el USTR dijo que la acción se decidirá después.
+
+## El T-MEC ya no se renueva solo
+
+Reuters reporta que Estados Unidos no aceptó extender en automático el T-MEC hasta 2042, así que el tratado pasará a revisiones cada año. La falta de acuerdo en Miami no cancela el T-MEC ni impone por sí misma aranceles nuevos, aclaró El Imparcial.
+
+## Qué cambia en la frontera norte
+
+La industria maquiladora de [Ciudad Juárez](/es/ia-en/mexico/chihuahua/juarez/) llega a esta negociación ya golpeada: pasó de unos 350,000 trabajadores en agosto de 2023 a unos 285,000 a inicios de 2026, según Index Juárez. Su vocera, Teresa Delgado Zárate, dijo entonces que las plantas entraban en un "reacomodo tecnológico" con robótica, inteligencia artificial y automatización.
+
+Los estados con más exportación manufacturera a EE. UU. son los que más dependen de lo que salga de estas pláticas: [Chihuahua](/es/ia-en/mexico/chihuahua/), [Coahuila](/es/ia-en/mexico/coahuila/), [Nuevo León](/es/ia-en/mexico/nuevo-leon/), [Tamaulipas](/es/ia-en/mexico/tamaulipas/), [Sonora](/es/ia-en/mexico/sonora/) y [Baja California](/es/ia-en/mexico/baja-california/).
+
+## Fuera de México
+
+México, Brasil y Canadá dijeron en el G20 que trabajarán para ampliar el comercio entre ellos, con énfasis en minerales críticos, según Reuters. No se anunciaron cifras ni fechas.
+
+## Calendario de lo que sigue
+
+1. Semana del 21 de diciembre: los equipos retoman la negociación, según El Imparcial.
+2. Sin fecha: el USTR propondrá la acción de la Sección 301.
+3. Sin fecha: un acuerdo sobre los aranceles de la Sección 232 (autos, acero y aluminio), que un funcionario mexicano ubicó a semanas o meses.
+4. Cada año: revisión del T-MEC.
+
+## Análisis: la IA entra a la discusión por la puerta de la fábrica
+
+La acusación del USTR descansa en buena parte en el costo de la mano de obra mexicana: salarios bajos y poca protección laboral. Al mismo tiempo, las maquilas de Juárez dicen que su salida es automatizar con robots e IA. Si eso avanza, el argumento de Washington pierde fuerza, pero también se pierden empleos: menos personas en la línea y más técnicos que programen y mantengan las máquinas.
+
+Para las empresas de la frontera, la lección práctica es no esperar el acuerdo para decidir. Medir cuánto contenido regional tiene cada producto y cuánto viene de China ya es necesario si la regla para autos sube a 80 %. Ese trabajo de rastrear proveedores y origen de piezas es justo donde la IA aplicada a datos de compras y aduanas puede ahorrar semanas. Esta es nuestra lectura y no la de las fuentes citadas.`,
+      en: `No signature, no photo op. Mexico left the G20 summit at Trump National Doral, near Miami, without the interim deal it had hoped would lower US tariffs on its exports. President Claudia Sheinbaum said both governments agreed not to sign yet because the terms are not acceptable to both sides, and that new meetings will take place next week. She also ruled out a one-on-one meeting with Donald Trump beyond the formal greeting, and said any deal "cannot be against Mexico."
+
+For the rest of the summit, including Trump's position on artificial intelligence, see our [G20 in Florida report](/en/news/g20-trump-rejects-global-ai-regulation/).
+
+## The asks on each side
+
+| | Mexico wants | The US wants |
+|---|---|---|
+| Cars | A cut from 25% to 15%, the rate Japan, South Korea and the EU already get | More US content; the auto threshold could rise from 75% to 80% |
+| Steel and aluminum | Lower or remove the 50% tariff | No public proposal |
+| China | No public position at the summit | Curbs on Chinese parts in Mexican exports and on Chinese investment |
+
+Sources: Reuters and the Associated Press, December 15, 2026.
+
+## Tariffs in force today
+
+According to AP, the US currently charges 50% on Mexican steel and aluminum, 25% on medium and heavy trucks, and 10% on goods that do not meet USMCA rules. Bilateral trade hit a record US$872 billion last year, and the US deficit with Mexico was US$30.4 billion in October.
+
+## Section 301, the second front
+
+On Friday, December 11, three days before the summit, USTR found that Mexico's policies on "structural excess capacity" in manufacturing are unreasonable and actionable under Section 301 of the Trade Act of 1974. Its 208-page report points to wage suppression, weak labor protections, duty-deferral programs, export tax incentives and insufficient measures against imports and investment from non-market economies, especially China. The probe opened on March 11, 2026, alongside 15 other economies. No new tariff has been set; USTR said action will be decided later.
+
+## The USMCA no longer renews itself
+
+Reuters reports that the US declined to automatically extend the USMCA through 2042, so the pact now faces annual reviews. The lack of a deal in Miami does not cancel the USMCA or impose new tariffs on its own.
+
+## Border factories feel it first
+
+The maquiladora industry in [Ciudad Juárez](/en/ai-in/mexico/chihuahua/juarez/), across the border from El Paso, went from about 350,000 workers in August 2023 to about 285,000 in early 2026, according to the industry group Index Juárez. Its spokesperson, Teresa Delgado Zárate, said plants were entering a "technological readjustment" built on robotics, AI and automation.
+
+The Mexican states that ship the most manufactured goods north have the most riding on these talks: [Chihuahua](/en/ai-in/mexico/chihuahua/), [Coahuila](/en/ai-in/mexico/coahuila/), [Nuevo León](/en/ai-in/mexico/nuevo-leon/), [Tamaulipas](/en/ai-in/mexico/tamaulipas/), [Sonora](/en/ai-in/mexico/sonora/) and [Baja California](/en/ai-in/mexico/baja-california/). On the US side, the same supply chains run through [Texas](/en/ai-in/united-states/texas/) and other border states.
+
+## A side deal without the US
+
+Mexico, Brazil and Canada said at the G20 they will work to expand trade among themselves, with a focus on critical minerals, according to Reuters. No figures or dates were given.
+
+## What comes next
+
+1. Week of December 21: negotiating teams meet again.
+2. No date: USTR proposes its Section 301 action.
+3. No date: a deal on Section 232 tariffs (cars, steel, aluminum), which a Mexican official said could be weeks or months away.
+4. Every year: USMCA review.
+
+## Our take: AI enters the debate through the factory floor
+
+USTR's case leans heavily on the cost of Mexican labor. Juárez manufacturers, meanwhile, say their way forward is automation with robots and AI. If that happens, Washington's wage argument weakens, but jobs disappear too: fewer line workers, more technicians to program and maintain machines.
+
+For border companies the practical lesson is not to wait for the deal. Measuring regional content and Chinese inputs product by product is already necessary if the auto rule moves to 80%, and tracing suppliers and parts origin is exactly where AI applied to purchasing and customs data can save weeks. This is our reading, not that of the sources cited.`,
+      pt: `O México deixou a cúpula do G20 em Trump National Doral, perto de Miami, sem o acordo provisório com que esperava reduzir as tarifas americanas sobre suas exportações. Para o Brasil, a notícia mais direta da cúpula veio de outro lado: México, Brasil e Canadá disseram que vão trabalhar para ampliar o comércio entre si, com ênfase em minerais críticos, segundo a Reuters. Não foram divulgados valores nem datas.
+
+O resto da cúpula, inclusive a posição de Trump sobre inteligência artificial, está na nossa [crônica do G20 na Flórida](/pt/noticias/g20-trump-rejeita-regulacao-global-ia/).
+
+## Por que o Brasil deve acompanhar
+
+O impasse mexicano mostra o roteiro que Washington aplica aos parceiros: tarifas da Seção 232 sobre aço, alumínio e carros e investigações da Seção 301 por "excesso de capacidade" industrial. Segundo a análise da KPMG, a investigação contra o México foi aberta em 11 de março de 2026 junto com outras 15 economias. Esta matéria não verificou a lista completa, então não afirmamos se o Brasil está nela. Confira a página do [Brasil](/pt/ia-em/brasil/).
+
+## O que cada lado pede
+
+| | O México pede | Os EUA pedem |
+|---|---|---|
+| Carros | Reduzir a tarifa de 25% para 15%, como Japão, Coreia do Sul e União Europeia | Mais conteúdo americano; a regra para carros pode subir de 75% para 80% |
+| Aço e alumínio | Reduzir ou eliminar a tarifa de 50% | Sem proposta pública |
+| China | Sem posição pública na cúpula | Limites a peças chinesas nas exportações mexicanas e ao investimento chinês |
+
+Fontes: Reuters e Associated Press, 15 de dezembro de 2026.
+
+## Tarifas em vigor e números do comércio
+
+Segundo a AP, os EUA cobram hoje 50% sobre aço e alumínio do México, 25% sobre caminhões médios e pesados e 10% sobre produtos que não cumprem as regras do USMCA (T-MEC). O comércio bilateral bateu recorde de US$ 872 bilhões no ano passado, e o déficit americano com o México foi de US$ 30,4 bilhões em outubro.
+
+Em 11 de dezembro, o USTR concluiu que as políticas mexicanas de "excesso estrutural de capacidade" na indústria são irrazoáveis e passíveis de ação pela Seção 301. O relatório de 208 páginas cita salários baixos, pouca proteção trabalhista, incentivos fiscais à exportação e medidas insuficientes contra importações e investimentos de economias que não são de mercado, sobretudo a China. Ainda não há tarifa nova.
+
+## O USMCA vira revisão anual
+
+A Reuters informa que os EUA não aceitaram prorrogar automaticamente o USMCA até 2042; o tratado passa a ter revisões anuais. A presidente Claudia Sheinbaum disse que as conversas continuam na próxima semana e que o acordo "não pode ser contra o México".
+
+## A fronteira mexicana sente primeiro
+
+As maquiladoras de [Ciudad Juárez](/pt/ia-em/mexico/chihuahua/juarez/) passaram de cerca de 350 mil trabalhadores em agosto de 2023 para cerca de 285 mil no início de 2026, segundo a associação Index Juárez, que fala de um "reajuste tecnológico" com robótica, IA e automação. Os estados de [Chihuahua](/pt/ia-em/mexico/chihuahua/), [Coahuila](/pt/ia-em/mexico/coahuila/), [Nuevo León](/pt/ia-em/mexico/nuevo-leon/) e [Baja California](/pt/ia-em/mexico/baja-california/) são os mais expostos.
+
+## Próximas datas
+
+1. Semana de 21 de dezembro: as equipes voltam a negociar.
+2. Sem data: o USTR propõe a ação da Seção 301.
+3. Sem data: acordo sobre as tarifas da Seção 232, que pode levar semanas ou meses.
+4. Todo ano: revisão do USMCA.
+
+## Nossa análise: a IA entra pela porta da fábrica
+
+O argumento do USTR se apoia no custo da mão de obra mexicana. As fábricas de Juárez respondem com automação, robôs e IA, o que enfraquece o argumento salarial, mas também corta vagas. Para o Brasil, que negocia com os mesmos EUA, a lição é parecida: rastrear a origem de cada peça e o conteúdo chinês de cada produto vai pesar em qualquer acordo, e é exatamente o tipo de tarefa em que IA aplicada a dados de compras e alfândega economiza semanas. Esta é a nossa leitura, não a das fontes citadas.`,
+    },
+    fuentes: [
+      { nombre: 'Reuters: Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers (15 dic 2026)', url: 'https://www.reuters.com/business/autos-transportation/mexico-leaves-g20-without-us-trade-deal-tariffs-weigh-manufacturers-2026-12-15/' },
+      { nombre: 'Reuters, reproducido por WTAQ (texto completo)', url: 'https://wtaq.com/2026/12/15/mexico-leaves-g20-without-us-trade-deal-as-tariffs-weigh-on-manufacturers/' },
+      { nombre: 'Associated Press: México y EE. UU. no logran acuerdo comercial en el G20', url: 'https://apnews.com/article/896ea076bb6f0ff76894c01bfdeeb520' },
+      { nombre: 'AP en español, reproducido por Telemundo 52', url: 'https://www.telemundo52.com/noticias/eeuu/mexico-eeuu-no-logran-acuerdo-comercial-g20/2927449/' },
+      { nombre: 'El Imparcial: Sheinbaum descarta firmar un acuerdo comercial en el G20 (14 dic 2026)', url: 'https://www.elimparcial.com/mexico/2026/12/14/claudia-sheinbaum-descarta-firmar-un-acuerdo-comercial-con-estados-unidos-en-el-g20-y-aplaza-las-negociaciones-sobre-aranceles-hasta-la-proxima-semana/' },
+      { nombre: 'USTR: aviso de determinación de la Sección 301 sobre México (11 dic 2026, PDF)', url: 'https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf' },
+      { nombre: 'USTR: informe de la Sección 301 sobre México, 208 páginas (PDF)', url: 'https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Report%20on%20Mexico%20(121126).pdf' },
+      { nombre: 'KPMG: resumen de la determinación del USTR', url: 'https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-mexico-manufacturing.html' },
+      { nombre: 'N+: EE. UU. califica de irrazonables las políticas manufactureras de México', url: 'https://www.nmas.com.mx/internacional/estados-unidos-califica-de-irrazonables-a-politicas-manufactureras-de-mexico-y-preve-medidas/' },
+      { nombre: 'El Imparcial: Juárez pierde más de 65,000 empleos en maquiladoras (31 ene 2026)', url: 'https://www.elimparcial.com/mexico/2026/01/31/mientras-en-ciudad-juarez-hay-crisis-laboral-por-mas-de-65000-empleos-perdidos-en-maquiladoras-lideres-aseguran-que-la-industria-se-mantendra-y-se-transformara-con-robotica-e-inteligencia-artificial/' },
+    ],
+    relacionados: [{ mx: true }, { mx: true, estado: 'chihuahua' }, { mx: true, estado: 'coahuila' }, { mx: true, estado: 'nuevo-leon' }, { mx: true, estado: 'tamaulipas' }, { mx: true, estado: 'sonora' }, { mx: true, estado: 'baja-california' }, { pais: 'us', region: 'texas' }, { pais: 'br' }, { pais: 'ca' }],
+  },
+
+  {
     id: 'openai-lanza-skydive',
     seccion: 'noticias',
     tipo: 'NewsArticle',
