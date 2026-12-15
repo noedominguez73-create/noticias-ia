@@ -1,0 +1,13 @@
+---
+import { rutaArticulo, fechaLarga } from '../lib/articulos.js';
+const { lang, articulos, nivel = 'h3' } = Astro.props;
+const H = nivel;
+---
+<ul class="articulos">
+  {articulos.map((a) => (
+    <li>
+      <H><a href={rutaArticulo(lang, a)}>{a.titulo[lang]}</a></H>
+      <p><time datetime={a.fecha}>{fechaLarga(a.fecha, lang)}</time> · {a.resumen[lang]}</p>
+    </li>
+  ))}
+</ul>

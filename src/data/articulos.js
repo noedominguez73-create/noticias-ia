@@ -1,0 +1,923 @@
+// Artículos publicados. Cada uno lleva su texto en español, inglés y portugués.
+// Reglas: cada dato sale de una fuente enlazada en `fuentes`; lo que no se pudo
+// confirmar se dice en el texto. `relacionados` apunta a páginas de ubicación del sitio.
+// Cuerpo en Markdown sencillo: párrafos, "## " subtítulos, "- " listas, **negritas** y [enlaces](url).
+
+export default [
+  {
+    id: 'g20-trump-rechaza-regulacion-global-ia',
+    seccion: 'noticias',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'g20-trump-rechaza-regulacion-global-ia',
+      en: 'g20-trump-rejects-global-ai-regulation',
+      pt: 'g20-trump-rejeita-regulacao-global-ia',
+    },
+    titulo: {
+      es: 'G20 en Florida: Trump rechaza una regulación global de la IA y abre la puerta a reglas con China',
+      en: 'G20 in Florida: Trump rejects global AI regulation but is open to guardrail talks with China',
+      pt: 'G20 na Flórida: Trump rejeita regulação global da IA, mas admite conversar com a China sobre limites',
+    },
+    resumen: {
+      es: 'En la cumbre del G20 en Doral, con cena en Mar-a-Lago, Trump dijo que EE. UU. "rechaza totalmente" un régimen global para regular la IA, mientras Sheinbaum, Carney, Meloni y otros líderes pidieron salvaguardas.',
+      en: 'At the G20 summit in Doral, with a dinner at Mar-a-Lago, Trump said the US "totally rejects" a global regime to regulate AI, while Sheinbaum, Carney, Meloni and other leaders called for safeguards.',
+      pt: 'Na cúpula do G20 em Doral, com jantar em Mar-a-Lago, Trump disse que os EUA "rejeitam totalmente" um regime global para regular a IA, enquanto Sheinbaum, Carney, Meloni e outros líderes pediram salvaguardas.',
+    },
+    cuerpo: {
+      es: `La cumbre de líderes del G20 de 2026 se celebró el 14 y 15 de diciembre en Trump National Doral, el club de golf del presidente Donald Trump cerca de Miami, Florida. La noche del 14 de diciembre los líderes cenaron en Mar-a-Lago, la residencia de Trump en Palm Beach, junto a directivos de empresas de IA como Sam Altman (OpenAI), Elon Musk (SpaceX y Tesla) y Dario Amodei (Anthropic), según Associated Press y Hürriyet Daily News.
+
+## Lo que dijo Trump sobre la IA
+
+El 15 de diciembre, segundo y último día, Trump fijó la postura de Estados Unidos: "Estados Unidos rechaza totalmente cualquier intento de construir un régimen globalista para restringir o regular en exceso la superinteligencia", citó Associated Press. Trump usa "superinteligencia" como su término preferido para la IA.
+
+Al mismo tiempo, dijo estar abierto a conversar con China, y quizá con unos pocos países más, sobre algunos límites internacionales, reglas y controles de seguridad, con Estados Unidos y China al frente de esas pláticas.
+
+## Lo que pidieron otros líderes
+
+- **Claudia Sheinbaum (México):** dijo que la IA debe servir a las personas, y no que las personas sirvan a las exigencias de la economía.
+- **Mark Carney (Canadá):** el 14 de diciembre pidió acción colectiva ante la capacidad creciente de la IA para ayudar a atacantes cibernéticos, a lo que llamó una "crisis inminente".
+- **Giorgia Meloni (Italia):** pidió "compromisos compartidos y verificables" entre gobiernos y empresas de IA.
+- **Alexander Stubb (Finlandia):** advirtió de "una catástrofe de IA de una forma u otra".
+- **Andy Burnham (Reino Unido):** dijo que la IA encabezará la agenda británica cuando el Reino Unido presida el G20 el próximo año.
+- **Vladimir Putin (Rusia):** por videoconferencia, pidió "control riguroso" de la IA y evitar su uso "descontrolado o caótico" por los ejércitos.
+- **Xi Jinping (China):** dijo que es responsabilidad de todos orientar la innovación en beneficio de la humanidad.
+
+## Datos clave
+
+- Sede: Trump National Doral, Doral, Florida (EE. UU.). La cena del 14 de diciembre fue en Mar-a-Lago, Palm Beach.
+- Fechas: 14 y 15 de diciembre de 2026.
+- Sudáfrica no fue invitada. Putin participó solo por video.
+- La agenda oficial incluyó menos cargas regulatorias, cadenas de suministro de energía e innovación en tecnologías emergentes.
+
+## Lo que aún no está confirmado
+
+Al cierre de esta nota (15 de diciembre de 2026) no encontramos en fuentes confiables el texto de una declaración final conjunta sobre IA, ni el resultado de la cena privada entre Trump y Xi, que funcionarios de EE. UU. describieron como social pero en la que se esperaba hablar de IA. La Casa Blanca había rebajado las expectativas de una declaración de consenso. Actualizaremos esta nota si se publica.`,
+      en: `The 2026 G20 leaders' summit took place on December 14 and 15 at Trump National Doral, President Donald Trump's golf club near Miami, Florida. On the evening of December 14 the leaders had dinner at Mar-a-Lago, Trump's Palm Beach residence, with AI executives such as Sam Altman (OpenAI), Elon Musk (SpaceX and Tesla) and Dario Amodei (Anthropic), according to the Associated Press and Hürriyet Daily News.
+
+## What Trump said about AI
+
+On December 15, the second and final day, Trump set out the US position: "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," the Associated Press reported. Trump uses "super intelligence" as his preferred term for AI.
+
+At the same time, he said he was open to talks with China, and perhaps a few other countries, on some international guardrails, rules and safety checks, with the US and China leading those talks.
+
+## What other leaders asked for
+
+- **Claudia Sheinbaum (Mexico):** said AI should serve people, rather than people serving the economy's demands.
+- **Mark Carney (Canada):** on December 14 urged collective action on AI's growing capacity to help cyber attackers, which he called a "looming crisis."
+- **Giorgia Meloni (Italy):** called for "shared and verifiable commitments" between governments and AI companies.
+- **Alexander Stubb (Finland):** warned of "an AI catastrophe in one form or another."
+- **Andy Burnham (United Kingdom):** said AI will top the UK agenda when Britain holds the G20 presidency next year.
+- **Vladimir Putin (Russia):** speaking by video link, urged "rigorous control" over AI and preventing its "uncontrolled or chaotic use" by militaries.
+- **Xi Jinping (China):** said it is everyone's responsibility to steer innovation toward benefiting humanity.
+
+## Key facts
+
+- Venue: Trump National Doral, Doral, Florida (US). The December 14 dinner was at Mar-a-Lago, Palm Beach.
+- Dates: December 14 and 15, 2026.
+- South Africa was not invited. Putin took part only by video.
+- The official agenda included reducing regulatory burdens, energy supply chains and innovation in emerging technologies.
+
+## Not yet confirmed
+
+As of publication (December 15, 2026) we found no reliable source with the text of a joint final declaration on AI, nor the outcome of the private Trump–Xi dinner, which US officials described as social but where AI was expected to come up. The White House had set low expectations for a consensus declaration. We will update this article if one is published.`,
+      pt: `A cúpula de líderes do G20 de 2026 aconteceu nos dias 14 e 15 de dezembro no Trump National Doral, o clube de golfe do presidente Donald Trump perto de Miami, na Flórida. Na noite de 14 de dezembro, os líderes jantaram em Mar-a-Lago, a residência de Trump em Palm Beach, com executivos de IA como Sam Altman (OpenAI), Elon Musk (SpaceX e Tesla) e Dario Amodei (Anthropic), segundo a Associated Press e o Hürriyet Daily News.
+
+## O que Trump disse sobre IA
+
+Em 15 de dezembro, segundo e último dia, Trump definiu a posição dos EUA: "Os Estados Unidos rejeitam totalmente qualquer tentativa de construir um regime globalista para restringir ou regular em excesso a superinteligência", informou a Associated Press. Trump usa "superinteligência" como seu termo preferido para IA.
+
+Ao mesmo tempo, disse estar aberto a conversar com a China, e talvez com alguns outros países, sobre limites internacionais, regras e verificações de segurança, com EUA e China à frente dessas conversas.
+
+## O que outros líderes pediram
+
+- **Claudia Sheinbaum (México):** disse que a IA deve servir às pessoas, e não as pessoas às exigências da economia.
+- **Mark Carney (Canadá):** em 14 de dezembro pediu ação coletiva diante da capacidade crescente da IA de ajudar atacantes cibernéticos, que chamou de "crise iminente".
+- **Giorgia Meloni (Itália):** pediu "compromissos compartilhados e verificáveis" entre governos e empresas de IA.
+- **Alexander Stubb (Finlândia):** alertou para "uma catástrofe de IA de uma forma ou de outra".
+- **Andy Burnham (Reino Unido):** disse que a IA liderará a agenda britânica quando o Reino Unido presidir o G20 no próximo ano.
+- **Vladimir Putin (Rússia):** por vídeo, pediu "controle rigoroso" da IA e evitar seu uso "descontrolado ou caótico" por forças armadas.
+- **Xi Jinping (China):** disse que é responsabilidade de todos orientar a inovação em benefício da humanidade.
+
+## Dados principais
+
+- Local: Trump National Doral, Doral, Flórida (EUA). O jantar de 14 de dezembro foi em Mar-a-Lago, Palm Beach.
+- Datas: 14 e 15 de dezembro de 2026.
+- A África do Sul não foi convidada. Putin participou apenas por vídeo.
+- A agenda oficial incluiu redução de exigências regulatórias, cadeias de suprimento de energia e inovação em tecnologias emergentes.
+
+## O que ainda não está confirmado
+
+Até a publicação (15 de dezembro de 2026) não encontramos em fontes confiáveis o texto de uma declaração final conjunta sobre IA, nem o resultado do jantar privado entre Trump e Xi, que autoridades dos EUA descreveram como social, mas no qual se esperava falar de IA. A Casa Branca havia reduzido as expectativas de uma declaração de consenso. Atualizaremos esta matéria se ela for publicada.`,
+    },
+    fuentes: [
+      { nombre: 'Associated Press vía BNN Bloomberg: Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation (15/12/2026)', url: 'https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/' },
+      { nombre: 'Associated Press vía ABC News: G20 summit opens with leaders split on AI governance, trade and Ukraine', url: 'https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403' },
+      { nombre: 'Hürriyet Daily News: G20 leaders to wrestle over AI ahead of Trump-Xi dinner (15/12/2026)', url: 'https://www.hurriyetdailynews.com/g20-leaders-to-wrestle-over-ai-ahead-of-trump-xi-dinner-230570' },
+      { nombre: 'BNN Bloomberg: Carney meets Lula and Sheinbaum on sidelines of Trump-led leaders’ summit (15/12/2026)', url: 'https://www.bnnbloomberg.ca/tariffs/2026/12/15/carney-to-meet-with-lula-and-sheinbaum-trump-says-he-doesnt-respect-some-leaders-live-g20-updates/' },
+      { nombre: 'PBS NewsHour: China’s Xi calls for “unfettered trade” as G20 summit opens in Florida (14/12/2026)', url: 'https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine' },
+      { nombre: 'Wikipedia: 2026 G20 Miami summit', url: 'https://en.wikipedia.org/wiki/2026_G20_Miami_summit' },
+    ],
+    relacionados: [
+      { pais: 'us', region: 'florida', ciudad: 'miami' },
+      { pais: 'us', region: 'florida' },
+      { mx: true },
+      { pais: 'ca' },
+      { pais: 'br' },
+    ],
+  },
+
+  {
+    id: 'jumpad-ronda-semilla',
+    seccion: 'startups',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'jumpad-levanta-2-6-millones-ia-empresarial-brasil',
+      en: 'jumpad-raises-2-6-million-enterprise-ai-brazil',
+      pt: 'jumpad-capta-2-6-milhoes-ia-empresarial-brasil',
+    },
+    titulo: {
+      es: 'La brasileña Jumpad levanta US$2,6 millones para que las empresas usen IA sin entregar sus datos',
+      en: 'Brazil’s Jumpad raises US$2.6 million so companies can use AI without handing over their data',
+      pt: 'A brasileira Jumpad capta US$ 2,6 milhões para empresas usarem IA sem entregar seus dados',
+    },
+    resumen: {
+      es: 'Jumpad, fundada en 2025 por exdirectivos de Mercado Bitcoin, cerró una ronda semilla de US$2,6 millones liderada por Citrino. Su plataforma se instala en la nube del cliente y conecta modelos de IA con ERP y CRM.',
+      en: 'Jumpad, founded in 2025 by former Mercado Bitcoin executives, closed a US$2.6 million seed round led by Citrino. Its platform installs in the customer’s cloud and connects AI models to ERP and CRM systems.',
+      pt: 'A Jumpad, fundada em 2025 por ex-executivos do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões liderada pela Citrino. Sua plataforma é instalada na nuvem do cliente e conecta modelos de IA a ERP e CRM.',
+    },
+    cuerpo: {
+      es: `La startup brasileña Jumpad cerró una ronda semilla de **US$2,6 millones** liderada por Citrino, fondo cuyo principal aportante es la empresa de software Totvs. También participaron Headline Ventures y un tercer fondo (Startups Latam lo llama Lynx Ventures y Ecosistema Startup, Link Ventures), según Startups Latam y Ecosistema Startup, que citan a Brazil Journal. Es su segunda ronda; la anterior fue de US$1 millón.
+
+## Qué hace
+
+Jumpad es una plataforma de IA para empresas que se instala en la infraestructura del propio cliente. Ofrece una interfaz de chat que se conecta con ERP, CRM, documentos y reuniones grabadas, con permisos por acción y control del gasto en IA por empresa, área y persona. Según la compañía, Jumpad no recibe los datos de sus clientes.
+
+"En la era de la IA, el conocimiento de las empresas es oro", dijo el cofundador Danilo Barsotti.
+
+## Datos clave
+
+- Fundadores: Maurício Chamati, cofundador de Mercado Bitcoin, y Danilo Barsotti, exCTO de Mercado Bitcoin y de idwall.
+- Año de fundación: 2025.
+- Clientes: 10, entre ellos Irani y Pacific Sec, según Brazil Journal.
+- Meta: cerrar 2027 con 30 clientes y una facturación mensual de entre US$500 mil y US$1 millón (dato de la empresa, no verificado de forma independiente).
+- Planes: entrar en nuevos países, con socios ya en África y Dubái, y buscar un distribuidor en Estados Unidos.
+
+## Por qué importa
+
+La ronda llega cuando el capital de riesgo regional apuesta fuerte por la IA aplicada a empresas: en noviembre de 2026, Kaszek cerró un fondo de US$650 millones enfocado en startups de IA de América Latina, con Brasil y México como mercados principales, según Bloomberg Línea.`,
+      en: `Brazilian startup Jumpad closed a **US$2.6 million** seed round led by Citrino, a fund whose main backer is software company Totvs. Headline Ventures and a third fund also took part (Startups Latam calls it Lynx Ventures; Ecosistema Startup, Link Ventures), according to Startups Latam and Ecosistema Startup, citing Brazil Journal. It is the company’s second round; the previous one was US$1 million.
+
+## What it does
+
+Jumpad is an enterprise AI platform that installs in the customer’s own infrastructure. It offers a chat interface that connects to ERP, CRM, documents and recorded meetings, with per-action permissions and AI spending controls by company, department and person. The company says Jumpad does not receive its customers’ data.
+
+"In the AI era, a company’s knowledge is gold," co-founder Danilo Barsotti said.
+
+## Key facts
+
+- Founders: Maurício Chamati, co-founder of Mercado Bitcoin, and Danilo Barsotti, former CTO of Mercado Bitcoin and idwall.
+- Founded: 2025.
+- Customers: 10, including Irani and Pacific Sec, according to Brazil Journal.
+- Goal: end 2027 with 30 customers and monthly revenue of US$500,000 to US$1 million (company figure, not independently verified).
+- Plans: enter new countries, with partners already in Africa and Dubai, and find a distributor in the United States.
+
+## Why it matters
+
+The round comes as regional venture capital bets heavily on enterprise AI: in November 2026, Kaszek closed a US$650 million fund focused on Latin American AI startups, with Brazil and Mexico as its main markets, according to Bloomberg Línea.`,
+      pt: `A startup brasileira Jumpad fechou uma rodada seed de **US$ 2,6 milhões** liderada pela Citrino, fundo cujo principal cotista é a empresa de software Totvs. Headline Ventures e um terceiro fundo também participaram (a Startups Latam o chama de Lynx Ventures e a Ecosistema Startup, de Link Ventures), segundo Startups Latam e Ecosistema Startup, que citam o Brazil Journal. É a segunda captação da empresa; a anterior foi de US$ 1 milhão.
+
+## O que faz
+
+A Jumpad é uma plataforma de IA para empresas instalada na infraestrutura do próprio cliente. Oferece uma interface de chat conectada a ERP, CRM, documentos e reuniões gravadas, com permissões por ação e controle do gasto com IA por empresa, área e pessoa. Segundo a empresa, a Jumpad não recebe os dados dos clientes.
+
+"Na era da IA, o conhecimento das empresas é ouro", disse o cofundador Danilo Barsotti.
+
+## Dados principais
+
+- Fundadores: Maurício Chamati, cofundador do Mercado Bitcoin, e Danilo Barsotti, ex-CTO do Mercado Bitcoin e da idwall.
+- Fundação: 2025.
+- Clientes: 10, entre eles Irani e Pacific Sec, segundo o Brazil Journal.
+- Meta: fechar 2027 com 30 clientes e faturamento mensal entre US$ 500 mil e US$ 1 milhão (dado da empresa, não verificado de forma independente).
+- Planos: entrar em novos países, com parceiros já na África e em Dubai, e buscar um distribuidor nos Estados Unidos.
+
+## Por que importa
+
+A rodada chega quando o capital de risco regional aposta forte em IA aplicada a empresas: em novembro de 2026, a Kaszek fechou um fundo de US$ 650 milhões focado em startups de IA da América Latina, com Brasil e México como principais mercados, segundo a Bloomberg Línea.`,
+    },
+    fuentes: [
+      { nombre: 'Startups Latam: Startup brasileña que permite usar IA sin perder el control de los datos levanta US$2,6 millones (15/12/2026)', url: 'https://startupslatam.com/startup-brasilena-que-permite-usar-ia-sin-perder-el-control-de-los-datos-levanta-us26-millones-en-una-ronda-seed-liderada-por-citrino/' },
+      { nombre: 'Ecosistema Startup: Jumpad, la plataforma de IA para empresas, capta US$2,6M (15/12/2026)', url: 'https://ecosistemastartup.com/jumpad-la-plataforma-de-ia-para-empresas-capta-us26m/' },
+      { nombre: 'Bloomberg Línea: Kaszek recauda US$650 millones para invertir en startups de IA en América Latina (24/11/2026)', url: 'https://www.bloomberglinea.com/latinoamerica/kaszek-recauda-us650-millones-para-invertir-en-startups-de-ia-en-america-latina/' },
+    ],
+    relacionados: [{ pais: 'br' }, { pais: 'br', region: 'sao-paulo' }],
+  },
+
+  {
+    id: 'google-gemini-agent',
+    seccion: 'herramientas',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'google-lanza-gemini-agent-gratis',
+      en: 'google-launches-free-gemini-agent',
+      pt: 'google-lanca-gemini-agent-gratis',
+    },
+    titulo: {
+      es: 'Google lanza el agente de Gemini: hace tareas en segundo plano con Gmail, Calendar y Drive',
+      en: 'Google launches the Gemini agent: background tasks across Gmail, Calendar and Drive',
+      pt: 'Google lança o agente do Gemini: tarefas em segundo plano com Gmail, Agenda e Drive',
+    },
+    resumen: {
+      es: 'El 14 de diciembre de 2026 Google lanzó un agente gratuito dentro de la app de Gemini, disponible primero en EE. UU., Canadá, Australia y Corea del Sur, y actualizó Gemini Live en más de 70 idiomas.',
+      en: 'On December 14, 2026, Google launched a free agent inside the Gemini app, first available in the US, Canada, Australia and South Korea, and upgraded Gemini Live in more than 70 languages.',
+      pt: 'Em 14 de dezembro de 2026, o Google lançou um agente gratuito no app do Gemini, primeiro nos EUA, Canadá, Austrália e Coreia do Sul, e atualizou o Gemini Live em mais de 70 idiomas.',
+    },
+    cuerpo: {
+      es: `Google presentó el 14 de diciembre de 2026 un nuevo **agente de Gemini**, una pestaña dentro de la app de Gemini que reúne preguntas rápidas, planes y tareas en segundo plano en una sola conversación que recuerda dónde te quedaste.
+
+## Qué puede hacer
+
+- Preparar un resumen matutino con tu correo y tu calendario, y avisarte de facturas sin pagar, citas encimadas o correos urgentes.
+- Trabajar con Gmail, Calendar, Drive y la web: comparar precios, redactar respuestas y buscar información.
+- Iniciar sesión en sitios con el Administrador de contraseñas de Google, vigilar ofertas y pagar con Google Pay (este último, solo en EE. UU.).
+- Llamar a negocios para pedir cotizaciones o reservas (solo en EE. UU., Canadá, Australia y Nueva Zelanda).
+
+## Disponibilidad
+
+- Gratis para usuarios elegibles en **Estados Unidos, Canadá, Australia y Corea del Sur** desde el 14 de diciembre. Google dice que llegará a más países a inicios del próximo año.
+- Funciona en Android, iOS, web, macOS y Windows.
+- Para usarlo: abre la app de Gemini y elige la pestaña "Agent" en el menú izquierdo.
+
+## Seguridad
+
+Las acciones importantes, como enviar mensajes o completar compras, piden tu aprobación con voz o un toque. Puedes ver el avance en la sección "Activity" y tomar el control. Las tareas web corren en máquinas virtuales aisladas por hardware en la nube de Google.
+
+## Gemini Live
+
+Google también actualizó Gemini Live, gratis en Android e iOS en más de 70 idiomas (por ahora sin Reino Unido ni el Espacio Económico Europeo). Puede usar la cámara o compartir pantalla y sigue trabajando en tareas aunque cuelgues.
+
+Para lectores en México y el resto de América Latina: el agente aún no está disponible en la región; sí lo está la nueva versión de Gemini Live.`,
+      en: `On December 14, 2026, Google introduced a new **Gemini agent**, a tab inside the Gemini app that brings quick questions, plans and background tasks into a single conversation that remembers where you left off.
+
+## What it can do
+
+- Prepare a morning rundown from your email and calendar, and flag unpaid invoices, double bookings or urgent emails.
+- Work across Gmail, Calendar, Drive and the web: compare prices, draft replies and look things up.
+- Sign in to sites with Google Password Manager, monitor deals and check out with Google Pay (US only).
+- Call businesses for quotes or bookings (US, Canada, Australia and New Zealand only).
+
+## Availability
+
+- Free for eligible users in the **United States, Canada, Australia and South Korea** from December 14. Google says more countries will follow early next year.
+- Works on Android, iOS, web, macOS and Windows.
+- To use it: open the Gemini app and pick the "Agent" tab in the left menu.
+
+## Safety
+
+Important actions such as sending messages or completing purchases require approval by voice or a single tap. You can follow progress in the "Activity" section and take over. Web tasks run in hardware-isolated virtual machines in Google’s cloud.
+
+## Gemini Live
+
+Google also upgraded Gemini Live, free on Android and iOS in more than 70 languages (for now excluding the UK and the European Economic Area). It can use your camera or screen and keeps working on tasks after you hang up.
+
+For readers in Mexico and the rest of Latin America: the agent is not yet available in the region; the new Gemini Live is.`,
+      pt: `Em 14 de dezembro de 2026, o Google apresentou um novo **agente do Gemini**, uma aba no app do Gemini que reúne perguntas rápidas, planos e tarefas em segundo plano em uma única conversa que lembra onde você parou.
+
+## O que ele faz
+
+- Prepara um resumo matinal com seu e-mail e agenda, e avisa sobre faturas em aberto, compromissos sobrepostos ou e-mails urgentes.
+- Trabalha com Gmail, Agenda, Drive e a web: compara preços, redige respostas e pesquisa informações.
+- Faz login em sites com o Gerenciador de Senhas do Google, monitora ofertas e paga com Google Pay (somente nos EUA).
+- Liga para empresas para pedir orçamentos ou reservas (somente EUA, Canadá, Austrália e Nova Zelândia).
+
+## Disponibilidade
+
+- Gratuito para usuários elegíveis nos **Estados Unidos, Canadá, Austrália e Coreia do Sul** desde 14 de dezembro. O Google diz que chegará a mais países no início do próximo ano.
+- Funciona em Android, iOS, web, macOS e Windows.
+- Para usar: abra o app do Gemini e escolha a aba "Agent" no menu à esquerda.
+
+## Segurança
+
+Ações importantes, como enviar mensagens ou concluir compras, exigem aprovação por voz ou um toque. Você acompanha o progresso na seção "Activity" e pode assumir o controle. As tarefas na web rodam em máquinas virtuais isoladas por hardware na nuvem do Google.
+
+## Gemini Live
+
+O Google também atualizou o Gemini Live, gratuito no Android e no iOS em mais de 70 idiomas (por enquanto sem Reino Unido e Espaço Econômico Europeu). Ele pode usar a câmera ou compartilhar a tela e continua as tarefas mesmo depois que você desliga.
+
+Para leitores no Brasil e no resto da América Latina: o agente ainda não está disponível na região; o novo Gemini Live, sim.`,
+    },
+    fuentes: [
+      { nombre: 'Google (blog oficial): New Gemini agent (14/12/2026)', url: 'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/' },
+      { nombre: 'The Decoder: Google’s new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant (14/12/2026)', url: 'https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/' },
+    ],
+    relacionados: [{ pais: 'us' }, { pais: 'ca' }],
+  },
+
+  {
+    id: 'deepseek-v4-1-flash-1214',
+    seccion: 'investigacion',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'deepseek-v4-1-flash-1214-modelo-abierto',
+      en: 'deepseek-v4-1-flash-1214-open-model',
+      pt: 'deepseek-v4-1-flash-1214-modelo-aberto',
+    },
+    titulo: {
+      es: 'DeepSeek publica V4.1-Flash-1214: modelo abierto de 763.000 millones de parámetros con licencia MIT',
+      en: 'DeepSeek releases V4.1-Flash-1214: a 763-billion-parameter open model under the MIT license',
+      pt: 'DeepSeek publica V4.1-Flash-1214: modelo aberto de 763 bilhões de parâmetros com licença MIT',
+    },
+    resumen: {
+      es: 'La nueva versión del modelo de DeepSeek sube de 39,2 a 61,1 puntos en Terminal-Bench 4.1 frente a la versión de octubre, admite contexto de 1 millón de tokens y sus pesos se pueden descargar en Hugging Face.',
+      en: 'The new DeepSeek model version rises from 39.2 to 61.1 on Terminal-Bench 4.1 versus the October release, supports a 1-million-token context and its weights can be downloaded from Hugging Face.',
+      pt: 'A nova versão do modelo da DeepSeek sobe de 39,2 para 61,1 pontos no Terminal-Bench 4.1 em relação à versão de outubro, aceita contexto de 1 milhão de tokens e os pesos podem ser baixados no Hugging Face.',
+    },
+    cuerpo: {
+      es: `El laboratorio chino DeepSeek publicó en Hugging Face **DeepSeek-V4.1-Flash-1214**, una actualización de su modelo V4.1-Flash enfocada en programación y control de computadoras. Los pesos y el código están bajo licencia **MIT**, que permite uso comercial.
+
+## Datos técnicos
+
+- Parámetros totales: 763.000 millones (la ficha no indica cuántos se activan por token).
+- Contexto recomendado: 1 millón de tokens, con al menos 256.000 tokens de salida.
+- Formatos de pesos: BF16, F32, F8_E4M3 e I8.
+- Se puede servir con Transformers, vLLM, SGLang o Docker Model Runner.
+
+## Resultados que reporta DeepSeek
+
+| Prueba | V4.1-Flash-1017 | V4.1-Flash-1214 |
+|---|---|---|
+| Terminal-Bench 4.1 | 39,2 | 61,1 |
+| THU-ResearchMath | 42,7 | 65,7 |
+
+También reporta 83,3 en OSWorld V2.1 (en un subconjunto de 82 tareas sin conexión) y 46,5 en Terminal-Bench Science 0.1. Las pruebas de agentes de código se corrieron con Claude Code como entorno. THU-ResearchMath es una prueba privada de la Universidad Tsinghua de 65 problemas.
+
+Según la ficha, el modelo iguala aproximadamente a modelos abiertos varias veces más grandes, pero sigue detrás de los mejores modelos propietarios. La mejora principal está en las llamadas a herramientas en paralelo, que reducen idas y vueltas y acortan el tiempo total de cada tarea. El precio de la API no cambió, según The Neuron.
+
+Estas cifras las publica DeepSeek; no las hemos verificado de forma independiente.`,
+      en: `Chinese lab DeepSeek released **DeepSeek-V4.1-Flash-1214** on Hugging Face, an update to its V4.1-Flash model focused on coding and computer control. Weights and code are under the **MIT** license, which allows commercial use.
+
+## Technical details
+
+- Total parameters: 763 billion (the model card does not state how many are active per token).
+- Recommended context: 1 million tokens, with at least 256,000 output tokens.
+- Weight formats: BF16, F32, F8_E4M3 and I8.
+- Can be served with Transformers, vLLM, SGLang or Docker Model Runner.
+
+## Results reported by DeepSeek
+
+| Benchmark | V4.1-Flash-1017 | V4.1-Flash-1214 |
+|---|---|---|
+| Terminal-Bench 4.1 | 39.2 | 61.1 |
+| THU-ResearchMath | 42.7 | 65.7 |
+
+It also reports 83.3 on OSWorld V2.1 (on an 82-task offline subset) and 46.5 on Terminal-Bench Science 0.1. Coding-agent benchmarks were run with Claude Code as the harness. THU-ResearchMath is a private 65-problem Tsinghua University benchmark.
+
+According to the model card, the model roughly matches open models several times its size but still trails the leading proprietary models. The main improvement is parallel tool calling, which cuts round trips and shortens end-to-end task time. API pricing is unchanged, according to The Neuron.
+
+These figures are published by DeepSeek; we have not verified them independently.`,
+      pt: `O laboratório chinês DeepSeek publicou no Hugging Face o **DeepSeek-V4.1-Flash-1214**, uma atualização do modelo V4.1-Flash focada em programação e controle de computadores. Pesos e código estão sob licença **MIT**, que permite uso comercial.
+
+## Dados técnicos
+
+- Parâmetros totais: 763 bilhões (a ficha não informa quantos são ativados por token).
+- Contexto recomendado: 1 milhão de tokens, com pelo menos 256 mil tokens de saída.
+- Formatos dos pesos: BF16, F32, F8_E4M3 e I8.
+- Pode ser servido com Transformers, vLLM, SGLang ou Docker Model Runner.
+
+## Resultados informados pela DeepSeek
+
+| Teste | V4.1-Flash-1017 | V4.1-Flash-1214 |
+|---|---|---|
+| Terminal-Bench 4.1 | 39,2 | 61,1 |
+| THU-ResearchMath | 42,7 | 65,7 |
+
+A empresa também informa 83,3 no OSWorld V2.1 (em um subconjunto offline de 82 tarefas) e 46,5 no Terminal-Bench Science 0.1. Os testes de agentes de código usaram o Claude Code como ambiente. O THU-ResearchMath é um teste privado da Universidade Tsinghua com 65 problemas.
+
+Segundo a ficha, o modelo equivale aproximadamente a modelos abertos várias vezes maiores, mas ainda fica atrás dos melhores modelos proprietários. A principal melhoria são as chamadas de ferramentas em paralelo, que reduzem idas e vindas e encurtam o tempo total de cada tarefa. O preço da API não mudou, segundo o The Neuron.
+
+Esses números são publicados pela DeepSeek; não os verificamos de forma independente.`,
+    },
+    fuentes: [
+      { nombre: 'Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214 (ficha del modelo)', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214' },
+      { nombre: 'The Neuron: Everything that happened in AI today, December 15, 2026', url: 'https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/' },
+    ],
+    relacionados: [],
+  },
+
+  {
+    id: 'tutorial-openai-skydive',
+    seccion: 'tutoriales',
+    tipo: 'TechArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'como-usar-openai-skydive-en-mac',
+      en: 'how-to-use-openai-skydive-on-mac',
+      pt: 'como-usar-openai-skydive-no-mac',
+    },
+    titulo: {
+      es: 'Cómo empezar a usar Skydive, el nuevo asistente de OpenAI que maneja tu Mac',
+      en: 'How to get started with Skydive, OpenAI’s new assistant that operates your Mac',
+      pt: 'Como começar a usar o Skydive, o novo assistente da OpenAI que opera seu Mac',
+    },
+    resumen: {
+      es: 'Guía paso a paso para activar Skydive en la app de ChatGPT para macOS: quién puede usarlo, cómo iniciarlo, cómo detenerlo y cuántas horas por semana incluye cada plan, según OpenAI.',
+      en: 'Step-by-step guide to turning on Skydive in the ChatGPT app for macOS: who can use it, how to start and stop it, and how many hours per week each plan includes, according to OpenAI.',
+      pt: 'Guia passo a passo para ativar o Skydive no app do ChatGPT para macOS: quem pode usar, como iniciar e parar, e quantas horas por semana cada plano inclui, segundo a OpenAI.',
+    },
+    cuerpo: {
+      es: `OpenAI presentó el 14 de diciembre de 2026 **Skydive**, una función de la app de ChatGPT para Mac que ve tu pantalla en tiempo real y hace clics, escribe y navega entre aplicaciones mientras tú miras. Se le dan instrucciones escribiendo o hablando.
+
+## Antes de empezar: ¿lo puedes usar?
+
+- Solo funciona en la **app de escritorio de ChatGPT para macOS**. OpenAI dice que la versión para Windows llegará "pronto".
+- Está disponible para todos los usuarios **Pro** fuera del Espacio Económico Europeo, Reino Unido y Suiza, y para todos los usuarios **Business Premium** en el mundo. Eso incluye a usuarios Pro de México y el resto de América.
+
+## Paso a paso
+
+1. Actualiza la app de escritorio de ChatGPT a la versión más reciente.
+2. Haz clic en el nuevo ícono de Skydive, abajo a la izquierda de la app, a la derecha de tu foto de perfil.
+3. Las siguientes veces puedes abrir una sesión desde ese ícono, desde el Dock o con un atajo de teclado.
+4. Dile qué hacer escribiendo o hablando. Puedes cambiar entre voz y texto en la misma sesión.
+5. Mira lo que hace y corrígelo sobre la marcha. Si mueves el mouse, recuperas el control.
+
+## Cómo detenerlo
+
+Usa el botón de detener en pantalla o presiona **Escape dos veces**. Antes de acciones delicadas, como enviar un mensaje o borrar archivos para siempre, Skydive hace una pausa de unos segundos y te pide revisar.
+
+## Cuánto tiempo incluye cada plan
+
+Horas por semana si usas todo tu límite solo en Skydive:
+
+| Plan | Horas por semana |
+|---|---|
+| Pro 100 | 5 |
+| Pro 200 | 10 |
+| Pro 500 (velocidad normal) | 25 |
+| Pro 500 (velocidad máxima) | 2,7 |
+| Business Premium | 5 |
+
+## Privacidad
+
+Según OpenAI, las imágenes de pantalla, el video y el audio del micrófono no se guardan durante el uso. Si los controles de seguridad detectan algo, pueden conservar una transcripción, un resumen en texto de la pantalla y un registro de acciones.
+
+## Qué tan rápido es
+
+OpenAI dice que responde 17 veces más rápido (26 en el nivel más veloz) que el uso de computadora anterior de ChatGPT, y que en la prueba OSWorld 2.1 tuvo una precisión parecida pero terminó las tareas en unos 2 minutos en vez de 11. La velocidad real depende de qué tan rápido respondan tus apps y sitios web.`,
+      en: `On December 14, 2026, OpenAI introduced **Skydive**, a feature of the ChatGPT app for Mac that sees your screen in real time and clicks, types and moves between apps while you watch. You give it instructions by typing or speaking.
+
+## Before you start: can you use it?
+
+- It only works in the **ChatGPT desktop app for macOS**. OpenAI says Windows is coming "soon."
+- It is available to all **Pro** users outside the European Economic Area, the UK and Switzerland, and to all **Business Premium** users worldwide. That includes Pro users in the US, Canada, Mexico and the rest of the Americas.
+
+## Step by step
+
+1. Update the ChatGPT desktop app to the latest version.
+2. Click the new Skydive icon at the bottom left of the app, to the right of your profile picture.
+3. Next time you can start a session from that icon, from the Dock or with a keyboard shortcut.
+4. Tell it what to do by typing or speaking. You can switch between voice and text in the same session.
+5. Watch what it does and correct it as it goes. Moving the mouse gives you control back.
+
+## How to stop it
+
+Use the on-screen stop button or press **Escape twice**. Before sensitive actions, such as sending a message or permanently deleting files, Skydive pauses for a few seconds and asks you to review.
+
+## How much time each plan includes
+
+Hours per week if you spend your whole allowance on Skydive:
+
+| Plan | Hours per week |
+|---|---|
+| Pro 100 | 5 |
+| Pro 200 | 10 |
+| Pro 500 (Default speed) | 25 |
+| Pro 500 (Fastest speed) | 2.7 |
+| Business Premium | 5 |
+
+## Privacy
+
+According to OpenAI, screen images, video and microphone audio are not saved during use. If safety checks flag a concern, a transcript, a text summary of the screen and an action record may be kept.
+
+## How fast it is
+
+OpenAI says it responds 17 times faster (26 on the fastest tier) than ChatGPT’s previous computer use, and that on the OSWorld 2.1 benchmark it had similar accuracy but finished tasks in about 2 minutes instead of 11. Real speed depends on how fast your apps and websites respond.`,
+      pt: `Em 14 de dezembro de 2026, a OpenAI apresentou o **Skydive**, um recurso do app do ChatGPT para Mac que vê sua tela em tempo real e clica, digita e navega entre aplicativos enquanto você observa. As instruções são dadas por texto ou voz.
+
+## Antes de começar: você pode usar?
+
+- Funciona apenas no **app de desktop do ChatGPT para macOS**. A OpenAI diz que a versão para Windows chegará "em breve".
+- Está disponível para todos os usuários **Pro** fora do Espaço Econômico Europeu, Reino Unido e Suíça, e para todos os usuários **Business Premium** no mundo. Isso inclui usuários Pro no Brasil e no resto das Américas.
+
+## Passo a passo
+
+1. Atualize o app de desktop do ChatGPT para a versão mais recente.
+2. Clique no novo ícone do Skydive, no canto inferior esquerdo do app, à direita da sua foto de perfil.
+3. Nas próximas vezes, inicie uma sessão por esse ícone, pelo Dock ou por um atalho de teclado.
+4. Diga o que fazer por texto ou voz. Dá para alternar entre os dois na mesma sessão.
+5. Acompanhe o que ele faz e corrija no caminho. Se você mexer o mouse, retoma o controle.
+
+## Como parar
+
+Use o botão de parar na tela ou aperte **Escape duas vezes**. Antes de ações delicadas, como enviar uma mensagem ou apagar arquivos definitivamente, o Skydive pausa alguns segundos e pede sua revisão.
+
+## Quanto tempo cada plano inclui
+
+Horas por semana se você usar todo o seu limite só no Skydive:
+
+| Plano | Horas por semana |
+|---|---|
+| Pro 100 | 5 |
+| Pro 200 | 10 |
+| Pro 500 (velocidade padrão) | 25 |
+| Pro 500 (velocidade máxima) | 2,7 |
+| Business Premium | 5 |
+
+## Privacidade
+
+Segundo a OpenAI, imagens da tela, vídeo e áudio do microfone não são salvos durante o uso. Se as verificações de segurança detectarem algo, podem ser mantidos uma transcrição, um resumo em texto da tela e um registro das ações.
+
+## Qual a velocidade
+
+A OpenAI diz que ele responde 17 vezes mais rápido (26 no nível mais veloz) que o uso de computador anterior do ChatGPT, e que no teste OSWorld 2.1 teve precisão parecida, mas concluiu as tarefas em cerca de 2 minutos em vez de 11. A velocidade real depende de quão rápido seus apps e sites respondem.`,
+    },
+    fuentes: [
+      { nombre: 'OpenAI: Meet Skydive (14/12/2026)', url: 'https://openai.com/index/meet-skydive/' },
+    ],
+    relacionados: [],
+  },
+
+  {
+    id: 'opinion-regular-ia-g20-microsoft',
+    seccion: 'opinion',
+    tipo: 'OpinionNewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'regular-la-ia-trump-contra-microsoft-y-america-latina',
+      en: 'regulating-ai-trump-versus-microsoft-and-latin-america',
+      pt: 'regular-a-ia-trump-contra-microsoft-e-america-latina',
+    },
+    titulo: {
+      es: 'Opinión: Trump dice no a las reglas globales de IA, pero hasta Microsoft pide leyes. América Latina no debe esperar',
+      en: 'Opinion: Trump says no to global AI rules, but even Microsoft wants laws. Latin America should not wait',
+      pt: 'Opinião: Trump diz não a regras globais de IA, mas até a Microsoft pede leis. A América Latina não deve esperar',
+    },
+    resumen: {
+      es: 'Análisis de la redacción: mientras Trump rechaza en el G20 un régimen global de IA, el presidente de Microsoft, Brad Smith, pide al Congreso de EE. UU. una ley de seguridad de IA en 2027. Qué significa para la región.',
+      en: 'Editorial analysis: while Trump rejects a global AI regime at the G20, Microsoft president Brad Smith asks the US Congress for an AI safety law in 2027. What it means for the region.',
+      pt: 'Análise da redação: enquanto Trump rejeita no G20 um regime global de IA, o presidente da Microsoft, Brad Smith, pede ao Congresso dos EUA uma lei de segurança de IA em 2027. O que isso significa para a região.',
+    },
+    cuerpo: {
+      es: `*Este texto es una opinión de la redacción de Noticias IA. Los hechos citados están enlazados al final.*
+
+En la misma semana, dos voces muy cercanas al centro de la industria estadounidense de IA dijeron cosas opuestas.
+
+El 15 de diciembre, en la cumbre del G20 en Doral, Florida, Donald Trump dijo que Estados Unidos "rechaza totalmente" cualquier intento de construir un régimen globalista para restringir o regular en exceso la IA, aunque se mostró abierto a pactar algunos límites con China.
+
+Una semana antes, el 8 de diciembre, Brad Smith, presidente de Microsoft, publicó un documento con cinco prioridades: límites a las capacidades más peligrosas de la IA, reglas de seguridad para los modelos de frontera, esfuerzos de la industria contra el mal uso, resiliencia y respuesta a incidentes, y cooperación internacional. Pidió al próximo Congreso una ley amplia y bipartidista en los primeros seis meses de 2027. "No deberíamos esperar", dijo.
+
+## Lo que vemos
+
+Cuando una de las empresas que más gana con la IA pide reglas, la discusión ya no es si regular, sino quién pone las reglas y con qué alcance. Si Washington y Pekín acuerdan límites entre ellos, como sugirió Trump, el resto del continente recibirá reglas escritas por otros.
+
+En el G20, Claudia Sheinbaum dijo que la IA debe servir a las personas, y Mark Carney advirtió sobre la IA como herramienta de ataques cibernéticos. Son posiciones razonables, pero aún no hay una voz latinoamericana común sobre la IA.
+
+## Nuestra propuesta
+
+1. Que México, Brasil, Canadá y Argentina, los países de América en el G20 además de EE. UU., lleven una postura conjunta mínima a la presidencia británica del G20 en 2027, que pondrá la IA en primer lugar.
+2. Que cada país publique qué modelos de IA usa su gobierno y para qué.
+3. Que las reglas de seguridad no frenen a las startups locales que, como la brasileña Jumpad, construyen IA que se queda dentro de la empresa y no entrega los datos.
+
+La IA no va a esperar a que la región se ponga de acuerdo. Las reglas tampoco.`,
+      en: `*This is an opinion piece by the Noticias IA editorial team. The facts cited are linked at the end.*
+
+In the same week, two voices close to the center of the US AI industry said opposite things.
+
+On December 15, at the G20 summit in Doral, Florida, Donald Trump said the United States "totally rejects" any attempt to build a globalist regime to restrict or over-regulate AI, although he was open to agreeing some limits with China.
+
+A week earlier, on December 8, Microsoft president Brad Smith published a paper with five priorities: limits on the most dangerous AI capabilities, safety rules for frontier models, industry efforts against misuse, resilience and incident response, and international cooperation. He asked the next Congress for a broad bipartisan law within the first six months of 2027. "We should not wait," he said.
+
+## What we see
+
+When one of the companies that earns most from AI asks for rules, the debate is no longer whether to regulate, but who writes the rules and how far they reach. If Washington and Beijing agree limits between themselves, as Trump suggested, the rest of the hemisphere will receive rules written by others.
+
+At the G20, Claudia Sheinbaum said AI should serve people, and Mark Carney warned about AI as a tool for cyberattacks. These are reasonable positions, but there is still no common Latin American voice on AI.
+
+## Our proposal
+
+1. Mexico, Brazil, Canada and Argentina, the G20 members in the Americas besides the US, should bring a minimal joint position to the UK’s 2027 G20 presidency, which will put AI first.
+2. Each country should publish which AI models its government uses and for what.
+3. Safety rules should not hold back local startups that, like Brazil’s Jumpad, build AI that stays inside the company and does not hand over data.
+
+AI will not wait for the region to agree. Neither will the rules.`,
+      pt: `*Este texto é uma opinião da redação do Noticias IA. Os fatos citados estão com links no final.*
+
+Na mesma semana, duas vozes muito próximas do centro da indústria de IA dos EUA disseram coisas opostas.
+
+Em 15 de dezembro, na cúpula do G20 em Doral, na Flórida, Donald Trump disse que os Estados Unidos "rejeitam totalmente" qualquer tentativa de construir um regime globalista para restringir ou regular em excesso a IA, embora tenha se mostrado aberto a combinar alguns limites com a China.
+
+Uma semana antes, em 8 de dezembro, Brad Smith, presidente da Microsoft, publicou um documento com cinco prioridades: limites às capacidades mais perigosas da IA, regras de segurança para modelos de fronteira, esforços da indústria contra o mau uso, resiliência e resposta a incidentes, e cooperação internacional. Ele pediu ao próximo Congresso uma lei ampla e bipartidária nos primeiros seis meses de 2027. "Não deveríamos esperar", disse.
+
+## O que vemos
+
+Quando uma das empresas que mais ganham com a IA pede regras, o debate já não é se regular, e sim quem escreve as regras e com que alcance. Se Washington e Pequim combinarem limites entre si, como sugeriu Trump, o resto do continente receberá regras escritas por outros.
+
+No G20, Claudia Sheinbaum disse que a IA deve servir às pessoas, e Mark Carney alertou sobre a IA como ferramenta de ataques cibernéticos. São posições razoáveis, mas ainda não existe uma voz latino-americana comum sobre IA.
+
+## Nossa proposta
+
+1. Que México, Brasil, Canadá e Argentina, os países das Américas no G20 além dos EUA, levem uma posição conjunta mínima à presidência britânica do G20 em 2027, que colocará a IA em primeiro lugar.
+2. Que cada país publique quais modelos de IA seu governo usa e para quê.
+3. Que as regras de segurança não freiem startups locais que, como a brasileira Jumpad, constroem IA que fica dentro da empresa e não entrega os dados.
+
+A IA não vai esperar a região entrar em acordo. As regras também não.`,
+    },
+    fuentes: [
+      { nombre: 'Nextgov/FCW: Microsoft president calls for AI regulation: ‘We should not wait’ (08/12/2026)', url: 'https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/' },
+      { nombre: 'Associated Press vía BNN Bloomberg: Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation (15/12/2026)', url: 'https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/15/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/' },
+      { nombre: 'BNN Bloomberg: Carney meets Lula and Sheinbaum on sidelines of Trump-led leaders’ summit (15/12/2026)', url: 'https://www.bnnbloomberg.ca/tariffs/2026/12/15/carney-to-meet-with-lula-and-sheinbaum-trump-says-he-doesnt-respect-some-leaders-live-g20-updates/' },
+    ],
+    relacionados: [{ pais: 'us' }, { mx: true }, { pais: 'br' }, { pais: 'ca' }, { pais: 'ar' }],
+  },
+
+  {
+    id: 'gitex-ai-latam-2027',
+    seccion: 'eventos',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'gitex-ai-latam-2027-sao-paulo',
+      en: 'gitex-ai-latam-2027-sao-paulo',
+      pt: 'gitex-ai-latam-2027-sao-paulo',
+    },
+    titulo: {
+      es: 'GITEX AI LATAM 2027: la feria de IA será el 16 y 17 de marzo en São Paulo',
+      en: 'GITEX AI LATAM 2027: the AI fair will be held March 16–17 in São Paulo',
+      pt: 'GITEX AI LATAM 2027: a feira de IA será em 16 e 17 de março em São Paulo',
+    },
+    resumen: {
+      es: 'La edición latinoamericana de GITEX, con la IA como tema central, se celebrará en el Anhembi Convention Center de São Paulo, Brasil, con concursos de startups como AI 100 y LATAM 100.',
+      en: 'The Latin American edition of GITEX, with AI as its central theme, will take place at the Anhembi Convention Center in São Paulo, Brazil, with startup competitions such as AI 100 and LATAM 100.',
+      pt: 'A edição latino-americana do GITEX, com IA como tema central, acontecerá no Anhembi Convention Center, em São Paulo, com competições de startups como AI 100 e LATAM 100.',
+    },
+    cuerpo: {
+      es: `**GITEX AI LATAM** (también llamada GITEX LATAM) tendrá su edición 2027 el **16 y 17 de marzo de 2027**, de 9:00 a 19:00, en el **Anhembi Convention Center** (Distrito Anhembi) de **São Paulo, Brasil**, según el sitio oficial del evento.
+
+## Datos clave
+
+- Organiza: KAOUN International, filial de inD, empresa del Dubai World Trade Centre (DWTC) e Informa. Anfitrión: Ayuntamiento de São Paulo.
+- Temas de IA: "Agentic AI & Enterprise Frontier" (IA agéntica y empresas) y "Sovereign AI & National Capability" (IA soberana y capacidad nacional). También habrá ciberseguridad, computación cuántica, centros de datos y fintech.
+- Startups: el programa STARTUPS NORTH STAR LATAM incluye los concursos de pitch LATAM 100, AI 100 y Supernova Startups Pitch Competition.
+- Acceso: solo para profesionales y mayores de 18 años. Los visitantes se preregistran en el sitio con el formulario "Register to Visit" y luego eligen tipo de entrada. Empresas y startups pueden reservar espacio como expositores.
+
+## Qué no sabemos todavía
+
+El sitio oficial aún no publica cifras de asistentes, expositores ni precios de entradas. Las agregaremos cuando estén disponibles.
+
+## Por qué importa
+
+Es una de las ferias de tecnología más grandes del mundo con edición propia en América Latina, y pone la IA en el centro justo cuando los fondos de la región, como Kaszek, apuestan por startups de IA con Brasil y México como mercados principales.`,
+      en: `**GITEX AI LATAM** (also called GITEX LATAM) will hold its 2027 edition on **March 16–17, 2027**, from 9 AM to 7 PM, at the **Anhembi Convention Center** (Distrito Anhembi) in **São Paulo, Brazil**, according to the event’s official website.
+
+## Key facts
+
+- Organizer: KAOUN International, an affiliate of inD, a Dubai World Trade Centre (DWTC) Informa company. Host: São Paulo City Hall.
+- AI themes: "Agentic AI & Enterprise Frontier" and "Sovereign AI & National Capability." Cybersecurity, quantum computing, data centers and fintech are also on the program.
+- Startups: the STARTUPS NORTH STAR LATAM program includes the LATAM 100, AI 100 and Supernova Startups Pitch Competition.
+- Admission: trade and business professionals only, 18 and over. Visitors pre-register on the website through the "Register to Visit" form and then pick a ticket type. Companies and startups can book exhibition space.
+
+## What we don’t know yet
+
+The official site does not yet publish attendance, exhibitor numbers or ticket prices. We will add them when available.
+
+## Why it matters
+
+It is one of the world’s largest tech fairs with its own Latin American edition, and it puts AI at the center just as regional funds such as Kaszek bet on AI startups with Brazil and Mexico as their main markets.`,
+      pt: `O **GITEX AI LATAM** (também chamado GITEX LATAM) terá sua edição 2027 em **16 e 17 de março de 2027**, das 9h às 19h, no **Anhembi Convention Center** (Distrito Anhembi), em **São Paulo**, segundo o site oficial do evento.
+
+## Dados principais
+
+- Organização: KAOUN International, afiliada da inD, empresa do Dubai World Trade Centre (DWTC) e da Informa. Anfitriã: Prefeitura de São Paulo.
+- Temas de IA: "Agentic AI & Enterprise Frontier" (IA agêntica e empresas) e "Sovereign AI & National Capability" (IA soberana e capacidade nacional). Também haverá cibersegurança, computação quântica, data centers e fintech.
+- Startups: o programa STARTUPS NORTH STAR LATAM inclui as competições de pitch LATAM 100, AI 100 e Supernova Startups Pitch Competition.
+- Acesso: apenas para profissionais e maiores de 18 anos. Os visitantes fazem o pré-cadastro no site pelo formulário "Register to Visit" e depois escolhem o tipo de ingresso. Empresas e startups podem reservar espaço como expositoras.
+
+## O que ainda não sabemos
+
+O site oficial ainda não publica números de público, expositores nem preços de ingressos. Vamos incluí-los quando estiverem disponíveis.
+
+## Por que importa
+
+É uma das maiores feiras de tecnologia do mundo com edição própria na América Latina, e coloca a IA no centro justamente quando fundos da região, como a Kaszek, apostam em startups de IA com Brasil e México como principais mercados.`,
+    },
+    fuentes: [
+      { nombre: 'GITEX LATAM (sitio oficial)', url: 'https://www.gitexlatam.com/' },
+      { nombre: 'Wikipedia: GITEX AI LATAM', url: 'https://en.wikipedia.org/wiki/GITEX_AI_LATAM' },
+      { nombre: 'Bloomberg Línea: Kaszek recauda US$650 millones para invertir en startups de IA en América Latina (24/11/2026)', url: 'https://www.bloomberglinea.com/latinoamerica/kaszek-recauda-us650-millones-para-invertir-en-startups-de-ia-en-america-latina/' },
+    ],
+    relacionados: [{ pais: 'br', region: 'sao-paulo' }, { pais: 'br' }],
+  },
+
+  {
+    id: 'mitic-paraguay-cursos-ia-gratis',
+    seccion: 'empleos',
+    tipo: 'NewsArticle',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'paraguay-mitic-cursos-gratis-ia-python-ciberseguridad',
+      en: 'paraguay-mitic-free-courses-ai-python-cybersecurity',
+      pt: 'paraguai-mitic-cursos-gratis-ia-python-ciberseguranca',
+    },
+    titulo: {
+      es: 'Paraguay abre siete cursos virtuales gratis de IA, ciberseguridad y Python',
+      en: 'Paraguay opens seven free online courses in AI, cybersecurity and Python',
+      pt: 'Paraguai abre sete cursos on-line gratuitos de IA, cibersegurança e Python',
+    },
+    resumen: {
+      es: 'El Ministerio de Tecnologías de la Información y Comunicación (MITIC) de Paraguay ofrece tres cursos de IA de 20 horas, dos de ciberseguridad y dos de análisis de datos con Python, gratis y a tu ritmo en cursos.gov.py.',
+      en: 'Paraguay’s Ministry of Information and Communication Technologies (MITIC) offers three 20-hour AI courses, two in cybersecurity and two in data analysis with Python, free and self-paced at cursos.gov.py.',
+      pt: 'O Ministério de Tecnologias da Informação e Comunicação (MITIC) do Paraguai oferece três cursos de IA de 20 horas, dois de cibersegurança e dois de análise de dados com Python, grátis e no seu ritmo em cursos.gov.py.',
+    },
+    cuerpo: {
+      es: `El **Ministerio de Tecnologías de la Información y Comunicación (MITIC)** de Paraguay anunció siete nuevos cursos virtuales y gratuitos, según publicó el diario La Nación de Paraguay el 10 de diciembre de 2026.
+
+## Los cursos
+
+**Inteligencia artificial (20 horas cada uno):**
+
+- IA Práctica para Principiantes: productividad, calidad y seguridad (para personas sin formación técnica).
+- IA para Equipos: documentación, procesos y automatización inicial.
+- IA para Productos y Servicios: diseño, seguridad y gobernanza.
+
+**Ciberseguridad (30 horas cada uno, sobre todo para profesionales de tecnología):**
+
+- Ciberseguridad en Aplicaciones Web: OWASP Top 10 (Web).
+- Ciberseguridad en Aplicaciones Web: OWASP Top 10 (API).
+
+**Análisis de datos con Python (20 horas cada uno):**
+
+- Un curso inicial sobre manejo de archivos Excel y CSV, organización de datos, indicadores y visualizaciones.
+- Análisis de Datos con Python II: Marketing Digital para Emprendedores.
+
+## Cómo inscribirse
+
+1. Entra a cursos.gov.py y regístrate gratis.
+2. Con tu usuario accedes al Campus Virtual del MITIC, donde está el catálogo completo.
+3. Los cursos son virtuales y autogestionados: avanzas a tu ritmo.
+
+## Lo que no está confirmado
+
+La nota de La Nación no indica fechas de cierre de inscripción, si se entrega certificado, ni si pueden inscribirse personas fuera de Paraguay. Conviene revisarlo en el propio sitio antes de registrarse.`,
+      en: `Paraguay’s **Ministry of Information and Communication Technologies (MITIC)** announced seven new free online courses, the Paraguayan newspaper La Nación reported on December 10, 2026. Courses are taught in Spanish.
+
+## The courses
+
+**Artificial intelligence (20 hours each):**
+
+- Practical AI for Beginners: productivity, quality and safety (for people with no technical background).
+- AI for Teams: documentation, processes and introductory automation.
+- AI for Products and Services: design, safety and governance.
+
+**Cybersecurity (30 hours each, mainly for tech professionals):**
+
+- Web Application Cybersecurity: OWASP Top 10 (Web).
+- Web Application Cybersecurity: OWASP Top 10 (API).
+
+**Data analysis with Python (20 hours each):**
+
+- An introductory course on working with Excel and CSV files, organizing data, indicators and visualizations.
+- Data Analysis with Python II: Digital Marketing for Entrepreneurs.
+
+## How to sign up
+
+1. Go to cursos.gov.py and register for free.
+2. Your account gives you access to MITIC’s Virtual Campus, where the full catalog is listed.
+3. Courses are online and self-paced.
+
+## Not confirmed
+
+La Nación’s report does not state enrollment deadlines, whether a certificate is issued, or whether people outside Paraguay can enroll. Check the site itself before registering.`,
+      pt: `O **Ministério de Tecnologias da Informação e Comunicação (MITIC)** do Paraguai anunciou sete novos cursos on-line e gratuitos, segundo o jornal paraguaio La Nación em 10 de dezembro de 2026. Os cursos são em espanhol.
+
+## Os cursos
+
+**Inteligência artificial (20 horas cada):**
+
+- IA Prática para Iniciantes: produtividade, qualidade e segurança (para quem não tem formação técnica).
+- IA para Equipes: documentação, processos e automação inicial.
+- IA para Produtos e Serviços: design, segurança e governança.
+
+**Cibersegurança (30 horas cada, principalmente para profissionais de tecnologia):**
+
+- Cibersegurança em Aplicações Web: OWASP Top 10 (Web).
+- Cibersegurança em Aplicações Web: OWASP Top 10 (API).
+
+**Análise de dados com Python (20 horas cada):**
+
+- Um curso inicial sobre arquivos Excel e CSV, organização de dados, indicadores e visualizações.
+- Análise de Dados com Python II: Marketing Digital para Empreendedores.
+
+## Como se inscrever
+
+1. Acesse cursos.gov.py e cadastre-se gratuitamente.
+2. Com seu usuário você entra no Campus Virtual do MITIC, onde está o catálogo completo.
+3. Os cursos são on-line e autogeridos: você avança no seu ritmo.
+
+## O que não está confirmado
+
+A matéria do La Nación não informa prazos de inscrição, se há certificado, nem se pessoas fora do Paraguai podem se inscrever. Vale conferir no próprio site antes de se cadastrar.`,
+    },
+    fuentes: [
+      { nombre: 'La Nación (Paraguay): Anuncian siete nuevos cursos gratuitos virtuales con foco en inteligencia artificial (10/12/2026)', url: 'https://www.lanacion.com.py/negocios/2026/12/10/anuncian-siete-nuevos-cursos-gratuitos-virtuales-con-foco-en-inteligencia-artificial/' },
+    ],
+    relacionados: [{ pais: 'py' }, { pais: 'py', region: 'asuncion' }],
+  },
+
+  {
+    id: 'blog-cloudflare-8600-millones-ia',
+    seccion: 'blog',
+    tipo: 'BlogPosting',
+    fecha: '2026-12-15',
+    slug: {
+      es: 'cloudflare-contrato-8600-millones-empresa-ia',
+      en: 'cloudflare-8-6-billion-ai-company-contract',
+      pt: 'cloudflare-contrato-8-6-bilhoes-empresa-ia',
+    },
+    titulo: {
+      es: 'Cloudflare firma un contrato de US$8.600 millones con una empresa de IA: por qué los agentes necesitan CPU',
+      en: 'Cloudflare signs an US$8.6 billion contract with an AI company: why agents need CPUs',
+      pt: 'Cloudflare fecha contrato de US$ 8,6 bilhões com uma empresa de IA: por que os agentes precisam de CPU',
+    },
+    resumen: {
+      es: 'Cloudflare informó a la SEC un acuerdo de siete años por más de US$8.600 millones con una empresa estadounidense de IA que no nombró, para dar cómputo de CPU a flujos de trabajo de agentes de IA.',
+      en: 'Cloudflare told the SEC about a seven-year deal worth more than US$8.6 billion with an unnamed US AI company, to provide CPU compute for AI agent workflows.',
+      pt: 'A Cloudflare informou à SEC um acordo de sete anos de mais de US$ 8,6 bilhões com uma empresa de IA dos EUA não identificada, para fornecer computação em CPU para fluxos de agentes de IA.',
+    },
+    cuerpo: {
+      es: `Cuando se habla de infraestructura de IA casi siempre se piensa en GPU. Por eso llama la atención el anuncio que Cloudflare presentó a la SEC el 14 de diciembre de 2026: un contrato de **más de US$8.600 millones a siete años** con una "empresa líder de IA con sede en EE. UU.", cuyo nombre no reveló, para dar **cómputo de CPU** a flujos de trabajo de agentes de IA.
+
+## Los números
+
+- US$7.900 millones por infraestructura de cómputo de CPU.
+- Más de US$750 millones adicionales en servicios en la nube.
+- Valor anual promedio: más de US$1.200 millones.
+- Cloudflare espera entregar cerca del 45% de la capacidad al cierre del segundo trimestre fiscal de 2027 y el total a fines de 2027.
+- Inversión extra estimada: unos US$2.300 millones, que la empresa dice poder pagar con los US$5.100 millones en efectivo y valores que tenía al cierre del tercer trimestre de 2026.
+
+Matthew Prince, director general de Cloudflare, dijo que su plataforma Workers es "perfecta para entregar también parte del cómputo más denso y de mayor rendimiento del mundo".
+
+## Por qué CPU y no solo GPU
+
+Las GPU entrenan y ejecutan los modelos. Pero un agente de IA hace mucho más que generar texto: abre páginas, llama a herramientas, ejecuta código y espera respuestas. Ese trabajo alrededor del modelo corre en CPU. Lo vimos esta misma semana: Google dice que su nuevo agente de Gemini ejecuta las tareas web en máquinas virtuales aisladas en su nube. Mientras más agentes haya, más CPU se necesita.
+
+## Nota de transparencia
+
+Noticias IA está alojado en Cloudflare Pages, en el plan gratuito. No tenemos relación comercial con Cloudflare más allá de eso.`,
+      en: `When people talk about AI infrastructure they almost always mean GPUs. That is why Cloudflare’s filing with the SEC on December 14, 2026 stands out: a contract worth **more than US$8.6 billion over seven years** with a "leading U.S.-based AI company," which it did not name, to provide **CPU compute** for AI agent workflows.
+
+## The numbers
+
+- US$7.9 billion for CPU compute infrastructure.
+- More than US$750 million more in cloud services.
+- Average annual value: more than US$1.2 billion.
+- Cloudflare expects to deliver about 45% of the capacity by the end of fiscal Q2 2027 and all of it by the end of 2027.
+- Estimated extra capital spending: about US$2.3 billion, which the company says it can fund from the US$5.1 billion in cash and securities it held at the end of Q3 2026.
+
+Cloudflare CEO Matthew Prince said its Workers platform is "perfect to also deliver some of the densest, high performance compute in the world."
+
+## Why CPUs and not just GPUs
+
+GPUs train and run the models. But an AI agent does much more than generate text: it opens pages, calls tools, runs code and waits for responses. That work around the model runs on CPUs. We saw it this very week: Google says its new Gemini agent runs web tasks in isolated virtual machines in its cloud. The more agents there are, the more CPU is needed.
+
+## Disclosure
+
+Noticias IA is hosted on Cloudflare Pages, on the free plan. We have no other business relationship with Cloudflare.`,
+      pt: `Quando se fala de infraestrutura de IA, quase sempre se pensa em GPU. Por isso chama a atenção o comunicado que a Cloudflare apresentou à SEC em 14 de dezembro de 2026: um contrato de **mais de US$ 8,6 bilhões em sete anos** com uma "empresa líder de IA com sede nos EUA", cujo nome não revelou, para fornecer **computação em CPU** a fluxos de trabalho de agentes de IA.
+
+## Os números
+
+- US$ 7,9 bilhões em infraestrutura de computação em CPU.
+- Mais de US$ 750 milhões adicionais em serviços de nuvem.
+- Valor anual médio: mais de US$ 1,2 bilhão.
+- A Cloudflare espera entregar cerca de 45% da capacidade até o fim do segundo trimestre fiscal de 2027 e o total até o fim de 2027.
+- Investimento extra estimado: cerca de US$ 2,3 bilhões, que a empresa diz poder pagar com os US$ 5,1 bilhões em caixa e títulos que tinha no fim do terceiro trimestre de 2026.
+
+Matthew Prince, CEO da Cloudflare, disse que a plataforma Workers é "perfeita para entregar também parte da computação mais densa e de maior desempenho do mundo".
+
+## Por que CPU e não só GPU
+
+As GPUs treinam e executam os modelos. Mas um agente de IA faz muito mais do que gerar texto: abre páginas, chama ferramentas, executa código e espera respostas. Esse trabalho em volta do modelo roda em CPU. Vimos isso nesta mesma semana: o Google diz que seu novo agente do Gemini executa tarefas na web em máquinas virtuais isoladas na nuvem. Quanto mais agentes, mais CPU é necessária.
+
+## Nota de transparência
+
+O Noticias IA está hospedado no Cloudflare Pages, no plano gratuito. Não temos outra relação comercial com a Cloudflare.`,
+    },
+    fuentes: [
+      { nombre: 'Cloudflare, Inc. Formulario 8-K, anexo 99.1 ante la SEC (14/12/2026)', url: 'https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm' },
+      { nombre: 'Google (blog oficial): New Gemini agent (14/12/2026)', url: 'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/' },
+    ],
+    relacionados: [{ pais: 'us' }],
+  },
+];
