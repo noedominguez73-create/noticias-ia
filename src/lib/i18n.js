@@ -70,6 +70,12 @@ export const T = {
   fuentes: { es: 'Fuentes', en: 'Sources', pt: 'Fontes' },
   relacionados: { es: 'Páginas relacionadas', en: 'Related pages', pt: 'Páginas relacionadas' },
   verTodo: { es: 'Ver toda la sección', en: 'See the whole section', pt: 'Ver toda a seção' },
+  curso: { es: 'Curso', en: 'Course', pt: 'Curso' },
+  area: { es: 'Área', en: 'Area', pt: 'Área' },
+  horas: { es: 'Horas', en: 'Hours', pt: 'Horas' },
+  cursosTitulo: { es: 'Los cursos de un vistazo', en: 'The courses at a glance', pt: 'Os cursos num relance' },
+  firma: { es: 'La redacción de Noticias IA', en: 'The Noticias IA newsroom', pt: 'A redação do Noticias IA' },
+  lectura: { es: 'min de lectura', en: 'min read', pt: 'min de leitura' },
   ultimas: { es: 'Últimas publicaciones', en: 'Latest articles', pt: 'Últimas publicações' },
 };
 
