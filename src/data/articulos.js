@@ -26,8 +26,8 @@ export default [
       pt: 'OpenAI lança Skydive: quanto custa em reais e quão rápido ele controla seu Mac',
     },
     resumen: {
-      es: 'Skydive, presentado por OpenAI el 14 de diciembre de 2026, controla la Mac por voz o texto y termina tareas en unos 2 minutos frente a 11 del sistema anterior. Ya está disponible en México y toda América Latina para usuarios Pro, desde US$100 al mes (unos 1,980 pesos).',
-      en: 'Skydive, unveiled by OpenAI on December 14, 2026, controls a Mac by voice or text and finishes tasks in about 2 minutes versus 11 for the previous system. It is available to Pro users across the Americas, starting at US$100 a month.',
+      es: 'Skydive, presentado por OpenAI el 14 de diciembre de 2026, controla la Mac por voz o texto y termina tareas en unos 2 minutos frente a 11 del sistema anterior. Ya está disponible para usuarios Pro en México y casi toda América Latina (no en Cuba ni Venezuela), desde US$100 al mes (unos 1,980 pesos).',
+      en: 'Skydive, unveiled by OpenAI on December 14, 2026, controls a Mac by voice or text and finishes tasks in about 2 minutes versus 11 for the previous system. It is available to Pro users in almost every country in the Americas (not Cuba or Venezuela), starting at US$100 a month.',
       pt: 'O Skydive, apresentado pela OpenAI em 14 de dezembro de 2026, controla o Mac por voz ou texto e conclui tarefas em cerca de 2 minutos, contra 11 do sistema anterior. Já está disponível no Brasil para usuários Pro, a partir de US$ 100 por mês (cerca de R$ 578).',
     },
     cuerpo: {
@@ -56,13 +56,13 @@ Google lanzó su propio agente el mismo día. Son productos distintos:
 | Qué controla | Tu Mac: cualquier app de escritorio | Gmail, Calendar, Drive y la web, en la nube |
 | Dónde funciona | Solo macOS (Windows "pronto") | Android, iOS, web, macOS y Windows |
 | Precio | Desde US$100 al mes | Gratis para usuarios elegibles |
-| ¿Disponible en América Latina? | Sí, para usuarios Pro | No todavía: solo EE. UU., Canadá, Australia y Corea del Sur |
+| ¿Disponible en América Latina? | Sí, para usuarios Pro (salvo Cuba y Venezuela) | No todavía: solo EE. UU., Canadá, Australia y Corea del Sur |
 
 Más detalles en nuestra nota sobre el [agente de Gemini](/es/herramientas/google-lanza-gemini-agent-gratis/).
 
 ## ¿Cuándo llega a tu país?
 
-Ya llegó. OpenAI lo abrió a todos los usuarios Pro **fuera** del Espacio Económico Europeo, Reino Unido y Suiza, y a los de Business Premium en todo el mundo. Eso incluye a México, Brasil, Colombia, Argentina y el resto del continente. Esta vez, América Latina la recibe antes que Europa.
+Ya llegó. OpenAI lo abrió a todos los usuarios Pro **fuera** del Espacio Económico Europeo, Reino Unido y Suiza, y a los de Business Premium en todo el mundo. Eso incluye a México, Brasil, Colombia, Argentina y casi todo el continente. La excepción son Cuba y Venezuela, que no están en la lista de países donde OpenAI ofrece ChatGPT. Esta vez, América Latina la recibe antes que Europa.
 
 ## ¿Entiende español y portugués?
 
@@ -110,13 +110,13 @@ Google launched its own agent the same day. They are different products:
 | What it controls | Your Mac: any desktop app | Gmail, Calendar, Drive and the web, in the cloud |
 | Where it runs | macOS only (Windows "soon") | Android, iOS, web, macOS and Windows |
 | Price | From US$100 a month | Free for eligible users |
-| Available in Latin America? | Yes, for Pro users | Not yet: US, Canada, Australia and South Korea only |
+| Available in Latin America? | Yes, for Pro users (except Cuba and Venezuela) | Not yet: US, Canada, Australia and South Korea only |
 
 More in our article on the [Gemini agent](/en/tools/google-launches-free-gemini-agent/).
 
 ## Where it is available
 
-Everywhere in the Americas. OpenAI opened it to all Pro users **outside** the European Economic Area, the UK and Switzerland, and to Business Premium users worldwide. That covers the United States, Canada and all of Latin America. This time, Latin America gets it before Europe.
+Almost everywhere in the Americas. OpenAI opened it to all Pro users **outside** the European Economic Area, the UK and Switzerland, and to Business Premium users worldwide. That covers the United States, Canada and nearly all of Latin America. The exceptions are Cuba and Venezuela, which are not on OpenAI’s list of countries where ChatGPT is offered. This time, Latin America gets it before Europe.
 
 ## Languages
 
@@ -164,7 +164,7 @@ Mais detalhes na nossa matéria sobre o [agente do Gemini](/pt/ferramentas/googl
 
 ## Quando chega ao Brasil?
 
-Já chegou. A OpenAI liberou para todos os usuários Pro **fora** do Espaço Econômico Europeu, Reino Unido e Suíça, e para o Business Premium no mundo todo. Isso inclui Brasil, México e toda a América Latina. Desta vez, a América Latina recebe antes da Europa.
+Já chegou. A OpenAI liberou para todos os usuários Pro **fora** do Espaço Econômico Europeu, Reino Unido e Suíça, e para o Business Premium no mundo todo. Isso inclui Brasil, México e quase toda a América Latina. As exceções são Cuba e Venezuela, que não estão na lista de países onde a OpenAI oferece o ChatGPT. Desta vez, a América Latina recebe antes da Europa.
 
 ## Entende português?
 
@@ -191,13 +191,14 @@ Para uma empresa brasileira, quase R$ 600 por mês por 5 horas semanais é caro 
     fuentes: [
       { nombre: 'OpenAI: Meet Skydive (14/12/2026), anuncio oficial', url: 'https://openai.com/index/meet-skydive/' },
       { nombre: 'OpenAI Help Center: About ChatGPT Pro tiers (precios de Pro 100, 200 y 500)', url: 'https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers' },
+      { nombre: 'OpenAI Help Center: ChatGPT and OpenAI API supported countries and territories', url: 'https://help.openai.com/en/articles/7947663-supported-countries' },
       { nombre: 'TechCrunch (Tim Fernholz): OpenAI’s Skydive offers high-speed voice-controlled computer use (14/12/2026)', url: 'https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/' },
       { nombre: 'Data Studios: ChatGPT Skydive for Mac, plans from $100 (precio de Business Premium) (15/12/2026)', url: 'https://www.datastudios.org/post/chatgpt-skydive-mac-control-pro-business-premium' },
       { nombre: 'Infobae México: precio del dólar, apertura del 15/12/2026 (19.80 MXN)', url: 'https://www.infobae.com/mexico/2026/12/15/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-15-de-diciembre/' },
       { nombre: 'Jovem Pan: Dólar fecha a R$ 5,7823 em 15/12/2026', url: 'https://jovempan.com.br/economia/dolar-fecha-15-12-2026/' },
       { nombre: 'Dólar Colombia: TRM del 15/12/2026 (3.502,50 COP)', url: 'https://www.dolar-colombia.com/2026-12-14' },
     ],
-    relacionados: [{ mx: true }, { mx: true, estado: 'chihuahua' }, { pais: 'br' }, { pais: 'co' }, { pais: 'us' }, { pais: 'ca' }],
+    relacionados: [{ mx: true }, { mx: true, estado: 'chihuahua' }, { pais: 'br' }, { pais: 'co' }, { pais: 'us' }, { pais: 'ca' }, { pais: 'cu' }, { pais: 've' }],
   },
 
   {
