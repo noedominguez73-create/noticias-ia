@@ -1,13 +1,16 @@
 ---
 import Base from '../../../../layouts/Base.astro';
-import { LANGS, T, IA_EN, HTML_LANG } from '../../../../lib/i18n.js';
+import { LANGS, T, IA_EN, HTML_LANG, fmt } from '../../../../lib/i18n.js';
 import { estados, contenidoEstado, rutaEstadoMd, rutaPais, enlaceHerramienta } from '../../../../lib/estado.js';
+import { mexico, rutaCiudad } from '../../../../lib/america.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => estados.map((e) => ({ params: { lang, iaen: IA_EN[lang], estado: e.slug }, props: { e } })));
 }
 const { lang } = Astro.params;
 const { e } = Astro.props;
 const c = contenidoEstado(e, lang);
+const reg = mexico.regiones.find((r) => r.slug === e.slug);
+const munis = reg.ciudades;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: c.titulo, description: c.descripcion, url, inLanguage: HTML_LANG[lang], dateModified: c.actualizado,
@@ -28,6 +31,13 @@ const jsonld = [
       <thead><tr><th>{T.dato[lang]}</th><th>{T.valor[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
       <tbody>{c.tabla.map(([d, v, f]) => <tr><td>{d}</td><td>{v}</td><td>{f ? <a href={f.url}>{f.nombre}</a> : '-'}</td></tr>)}</tbody>
     </table>
+    {munis.length > 0 && <>
+      <h2>{T.municipios[lang]}</h2>
+      <table>
+        <thead><tr><th>{T.municipios[lang]}</th><th>{T.poblacionSimple[lang]}</th></tr></thead>
+        <tbody>{munis.map((m) => <tr><td><a href={rutaCiudad(lang, mexico, reg, m)}>{m.nombre}</a></td><td>{fmt(m.poblacion, lang)}</td></tr>)}</tbody>
+      </table>
+    </>}
     <h2>{T.herramientas[lang]}</h2>
     <ul>{c.herramientas.map((h) => <li><a href={enlaceHerramienta(h)} rel="sponsored nofollow">{h.nombre}</a>: {h.uso[lang]}</li>)}</ul>
     <p><small>{T.patrocinado[lang]}</small></p>

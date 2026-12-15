@@ -11,7 +11,8 @@ Periódico de desarrollo de tecnología de IA en español, inglés y portugués,
 ## Dónde está cada cosa
 
 - `src/data/estados.json`: los 32 estados de México (Censo 2020 de INEGI).
-- `src/data/america.json`: los 35 países de América (más Puerto Rico; México está en `estados.json`). 16 países tienen sus divisiones (estados, provincias, departamentos...) y hay 149 ciudades de EE. UU. y Canadá. Los demás tienen solo el dato nacional. Cada país guarda su fuente (`censo`) y cada cifra viene del censo oficial más reciente de ese país.
+- `src/data/municipios-mx.json`: los 48 municipios de México con más habitantes (Censo 2020 de INEGI), sin Ciudad de México porque es una entidad.
+- `src/data/america.json`: los 35 países de América (más Puerto Rico; México está en `estados.json`). 18 países tienen sus divisiones (ahora también República Dominicana y Costa Rica) (estados, provincias, departamentos...) y hay 149 ciudades de EE. UU. y Canadá. Los demás tienen solo el dato nacional. Cada país guarda su fuente (`censo`) y cada cifra viene del censo oficial más reciente de ese país.
 - `src/lib/america.js`: contenido de las páginas de país, división y ciudad, en HTML y en Markdown.
 - `src/data/herramientas.json`: herramientas de IA. Pon el enlace de afiliado en `afiliado` cuando lo tengas.
 - `src/lib/i18n.js`: secciones y textos en los tres idiomas.
