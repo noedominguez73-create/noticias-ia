@@ -79,6 +79,15 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
       <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: NexusTech Hub</p>
     </>)}
 
+    {p === 'explicador' && (<>
+      <p>{a.resumen[lang]}</p>
+      <div class="dos">
+        <section class="caja"><h2>{T.loQueSabemos[lang]}</h2><ul>{a.sabemos[lang].map((x) => <li>{x}</li>)}</ul></section>
+        <section class="caja"><h2>{T.loQueFalta[lang]}</h2><ul>{a.noSabemos[lang].map((x) => <li>{x}</li>)}</ul></section>
+      </div>
+      <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: NexusTech Hub</p>
+    </>)}
+
     {p === 'bitacora' && (<>
       <p><time datetime={a.fecha}>{fecha}</time> · {minutos(a, lang)} {T.lectura[lang]}</p>
       <p><strong>{a.resumen[lang]}</strong></p>
@@ -103,5 +112,6 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
   blockquote{border-left:4px solid #111;margin:1rem 0;padding-left:1rem;font-size:1.25rem;font-style:italic}
   .p-columna h1{font-style:italic}
   .p-bitacora h1{font-family:system-ui,sans-serif}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
   caption{text-align:left;font-weight:bold;padding:.3rem 0}
 </style>
