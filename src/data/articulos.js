@@ -50,6 +50,10 @@ Al mismo tiempo, dijo estar abierto a conversar con China, y quizá con unos poc
 - **14 de diciembre de 2026:** primer día en Doral. Carney habla de ciberataques con IA, Stubb advierte de una "catástrofe" y Putin participa solo por video. Por la noche, cena en Mar-a-Lago con directivos de OpenAI, SpaceX y Anthropic.
 - **15 de diciembre de 2026:** segundo día. Trump rechaza un régimen global para regular la IA y se abre a pactar límites con China. Al final está prevista una cena privada Trump-Xi.
 
+## Lectura para América Latina
+
+Para la región, el G20 de Doral dejó tres mensajes. Primero, Estados Unidos no va a firmar reglas multilaterales de IA, así que cualquier marco que adopten México, Brasil o Canadá convivirá con un vecino que prefiere la autorregulación. Segundo, si hay límites, Trump quiere negociarlos primero con China: los países latinoamericanos no están en esa mesa. Tercero, la próxima oportunidad real será la presidencia británica del G20 en 2027, que ya anunció que pondrá la IA en primer lugar. Para México y Canadá, socios comerciales directos de EE. UU., la discusión sobre IA llega además mezclada con la de comercio y chips.
+
 ## Lo que aún no está confirmado
 
 Al cierre de esta nota (15 de diciembre de 2026) no encontramos en fuentes confiables el texto de una declaración final conjunta sobre IA, ni el resultado de la cena privada entre Trump y Xi, que funcionarios de EE. UU. describieron como social pero en la que se esperaba hablar de IA. La Casa Blanca había rebajado las expectativas de una declaración de consenso. Actualizaremos esta nota si se publica.`,
@@ -77,6 +81,10 @@ At the same time, he said he was open to talks with China, and perhaps a few oth
 - **December 14, 2026:** day one at Doral. Carney speaks about AI-enabled cyberattacks, Stubb warns of a "catastrophe" and Putin joins only by video. In the evening, dinner at Mar-a-Lago with executives from OpenAI, SpaceX and Anthropic.
 - **December 15, 2026:** day two. Trump rejects a global regime to regulate AI and is open to agreeing limits with China. A private Trump–Xi dinner is scheduled at the close.
 
+## What it means for Latin America
+
+For the region, the Doral G20 left three messages. First, the United States will not sign multilateral AI rules, so any framework adopted by Mexico, Brazil or Canada will coexist with a neighbor that prefers self-regulation. Second, if there are limits, Trump wants to negotiate them first with China: Latin American countries are not at that table. Third, the next real opportunity will be the UK’s 2027 G20 presidency, which has already said AI will come first. For Mexico and Canada, direct US trading partners, the AI debate also arrives entangled with trade and chips.
+
 ## Not yet confirmed
 
 As of publication (December 15, 2026) we found no reliable source with the text of a joint final declaration on AI, nor the outcome of the private Trump–Xi dinner, which US officials described as social but where AI was expected to come up. The White House had set low expectations for a consensus declaration. We will update this article if one is published.`,
@@ -103,6 +111,10 @@ Ao mesmo tempo, disse estar aberto a conversar com a China, e talvez com alguns 
 - **27 de novembro de 2025:** Trump anuncia que a África do Sul não será convidada para a cúpula.
 - **14 de dezembro de 2026:** primeiro dia em Doral. Carney fala de ciberataques com IA, Stubb alerta para uma "catástrofe" e Putin participa só por vídeo. À noite, jantar em Mar-a-Lago com executivos da OpenAI, SpaceX e Anthropic.
 - **15 de dezembro de 2026:** segundo dia. Trump rejeita um regime global para regular a IA e se abre a combinar limites com a China. Um jantar privado Trump-Xi está previsto no encerramento.
+
+## Leitura para a América Latina
+
+Para a região, o G20 de Doral deixou três recados. Primeiro, os Estados Unidos não vão assinar regras multilaterais de IA, então qualquer marco adotado por México, Brasil ou Canadá vai conviver com um vizinho que prefere a autorregulação. Segundo, se houver limites, Trump quer negociá-los primeiro com a China: os países latino-americanos não estão nessa mesa. Terceiro, a próxima oportunidade real será a presidência britânica do G20 em 2027, que já anunciou que colocará a IA em primeiro lugar. Para México e Canadá, parceiros comerciais diretos dos EUA, o debate sobre IA chega ainda misturado ao de comércio e chips.
 
 ## O que ainda não está confirmado
 
@@ -133,9 +145,9 @@ Até a publicação (15 de dezembro de 2026) não encontramos em fontes confiáv
     ficha: {
       titulo: { es: 'Ficha de la empresa', en: 'Company profile', pt: 'Ficha da empresa' },
       filas: {
-        es: [['Empresa', 'Jumpad'], ['País', 'Brasil'], ['Fundación', '2025'], ['Fundadores', 'Maurício Chamati (cofundador de Mercado Bitcoin) y Danilo Barsotti (exCTO de Mercado Bitcoin e idwall)'], ['Ronda', 'Semilla, US$2,6 millones (la anterior fue de US$1 millón)'], ['Lidera', 'Citrino (principal aportante: Totvs)'], ['Clientes', '10, entre ellos Irani y Pacific Sec'], ['Meta 2027', '30 clientes y facturación mensual de US$500 mil a US$1 millón (dato de la empresa)'], ['Expansión', 'Socios en África y Dubái; busca distribuidor en EE. UU.']],
-        en: [['Company', 'Jumpad'], ['Country', 'Brazil'], ['Founded', '2025'], ['Founders', 'Maurício Chamati (Mercado Bitcoin co-founder) and Danilo Barsotti (former CTO of Mercado Bitcoin and idwall)'], ['Round', 'Seed, US$2.6 million (previous round: US$1 million)'], ['Lead investor', 'Citrino (main backer: Totvs)'], ['Customers', '10, including Irani and Pacific Sec'], ['2027 goal', '30 customers and US$500,000 to US$1 million in monthly revenue (company figure)'], ['Expansion', 'Partners in Africa and Dubai; seeking a US distributor']],
-        pt: [['Empresa', 'Jumpad'], ['País', 'Brasil'], ['Fundação', '2025'], ['Fundadores', 'Maurício Chamati (cofundador do Mercado Bitcoin) e Danilo Barsotti (ex-CTO do Mercado Bitcoin e da idwall)'], ['Rodada', 'Seed, US$ 2,6 milhões (a anterior foi de US$ 1 milhão)'], ['Liderança', 'Citrino (principal cotista: Totvs)'], ['Clientes', '10, entre eles Irani e Pacific Sec'], ['Meta 2027', '30 clientes e faturamento mensal de US$ 500 mil a US$ 1 milhão (dado da empresa)'], ['Expansão', 'Parceiros na África e em Dubai; busca distribuidor nos EUA']],
+        es: [['Empresa', 'Jumpad (Brasil)'], ['Creada', '2025; opera de forma oficial desde septiembre de 2026'], ['Fundadores', 'Maurício Chamati, cofundador de Mercado Bitcoin y su CTO hasta 2022; Danilo Barsotti, exCTO de Mercado Bitcoin y de idwall'], ['Ronda', 'Semilla de US$2,6 millones; la anterior fue de US$1 millón'], ['Lidera', 'Citrino, fondo cuyo principal aportante es Totvs'], ['Coinversionistas', 'Headline Ventures (gestora de Romero Rodrigues) y Linx Ventures'], ['Clientes', '10, entre ellos la papelera Irani y Pacific Sec (ciberseguridad ofensiva)'], ['Meta a fines de 2027', '30 clientes y facturación mensual de US$500 mil a US$1 millón (dato de la empresa)'], ['Expansión', 'Socios locales a comisión: ya en África y Dubái; busca distribuidor en EE. UU.'], ['Competidor de referencia', 'Glean (EE. UU.), valuada en más de US$7.000 millones en junio de 2025']],
+        en: [['Company', 'Jumpad (Brazil)'], ['Founded', '2025; officially operating since September 2026'], ['Founders', 'Maurício Chamati, Mercado Bitcoin co-founder and its CTO until 2022; Danilo Barsotti, former CTO of Mercado Bitcoin and idwall'], ['Round', 'US$2.6 million seed; the previous round was US$1 million'], ['Lead', 'Citrino, a fund whose main backer is Totvs'], ['Co-investors', 'Headline Ventures (Romero Rodrigues’s firm) and Linx Ventures'], ['Customers', '10, including paper maker Irani and Pacific Sec (offensive cybersecurity)'], ['Goal by end of 2027', '30 customers and US$500,000 to US$1 million in monthly revenue (company figure)'], ['Expansion', 'Local partners on commission: already in Africa and Dubai; seeking a US distributor'], ['Benchmark competitor', 'Glean (US), valued at more than US$7 billion in June 2025']],
+        pt: [['Empresa', 'Jumpad (Brasil)'], ['Criada', '2025; em operação oficial desde setembro de 2026'], ['Fundadores', 'Maurício Chamati, cofundador do Mercado Bitcoin e seu CTO até 2022; Danilo Barsotti, ex-CTO do Mercado Bitcoin e da idwall'], ['Rodada', 'Seed de US$ 2,6 milhões; a anterior foi de US$ 1 milhão'], ['Liderança', 'Citrino, fundo cujo principal cotista é a Totvs'], ['Coinvestidores', 'Headline Ventures (gestora de Romero Rodrigues) e Linx Ventures'], ['Clientes', '10, entre eles a Irani (papel e celulose) e a Pacific Sec (cibersegurança ofensiva)'], ['Meta para o fim de 2027', '30 clientes e faturamento mensal de US$ 500 mil a US$ 1 milhão (dado da empresa)'], ['Expansão', 'Canais locais por comissão: já na África e em Dubai; busca distribuidor nos EUA'], ['Concorrente de referência', 'Glean (EUA), avaliada em mais de US$ 7 bilhões em junho de 2025']],
       },
     },
     fecha: '2026-12-15',
@@ -150,49 +162,113 @@ Até a publicação (15 de dezembro de 2026) não encontramos em fontes confiáv
       pt: 'A brasileira Jumpad capta US$ 2,6 milhões para empresas usarem IA sem entregar seus dados',
     },
     resumen: {
-      es: 'Jumpad, fundada en 2025 por exdirectivos de Mercado Bitcoin, cerró una ronda semilla de US$2,6 millones liderada por Citrino. Su plataforma se instala en la nube del cliente y conecta modelos de IA con ERP y CRM.',
-      en: 'Jumpad, founded in 2025 by former Mercado Bitcoin executives, closed a US$2.6 million seed round led by Citrino. Its platform installs in the customer’s cloud and connects AI models to ERP and CRM systems.',
-      pt: 'A Jumpad, fundada em 2025 por ex-executivos do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões liderada pela Citrino. Sua plataforma é instalada na nuvem do cliente e conecta modelos de IA a ERP e CRM.',
+      es: 'La startup de Maurício Chamati, cofundador de Mercado Bitcoin, cerró una ronda semilla de US$2,6 millones liderada por Citrino, con Headline y Linx Ventures. Vende una capa de IA que se instala en la nube del propio cliente y controla qué modelo usa cada empleado y cuánto gasta.',
+      en: 'The startup of Maurício Chamati, co-founder of Mercado Bitcoin, closed a US$2.6 million seed round led by Citrino, with Headline and Linx Ventures. It sells an AI layer that installs in the customer’s own cloud and controls which model each employee uses and how much they spend.',
+      pt: 'A startup de Maurício Chamati, cofundador do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões liderada pela Citrino, com Headline e Linx Ventures. Vende uma camada de IA instalada na nuvem do próprio cliente que controla qual modelo cada funcionário usa e quanto gasta.',
     },
     cuerpo: {
-      es: `La startup brasileña Jumpad cerró una ronda semilla de **US$2,6 millones** liderada por Citrino, fondo cuyo principal aportante es la empresa de software Totvs. También participaron Headline Ventures y un tercer fondo (Startups Latam lo llama Lynx Ventures y Ecosistema Startup, Link Ventures), según Startups Latam y Ecosistema Startup, que citan a Brazil Journal. Es su segunda ronda; la anterior fue de US$1 millón.
+      es: `Jumpad, startup brasileña de IA para empresas, cerró una ronda semilla de **US$2,6 millones**. La lideró Citrino, el fondo cuyo principal aportante es la empresa brasileña de software de gestión Totvs, y participaron Headline Ventures y Linx Ventures. La primicia la dio Brazil Journal el 14 de diciembre de 2026; SpaceMoney, Startups.com.br y otros medios la retomaron después. Es su segunda ronda: antes había levantado US$1 millón.
 
-## Qué hace
+"La IA trae un potencial enorme, pero vemos un gran desgobierno en su adopción", dijo Maurício Chamati a Brazil Journal.
 
-Jumpad es una plataforma de IA para empresas que se instala en la infraestructura del propio cliente. Ofrece una interfaz de chat que se conecta con ERP, CRM, documentos y reuniones grabadas, con permisos por acción y control del gasto en IA por empresa, área y persona. Según la compañía, Jumpad no recibe los datos de sus clientes.
+## Cómo funciona el producto
 
-"En la era de la IA, el conocimiento de las empresas es oro", dijo el cofundador Danilo Barsotti.
+Jumpad es una capa intermedia entre la empresa y los modelos de IA. Se instala en la nube del propio cliente, en una nube privada o en sus servidores, y desde ahí:
 
-## El contexto
+- Ofrece a los empleados un chat parecido a ChatGPT o Claude. El usuario elige el modelo o deja que la plataforma elija el más adecuado para cada pedido.
+- Responde con información de la propia empresa: se conecta a ERP y CRM y puede indexar reuniones grabadas, documentos, hojas de cálculo y presentaciones.
+- Permite limitar los modelos más caros a pocos empleados y fijar presupuestos de IA por empresa, área y persona, con límites y alertas.
+- Da permisos por acción: un agente puede leer un correo libremente, pero necesita aprobación de una persona para enviarlo.
 
-La ronda llega cuando el capital de riesgo regional apuesta fuerte por la IA aplicada a empresas: en noviembre de 2026, Kaszek cerró un fondo de US$650 millones enfocado en startups de IA de América Latina, con Brasil y México como mercados principales, según Bloomberg Línea.`,
-      en: `Brazilian startup Jumpad closed a **US$2.6 million** seed round led by Citrino, a fund whose main backer is software company Totvs. Headline Ventures and a third fund also took part (Startups Latam calls it Lynx Ventures; Ecosistema Startup, Link Ventures), according to Startups Latam and Ecosistema Startup, citing Brazil Journal. It is the company’s second round; the previous one was US$1 million.
+Según la empresa, Jumpad no recibe los datos de sus clientes.
 
-## What it does
+## Su modelo de negocio
 
-Jumpad is an enterprise AI platform that installs in the customer’s own infrastructure. It offers a chat interface that connects to ERP, CRM, documents and recorded meetings, with per-action permissions and AI spending controls by company, department and person. The company says Jumpad does not receive its customers’ data.
+Los fundadores se comparan con dos referencias de EE. UU. La principal es Glean, que hace algo parecido y fue valuada en más de US$7.000 millones en su ronda de junio de 2025. La otra es Palantir: Jumpad dice que, a diferencia de Palantir, que trabaja como consultora, ella vende una plataforma, lo que requiere menos inversión. Para los clientes que sí quieren consultoría, negocia alianzas con McKinsey y KPMG.
 
-"In the AI era, a company’s knowledge is gold," co-founder Danilo Barsotti said.
+Para crecer fuera de Brasil no abre oficinas: trabaja con socios locales que cobran comisión. Ya tiene socios en África y Dubái y busca un distribuidor en Estados Unidos. El dinero de la ronda irá a ventas, a entrar en nuevos países y a tecnología.
 
-## The bigger picture
+## Análisis de Noticias IA
 
-The round comes as regional venture capital bets heavily on enterprise AI: in November 2026, Kaszek closed a US$650 million fund focused on Latin American AI startups, with Brazil and Mexico as its main markets, according to Bloomberg Línea.`,
-      pt: `A startup brasileira Jumpad fechou uma rodada seed de **US$ 2,6 milhões** liderada pela Citrino, fundo cujo principal cotista é a empresa de software Totvs. Headline Ventures e um terceiro fundo também participaram (a Startups Latam o chama de Lynx Ventures e a Ecosistema Startup, de Link Ventures), segundo Startups Latam e Ecosistema Startup, que citam o Brazil Journal. É a segunda captação da empresa; a anterior foi de US$ 1 milhão.
+Tres cosas nos parecen relevantes para quien sigue la IA en América Latina:
 
-## O que faz
+1. **El problema que ataca es real y es de gobierno, no de tecnología.** Las empresas ya tienen acceso a buenos modelos; lo que les falta es control: quién usa qué, cuánto cuesta y qué datos salen. Jumpad vende ese control, no un modelo propio.
+2. **El inversionista dice mucho.** Que lidere un fondo ligado a Totvs, cuyo software de gestión ya está en muchas empresas brasileñas, sugiere un camino natural de distribución hacia esa base de clientes. Ni Jumpad ni Totvs han anunciado un acuerdo comercial; es nuestra lectura.
+3. **La meta es ambiciosa.** Pasar de 10 a 30 clientes en un año es posible, pero facturar entre US$500 mil y US$1 millón al mes implicaría contratos promedio de US$17 mil a US$33 mil mensuales por cliente. Es un dato de la propia empresa y conviene seguirlo.
 
-A Jumpad é uma plataforma de IA para empresas instalada na infraestrutura do próprio cliente. Oferece uma interface de chat conectada a ERP, CRM, documentos e reuniões gravadas, com permissões por ação e controle do gasto com IA por empresa, área e pessoa. Segundo a empresa, a Jumpad não recebe os dados dos clientes.
+## Lo que no pudimos confirmar
 
-"Na era da IA, o conhecimento das empresas é ouro", disse o cofundador Danilo Barsotti.
+Otros sitios atribuyen la nota a Descubre.vc y LatamList; no encontramos esas publicaciones, así que no las citamos. También aparece el nombre "Lynx" o "Link" Ventures en algunos medios; usamos **Linx Ventures**, como lo escriben Brazil Journal, la fuente original, y SpaceMoney.`,
+      en: `Jumpad, a Brazilian enterprise AI startup, closed a **US$2.6 million** seed round. It was led by Citrino, the fund whose main backer is Brazilian business-management software company Totvs, with participation from Headline Ventures and Linx Ventures. Brazil Journal broke the story on December 14, 2026; SpaceMoney, Startups.com.br and other outlets followed. It is the company’s second round, after an earlier US$1 million raise.
 
-## O cenário
+"AI brings enormous potential, but we see a lot of ungoverned adoption," Maurício Chamati told Brazil Journal.
 
-A rodada chega quando o capital de risco regional aposta forte em IA aplicada a empresas: em novembro de 2026, a Kaszek fechou um fundo de US$ 650 milhões focado em startups de IA da América Latina, com Brasil e México como principais mercados, segundo a Bloomberg Línea.`,
+## How the product works
+
+Jumpad is a layer between the company and AI models. It installs in the customer’s own cloud, a private cloud or its own servers, and from there:
+
+- Gives employees a chat similar to ChatGPT or Claude. Users pick a model or let the platform pick the best one for each request.
+- Answers with the company’s own information: it connects to ERP and CRM systems and can index recorded meetings, documents, spreadsheets and presentations.
+- Lets companies restrict the most expensive models to a few employees and set AI budgets by company, department and person, with limits and alerts.
+- Grants permissions per action: an agent can read an email freely but needs a person’s approval to send one.
+
+The company says Jumpad does not receive its customers’ data.
+
+## The business model
+
+The founders compare themselves with two US references. The main one is Glean, which does something similar and was valued at more than US$7 billion in its June 2025 round. The other is Palantir: Jumpad says that unlike Palantir, which works as a consultancy, it sells a platform, which requires less investment. For customers who do want consulting, it is negotiating partnerships with McKinsey and KPMG.
+
+To grow outside Brazil it does not open offices: it works with local partners paid on commission. It already has partners in Africa and Dubai and is looking for a US distributor. The money will go to sales, entering new countries and technology.
+
+## Noticias IA analysis
+
+Three things stand out for anyone following AI in Latin America:
+
+1. **The problem it tackles is real, and it is about governance, not technology.** Companies already have access to good models; what they lack is control over who uses what, what it costs and what data leaves the building. Jumpad sells that control, not its own model.
+2. **The investor says a lot.** A lead fund tied to Totvs, whose management software is already in many Brazilian companies, suggests a natural distribution path into that customer base. Neither Jumpad nor Totvs has announced a commercial deal; this is our reading.
+3. **The goal is ambitious.** Growing from 10 to 30 customers in a year is plausible, but US$500,000 to US$1 million in monthly revenue would mean average contracts of US$17,000 to US$33,000 a month per customer. It is a company figure worth tracking.
+
+## What we could not confirm
+
+Other sites attribute the story to Descubre.vc and LatamList; we could not find those articles, so we do not cite them. Some outlets also spell the co-investor "Lynx" or "Link" Ventures; we use **Linx Ventures**, as written by Brazil Journal, the original source, and SpaceMoney.`,
+      pt: `A Jumpad, startup brasileira de IA para empresas, fechou uma rodada seed de **US$ 2,6 milhões**. A liderança foi da Citrino, fundo cujo principal cotista é a empresa brasileira de software de gestão Totvs, com participação da Headline Ventures e da Linx Ventures. O Brazil Journal deu a notícia em primeira mão em 14 de dezembro de 2026; a SpaceMoney, o Startups.com.br e outros veículos repercutiram depois. É a segunda captação da empresa, depois de uma rodada anterior de US$ 1 milhão.
+
+"A AI traz um potencial enorme, mas vemos uma desgovernança grande na adoção", disse Maurício Chamati ao Brazil Journal.
+
+## Como o produto funciona
+
+A Jumpad é uma camada intermediária entre a empresa e os modelos de IA. É instalada na nuvem do próprio cliente, em nuvem privada ou em servidores próprios, e a partir daí:
+
+- Oferece aos funcionários um chat parecido com o ChatGPT ou o Claude. O usuário escolhe o modelo ou deixa a plataforma escolher o melhor para cada pedido.
+- Responde com informações da própria empresa: conecta ERPs e CRMs e pode indexar reuniões gravadas, documentos, planilhas e apresentações.
+- Permite restringir os modelos mais caros a poucos funcionários e definir orçamentos de IA por empresa, área e pessoa, com limites e alertas.
+- Dá permissões por ação: um agente pode ler um e-mail livremente, mas precisa de aprovação humana para enviá-lo.
+
+Segundo a empresa, a Jumpad não recebe os dados dos clientes.
+
+## O modelo de negócio
+
+Os fundadores se comparam a duas referências dos EUA. A principal é a Glean, que faz algo parecido e foi avaliada em mais de US$ 7 bilhões na rodada de junho de 2025. A outra é a Palantir: a Jumpad diz que, ao contrário da Palantir, que atua como consultoria, vende uma plataforma, o que exige menos investimento. Para clientes que querem consultoria, negocia parcerias com McKinsey e KPMG.
+
+Para crescer fora do Brasil, não abre escritórios: trabalha com canais locais remunerados por comissão. Já tem parceiros na África e em Dubai e busca um distribuidor nos Estados Unidos. Os recursos vão para vendas, entrada em novos países e tecnologia.
+
+## Análise do Noticias IA
+
+Três pontos chamam a atenção para quem acompanha IA na América Latina:
+
+1. **O problema é real e é de governança, não de tecnologia.** As empresas já têm acesso a bons modelos; falta controle sobre quem usa o quê, quanto custa e quais dados saem. A Jumpad vende esse controle, não um modelo próprio.
+2. **O investidor diz muito.** Um fundo ligado à Totvs, cujo software de gestão já está em muitas empresas brasileiras, na liderança sugere um caminho natural de distribuição para essa base. Nem a Jumpad nem a Totvs anunciaram acordo comercial; é a nossa leitura.
+3. **A meta é ambiciosa.** Ir de 10 para 30 clientes em um ano é viável, mas faturar de US$ 500 mil a US$ 1 milhão por mês significaria contratos médios de US$ 17 mil a US$ 33 mil mensais por cliente. É um dado da própria empresa, que vale acompanhar.
+
+## O que não conseguimos confirmar
+
+Outros sites atribuem a notícia ao Descubre.vc e à LatamList; não encontramos essas publicações, por isso não as citamos. Alguns veículos também escrevem "Lynx" ou "Link" Ventures; usamos **Linx Ventures**, como escrevem o Brazil Journal, fonte original, e a SpaceMoney.`,
     },
     fuentes: [
+      { nombre: 'Brazil Journal (Pedro Arbex): Jumpad, do fundador do Mercado Bitcoin, aposta em AI com soberania dos dados (14/12/2026), fuente original', url: 'https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados' },
+      { nombre: 'Startups.com.br (Gabriela Del Carmen): Jumpad, de cofundador do Mercado Bitcoin, capta US$ 2,6M (15/12/2026)', url: 'https://startups.com.br/negocios/rodada-de-investimento/jumpad-de-cofundador-do-mercado-bitcoin-capta-us-26m/' },
+      { nombre: 'SpaceMoney: Jumpad capta US$ 2,6 milhões em rodada seed (14/12/2026)', url: 'https://www.spacemoney.com.br/tecnologia/jumpad-capta-us-26-milhoes-ia-corporativa' },
       { nombre: 'Startups Latam: Startup brasileña que permite usar IA sin perder el control de los datos levanta US$2,6 millones (15/12/2026)', url: 'https://startupslatam.com/startup-brasilena-que-permite-usar-ia-sin-perder-el-control-de-los-datos-levanta-us26-millones-en-una-ronda-seed-liderada-por-citrino/' },
-      { nombre: 'Ecosistema Startup: Jumpad, la plataforma de IA para empresas, capta US$2,6M (15/12/2026)', url: 'https://ecosistemastartup.com/jumpad-la-plataforma-de-ia-para-empresas-capta-us26m/' },
-      { nombre: 'Bloomberg Línea: Kaszek recauda US$650 millones para invertir en startups de IA en América Latina (24/11/2026)', url: 'https://www.bloomberglinea.com/latinoamerica/kaszek-recauda-us650-millones-para-invertir-en-startups-de-ia-en-america-latina/' },
     ],
     relacionados: [{ pais: 'br' }, { pais: 'br', region: 'sao-paulo' }],
   },
@@ -244,7 +320,11 @@ Google también actualizó Gemini Live, gratis en Android e iOS en más de 70 id
 
 ## ¿Llega a México y América Latina?
 
-Todavía no: el agente no está disponible en la región por ahora; la nueva versión de Gemini Live sí.`,
+Todavía no: el agente no está disponible en la región por ahora; la nueva versión de Gemini Live sí.
+
+## ¿Vale la pena? Nuestra evaluación
+
+Para quien vive en EE. UU. o Canadá y ya usa Gmail y Calendar, el agente puede ahorrar tiempo en tareas repetitivas, como revisar correos pendientes o comparar precios. El costo es la privacidad: para que funcione hay que darle acceso a tu bandeja y a tus contraseñas guardadas. Nuestra recomendación es activarlo solo con las apps que de verdad necesitas y revisar la sección "Activity" las primeras semanas. En América Latina, por ahora, lo útil es la nueva versión de Gemini Live.`,
       en: `On December 14, 2026, Google introduced a new **Gemini agent**, a tab inside the Gemini app that brings quick questions, plans and background tasks into a single conversation that remembers where you left off.
 
 ## What can the agent do?
@@ -270,7 +350,11 @@ Google also upgraded Gemini Live, free on Android and iOS in more than 70 langua
 
 ## Is it coming to Latin America?
 
-Not yet: the agent is not available in the region; the new Gemini Live is.`,
+Not yet: the agent is not available in the region; the new Gemini Live is.
+
+## Is it worth it? Our assessment
+
+If you live in the US or Canada and already use Gmail and Calendar, the agent can save time on repetitive tasks such as checking pending emails or comparing prices. The cost is privacy: to work, it needs access to your inbox and saved passwords. We recommend connecting only the apps you really need and checking the "Activity" section during the first weeks. In Latin America, for now, the useful part is the new Gemini Live.`,
       pt: `Em 14 de dezembro de 2026, o Google apresentou um novo **agente do Gemini**, uma aba no app do Gemini que reúne perguntas rápidas, planos e tarefas em segundo plano em uma única conversa que lembra onde você parou.
 
 ## O que o agente faz?
@@ -296,7 +380,11 @@ O Google também atualizou o Gemini Live, gratuito no Android e no iOS em mais d
 
 ## Chega ao Brasil e à América Latina?
 
-Ainda não: o agente não está disponível na região por enquanto; o novo Gemini Live, sim.`,
+Ainda não: o agente não está disponível na região por enquanto; o novo Gemini Live, sim.
+
+## Vale a pena? Nossa avaliação
+
+Para quem mora nos EUA ou no Canadá e já usa Gmail e Agenda, o agente pode economizar tempo em tarefas repetitivas, como checar e-mails pendentes ou comparar preços. O custo é a privacidade: para funcionar, ele precisa de acesso à sua caixa de entrada e às senhas salvas. Recomendamos conectar só os apps realmente necessários e acompanhar a seção "Activity" nas primeiras semanas. Na América Latina, por enquanto, o que vale é o novo Gemini Live.`,
     },
     fuentes: [
       { nombre: 'Google (blog oficial): New Gemini agent (14/12/2026)', url: 'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/' },
@@ -348,7 +436,11 @@ También reporta 83,3 en OSWorld V2.1 (en un subconjunto de 82 tareas sin conexi
 
 Según la ficha, el modelo iguala aproximadamente a modelos abiertos varias veces más grandes, pero sigue detrás de los mejores modelos propietarios. La mejora principal está en las llamadas a herramientas en paralelo, que reducen idas y vueltas y acortan el tiempo total de cada tarea. El precio de la API no cambió, según The Neuron.
 
-Estas cifras las publica DeepSeek; no las hemos verificado de forma independiente.`,
+Estas cifras las publica DeepSeek; no las hemos verificado de forma independiente.
+
+## Qué significa para quien desarrolla en la región
+
+Un modelo con licencia MIT y pesos descargables permite a una empresa o una universidad de la región correrlo en su propia infraestructura, sin enviar datos a otro país y sin pagar por cada consulta. Es el mismo argumento de soberanía de datos que hoy venden startups como la brasileña Jumpad. Pero 763.000 millones de parámetros no caben en una laptop: hace falta un servidor con varias GPU o rentar nube. Para la mayoría, la vía práctica seguirá siendo la API de DeepSeek o versiones más pequeñas.`,
       en: `Chinese lab DeepSeek released **DeepSeek-V4.1-Flash-1214** on Hugging Face, an update to its V4.1-Flash model focused on coding and computer control. Weights and code are under the **MIT** license, which allows commercial use.
 
 ## What improved, by its own benchmarks
@@ -362,7 +454,11 @@ It also reports 83.3 on OSWorld V2.1 (on an 82-task offline subset) and 46.5 on 
 
 According to the model card, the model roughly matches open models several times its size but still trails the leading proprietary models. The main improvement is parallel tool calling, which cuts round trips and shortens end-to-end task time. API pricing is unchanged, according to The Neuron.
 
-These figures are published by DeepSeek; we have not verified them independently.`,
+These figures are published by DeepSeek; we have not verified them independently.
+
+## What it means for developers in the region
+
+An MIT-licensed model with downloadable weights lets a company or university in the region run it on its own infrastructure, without sending data abroad and without paying per query. It is the same data-sovereignty argument that startups such as Brazil’s Jumpad are selling today. But 763 billion parameters do not fit on a laptop: you need a multi-GPU server or rented cloud capacity. For most people, the practical route will remain DeepSeek’s API or smaller versions.`,
       pt: `O laboratório chinês DeepSeek publicou no Hugging Face o **DeepSeek-V4.1-Flash-1214**, uma atualização do modelo V4.1-Flash focada em programação e controle de computadores. Pesos e código estão sob licença **MIT**, que permite uso comercial.
 
 ## O que melhorou, segundo os próprios testes
@@ -376,7 +472,11 @@ A empresa também informa 83,3 no OSWorld V2.1 (em um subconjunto offline de 82 
 
 Segundo a ficha, o modelo equivale aproximadamente a modelos abertos várias vezes maiores, mas ainda fica atrás dos melhores modelos proprietários. A principal melhoria são as chamadas de ferramentas em paralelo, que reduzem idas e vindas e encurtam o tempo total de cada tarefa. O preço da API não mudou, segundo o The Neuron.
 
-Esses números são publicados pela DeepSeek; não os verificamos de forma independente.`,
+Esses números são publicados pela DeepSeek; não os verificamos de forma independente.
+
+## O que significa para quem desenvolve na região
+
+Um modelo com licença MIT e pesos para download permite que uma empresa ou universidade da região o rode na própria infraestrutura, sem enviar dados ao exterior e sem pagar por consulta. É o mesmo argumento de soberania de dados que startups como a brasileira Jumpad vendem hoje. Mas 763 bilhões de parâmetros não cabem em um notebook: é preciso um servidor com várias GPUs ou nuvem alugada. Para a maioria, o caminho prático continuará sendo a API da DeepSeek ou versões menores.`,
     },
     fuentes: [
       { nombre: 'Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214 (ficha del modelo)', url: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214' },
@@ -452,7 +552,13 @@ Según OpenAI, las imágenes de pantalla, el video y el audio del micrófono no 
 
 ## Qué tan rápido es
 
-OpenAI dice que responde 17 veces más rápido (26 en el nivel más veloz) que el uso de computadora anterior de ChatGPT, y que en la prueba OSWorld 2.1 tuvo una precisión parecida pero terminó las tareas en unos 2 minutos en vez de 11. La velocidad real depende de qué tan rápido respondan tus apps y sitios web.`,
+OpenAI dice que responde 17 veces más rápido (26 en el nivel más veloz) que el uso de computadora anterior de ChatGPT, y que en la prueba OSWorld 2.1 tuvo una precisión parecida pero terminó las tareas en unos 2 minutos en vez de 11. La velocidad real depende de qué tan rápido respondan tus apps y sitios web.
+
+## Consejos de la redacción
+
+- Empieza con tareas de bajo riesgo, como ordenar archivos o llenar una hoja de cálculo, antes de pedirle algo que envíe mensajes.
+- No le pidas que entre a tu banca en línea ni a sistemas de impuestos: si se equivoca, el error es tuyo.
+- Las horas semanales se acaban rápido en la velocidad máxima del plan Pro 500: úsala solo cuando el tiempo importe.`,
       en: `On December 14, 2026, OpenAI introduced **Skydive**, a feature of the ChatGPT app for Mac that sees your screen in real time and clicks, types and moves between apps while you watch. You give it instructions by typing or speaking.
 
 ## Before you start: can you use it?
@@ -490,7 +596,13 @@ According to OpenAI, screen images, video and microphone audio are not saved dur
 
 ## How fast it is
 
-OpenAI says it responds 17 times faster (26 on the fastest tier) than ChatGPT’s previous computer use, and that on the OSWorld 2.1 benchmark it had similar accuracy but finished tasks in about 2 minutes instead of 11. Real speed depends on how fast your apps and websites respond.`,
+OpenAI says it responds 17 times faster (26 on the fastest tier) than ChatGPT’s previous computer use, and that on the OSWorld 2.1 benchmark it had similar accuracy but finished tasks in about 2 minutes instead of 11. Real speed depends on how fast your apps and websites respond.
+
+## Newsroom tips
+
+- Start with low-risk tasks, such as sorting files or filling in a spreadsheet, before asking it to send messages.
+- Do not ask it to log in to online banking or tax systems: if it makes a mistake, the mistake is yours.
+- Weekly hours run out fast at the Pro 500 Fastest speed: use it only when time matters.`,
       pt: `Em 14 de dezembro de 2026, a OpenAI apresentou o **Skydive**, um recurso do app do ChatGPT para Mac que vê sua tela em tempo real e clica, digita e navega entre aplicativos enquanto você observa. As instruções são dadas por texto ou voz.
 
 ## Antes de começar: você pode usar?
@@ -528,7 +640,13 @@ Segundo a OpenAI, imagens da tela, vídeo e áudio do microfone não são salvos
 
 ## Qual a velocidade
 
-A OpenAI diz que ele responde 17 vezes mais rápido (26 no nível mais veloz) que o uso de computador anterior do ChatGPT, e que no teste OSWorld 2.1 teve precisão parecida, mas concluiu as tarefas em cerca de 2 minutos em vez de 11. A velocidade real depende de quão rápido seus apps e sites respondem.`,
+A OpenAI diz que ele responde 17 vezes mais rápido (26 no nível mais veloz) que o uso de computador anterior do ChatGPT, e que no teste OSWorld 2.1 teve precisão parecida, mas concluiu as tarefas em cerca de 2 minutos em vez de 11. A velocidade real depende de quão rápido seus apps e sites respondem.
+
+## Dicas da redação
+
+- Comece com tarefas de baixo risco, como organizar arquivos ou preencher uma planilha, antes de pedir que envie mensagens.
+- Não peça que ele entre no internet banking nem em sistemas de impostos: se errar, o erro é seu.
+- As horas semanais acabam rápido na velocidade máxima do Pro 500: use só quando o tempo importar.`,
     },
     fuentes: [
       { nombre: 'OpenAI: Meet Skydive (14/12/2026)', url: 'https://openai.com/index/meet-skydive/' },
@@ -758,6 +876,13 @@ Startups, investidores e equipes de tecnologia de empresas da região. É uma da
 2. Con tu usuario accedes al Campus Virtual del MITIC, donde está el catálogo completo.
 3. Los cursos son virtuales y autogestionados: avanzas a tu ritmo.
 
+## Por dónde empezar, según tu perfil
+
+- **Si nunca has usado IA en el trabajo:** IA Práctica para Principiantes.
+- **Si coordinas un equipo o un área:** IA para Equipos, que cubre documentación y automatización.
+- **Si diseñas productos o servicios digitales:** IA para Productos y Servicios, por su parte de gobernanza.
+- **Si programas:** los dos de OWASP Top 10; la seguridad de aplicaciones web y API es una habilidad que las empresas piden cada vez más al integrar IA.
+
 ## Lo que no está confirmado
 
 La nota de La Nación no indica fechas de cierre de inscripción, si se entrega certificado, ni si pueden inscribirse personas fuera de Paraguay. Conviene revisarlo en el propio sitio antes de registrarse.`,
@@ -787,6 +912,13 @@ La nota de La Nación no indica fechas de cierre de inscripción, si se entrega 
 2. Your account gives you access to MITIC’s Virtual Campus, where the full catalog is listed.
 3. Courses are online and self-paced.
 
+## Where to start, by profile
+
+- **If you have never used AI at work:** Practical AI for Beginners.
+- **If you lead a team or department:** AI for Teams, which covers documentation and automation.
+- **If you design digital products or services:** AI for Products and Services, for its governance part.
+- **If you code:** both OWASP Top 10 courses; web and API security is a skill companies increasingly ask for when integrating AI.
+
 ## Not confirmed
 
 La Nación’s report does not state enrollment deadlines, whether a certificate is issued, or whether people outside Paraguay can enroll. Check the site itself before registering.`,
@@ -815,6 +947,13 @@ La Nación’s report does not state enrollment deadlines, whether a certificate
 1. Acesse cursos.gov.py e cadastre-se gratuitamente.
 2. Com seu usuário você entra no Campus Virtual do MITIC, onde está o catálogo completo.
 3. Os cursos são on-line e autogeridos: você avança no seu ritmo.
+
+## Por onde começar, conforme seu perfil
+
+- **Se você nunca usou IA no trabalho:** IA Prática para Iniciantes.
+- **Se coordena uma equipe ou área:** IA para Equipes, que cobre documentação e automação.
+- **Se projeta produtos ou serviços digitais:** IA para Produtos e Serviços, pela parte de governança.
+- **Se programa:** os dois de OWASP Top 10; segurança de aplicações web e APIs é uma habilidade cada vez mais pedida pelas empresas ao integrar IA.
 
 ## O que não está confirmado
 

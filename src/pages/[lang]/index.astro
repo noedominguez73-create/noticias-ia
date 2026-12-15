@@ -1,13 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { LANGS, SECCIONES, T, IA_EN } from '../../lib/i18n.js';
+import { ORGANIZACION } from '../../lib/editorial.js';
 import { listaPaises } from '../../lib/america.js';
 import ListaArticulos from '../../components/ListaArticulos.astro';
 import { deSeccion } from '../../lib/articulos.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const { lang } = Astro.params;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/`]));
-const jsonld = [{ '@context': 'https://schema.org', '@type': 'NewsMediaOrganization', name: 'Noticias IA', url: 'https://noticias-ia.com/' }];
+const jsonld = [ORGANIZACION];
 ---
 <Base lang={lang} titulo={T.portada[lang]} descripcion={T.lema[lang]} alternos={alternos} jsonld={jsonld}>
   <h1>{T.sitio[lang]}</h1>
