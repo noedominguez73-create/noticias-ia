@@ -1,0 +1,32 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { LANGS, T, IA_EN, HTML_LANG } from '../../../../lib/i18n.js';
+import { paises, contenidoPais, rutaAmerica, rutaPaisMd } from '../../../../lib/america.js';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => paises.map((p) => ({ params: { lang, iaen: IA_EN[lang], pais: p.slug[lang] }, props: { p } })));
+}
+const { lang } = Astro.params;
+const { p } = Astro.props;
+const c = contenidoPais(p, lang);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: c.titulo, description: c.descripcion, url, inLanguage: HTML_LANG[lang], dateModified: c.actualizado,
+    about: { '@type': 'Country', name: p.nombre[lang] } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: T.iaAmerica[lang], item: new URL(rutaAmerica(lang), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: p.nombre[lang], item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: c.titulo,
+    itemListElement: c.filas.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nombre, url: new URL(f.url, Astro.site).href })) },
+];
+---
+<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaPaisMd(lang, p)}>
+  <p><a href={rutaAmerica(lang)}>{T.iaAmerica[lang]}</a> › {p.nombre[lang]}</p>
+  <h1>{c.titulo}</h1>
+  <p><small>{T.actualizado[lang]}: <time datetime={c.actualizado}>{c.actualizado}</time></small></p>
+  <p>{c.resumen}</p>
+  <p>{T.fuente[lang]}: <a href={c.fuente.url}>{c.fuente.nombre}</a></p>
+  <table>
+    <thead><tr><th>{p.tipo[lang][1]}</th><th>{T.capital[lang]}</th><th>{T.poblacionSimple[lang]}</th><th>%</th></tr></thead>
+    <tbody>{c.filas.map((f) => <tr><td><a href={f.url}>{f.nombre}</a></td><td>{f.capital}</td><td>{f.poblacion}</td><td>{f.pct} %</td></tr>)}</tbody>
+  </table>
+</Base>

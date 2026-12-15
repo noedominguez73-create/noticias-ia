@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { LANGS, T, IA_EN, fmt } from '../../../lib/i18n.js';
+import { listaPaises, rutaAmerica } from '../../../lib/america.js';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang, iaen: IA_EN[lang] } })); }
+const { lang } = Astro.params;
+const titulo = T.iaAmerica[lang];
+const lista = listaPaises(lang);
+const total = lista.reduce((a, p) => a + p.poblacion, 0);
+const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaAmerica(l)]));
+const intro = {
+  es: `Páginas sobre el desarrollo de inteligencia artificial en ${lista.length} países de América, con población oficial del censo más reciente de cada país. En conjunto suman ${fmt(total, lang)} habitantes censados.`,
+  en: `Pages on artificial intelligence development in ${lista.length} countries of the Americas, with official population from each country's latest census. Together they add up to ${fmt(total, lang)} counted inhabitants.`,
+  pt: `Páginas sobre o desenvolvimento de inteligência artificial em ${lista.length} países das Américas, com população oficial do censo mais recente de cada país. Juntos somam ${fmt(total, lang)} habitantes recenseados.`,
+}[lang];
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
+  itemListElement: lista.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.nombre, url: new URL(p.url, Astro.site).href })),
+}];
+---
+<Base lang={lang} titulo={titulo} descripcion={intro} alternos={alternos} jsonld={jsonld}>
+  <h1>{titulo}</h1>
+  <p>{intro}</p>
+  <table>
+    <thead><tr><th>{T.pais[lang]}</th><th>{T.poblacionSimple[lang]}</th><th>{T.divisiones[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
+    <tbody>{lista.map((p) => <tr><td><a href={p.url}>{p.nombre}</a></td><td>{fmt(p.poblacion, lang)}</td><td>{p.divisiones}</td><td><a href={p.censo.url}>{p.censo.nombre}</a></td></tr>)}</tbody>
+  </table>
+</Base>

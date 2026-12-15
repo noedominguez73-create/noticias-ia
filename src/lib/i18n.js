@@ -47,6 +47,21 @@ export const T = {
   otrosIdiomas: { es: 'Otros idiomas', en: 'Other languages', pt: 'Outros idiomas' },
   versionTexto: { es: 'Versión en texto (Markdown)', en: 'Text version (Markdown)', pt: 'Versão em texto (Markdown)' },
   estados: { es: 'Estados', en: 'States', pt: 'Estados' },
+  iaAmerica: { es: 'IA en América', en: 'AI in the Americas', pt: 'IA nas Américas' },
+  america: { es: 'América', en: 'the Americas', pt: 'Américas' },
+  pais: { es: 'País', en: 'Country', pt: 'País' },
+  ciudades: { es: 'Ciudades', en: 'Cities', pt: 'Cidades' },
+  municipios: { es: 'Municipios', en: 'Municipalities', pt: 'Municípios' },
+  poblacionSimple: { es: 'Población', en: 'Population', pt: 'População' },
+  censo: { es: 'Censo', en: 'Census', pt: 'Censo' },
+  anioCenso: { es: 'Año del censo', en: 'Census year', pt: 'Ano do censo' },
+  pctPais: { es: 'Porcentaje de la población del país', en: 'Share of national population', pt: 'Percentual da população do país' },
+  pctRegion: { es: 'Porcentaje de la población de', en: 'Share of the population of', pt: 'Percentual da população de' },
+  lugarPais: { es: 'Lugar por población en el país', en: 'Population rank in the country', pt: 'Posição por população no país' },
+  superficie: { es: 'Superficie terrestre', en: 'Land area', pt: 'Área terrestre' },
+  densidad: { es: 'Densidad (hab./km²)', en: 'Density (people/km²)', pt: 'Densidade (hab./km²)' },
+  calculo: { es: 'Cálculo propio con datos del censo', en: 'Own calculation from census data', pt: 'Cálculo próprio com dados do censo' },
+  divisiones: { es: 'Divisiones', en: 'Divisions', pt: 'Divisões' },
 };
 
 export const ACTUALIZADO = '2026-12-15';
