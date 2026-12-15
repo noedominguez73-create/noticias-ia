@@ -9,9 +9,9 @@ const lista = listaPaises(lang);
 const total = lista.reduce((a, p) => a + p.poblacion, 0);
 const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaAmerica(l)]));
 const intro = {
-  es: `Páginas sobre el desarrollo de inteligencia artificial en ${lista.length} países de América, con población oficial del censo más reciente de cada país. En conjunto suman ${fmt(total, lang)} habitantes censados.`,
-  en: `Pages on artificial intelligence development in ${lista.length} countries of the Americas, with official population from each country's latest census. Together they add up to ${fmt(total, lang)} counted inhabitants.`,
-  pt: `Páginas sobre o desenvolvimento de inteligência artificial em ${lista.length} países das Américas, com população oficial do censo mais recente de cada país. Juntos somam ${fmt(total, lang)} habitantes recenseados.`,
+  es: `Páginas sobre el desarrollo de inteligencia artificial en ${lista.length} países de América, con población oficial del censo más reciente de cada país. En conjunto suman ${fmt(total, lang)} habitantes según esos censos.`,
+  en: `Pages on artificial intelligence development in ${lista.length} countries of the Americas, with official population from each country's latest census. Together they add up to ${fmt(total, lang)} inhabitants according to those censuses.`,
+  pt: `Páginas sobre o desenvolvimento de inteligência artificial em ${lista.length} países das Américas, com população oficial do censo mais recente de cada país. Juntos somam ${fmt(total, lang)} habitantes segundo esses censos.`,
 }[lang];
 const jsonld = [{
   '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
@@ -23,6 +23,6 @@ const jsonld = [{
   <p>{intro}</p>
   <table>
     <thead><tr><th>{T.pais[lang]}</th><th>{T.poblacionSimple[lang]}</th><th>{T.divisiones[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
-    <tbody>{lista.map((p) => <tr><td><a href={p.url}>{p.nombre}</a></td><td>{fmt(p.poblacion, lang)}</td><td>{p.divisiones}</td><td><a href={p.censo.url}>{p.censo.nombre}</a></td></tr>)}</tbody>
+    <tbody>{lista.map((p) => <tr><td><a href={p.url}>{p.nombre}</a></td><td>{fmt(p.poblacion, lang)}</td><td>{p.divisiones || '-'}</td><td><a href={p.censo.url}>{p.censo.nombre}</a></td></tr>)}</tbody>
   </table>
 </Base>

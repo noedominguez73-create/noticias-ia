@@ -1126,7 +1126,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 331449281
+  "poblacion": 331449281,
+  "capital": "Washington, D.C."
  },
  {
   "id": "ca",
@@ -1565,7 +1566,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 36991981
+  "poblacion": 36991981,
+  "capital": "Ottawa"
  },
  {
   "id": "br",
@@ -1789,7 +1791,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 203080756
+  "poblacion": 203080756,
+  "capital": "Brasília"
  },
  {
   "id": "co",
@@ -2055,7 +2058,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 44164417
+  "poblacion": 44164417,
+  "capital": "Bogotá"
  },
  {
   "id": "pe",
@@ -2265,7 +2269,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 29381884
+  "poblacion": 29381884,
+  "capital": "Lima"
  },
  {
   "id": "cl",
@@ -2412,7 +2417,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 18480432
+  "poblacion": 18480432,
+  "capital": "Santiago"
  },
  {
   "id": "ec",
@@ -2615,7 +2621,8 @@
     "ciudades": []
    }
   ],
-  "poblacion": 16938986
+  "poblacion": 16938986,
+  "capital": "Quito"
  },
  {
   "id": "bo",
@@ -2713,6 +2720,1734 @@
     "ciudades": []
    }
   ],
-  "poblacion": 11312620
+  "poblacion": 11312620,
+  "capital": "Sucre"
+ },
+ {
+  "id": "ar",
+  "nombre": {
+   "es": "Argentina",
+   "en": "Argentina",
+   "pt": "Argentina"
+  },
+  "capital": "Buenos Aires",
+  "tipo": {
+   "es": [
+    "provincia",
+    "provincias"
+   ],
+   "en": [
+    "province",
+    "provinces"
+   ],
+   "pt": [
+    "província",
+    "províncias"
+   ]
+  },
+  "tipoNota": {
+   "es": "23 provincias y la Ciudad Autónoma de Buenos Aires",
+   "en": "23 provinces and the Autonomous City of Buenos Aires",
+   "pt": "23 províncias e a Cidade Autônoma de Buenos Aires"
+  },
+  "censo": {
+   "nombre": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022 (resultados definitivos)",
+   "anio": 2022,
+   "url": "https://redatam.indec.gob.ar/redarg/CENSOS/CPV2022/Docs/Redatam_control_de_universos.pdf"
+  },
+  "slug": {
+   "es": "argentina",
+   "en": "argentina",
+   "pt": "argentina"
+  },
+  "regiones": [
+   {
+    "slug": "ciudad-autonoma-de-buenos-aires",
+    "nombre": "Ciudad Autónoma de Buenos Aires",
+    "capital": null,
+    "poblacion": 3121707,
+    "ciudades": []
+   },
+   {
+    "slug": "buenos-aires",
+    "nombre": "Buenos Aires",
+    "capital": "La Plata",
+    "poblacion": 17523996,
+    "ciudades": []
+   },
+   {
+    "slug": "catamarca",
+    "nombre": "Catamarca",
+    "capital": "San Fernando del Valle de Catamarca",
+    "poblacion": 429562,
+    "ciudades": []
+   },
+   {
+    "slug": "chaco",
+    "nombre": "Chaco",
+    "capital": "Resistencia",
+    "poblacion": 1129606,
+    "ciudades": []
+   },
+   {
+    "slug": "chubut",
+    "nombre": "Chubut",
+    "capital": "Rawson",
+    "poblacion": 592621,
+    "ciudades": []
+   },
+   {
+    "slug": "cordoba",
+    "nombre": "Córdoba",
+    "capital": "Córdoba",
+    "poblacion": 3840905,
+    "ciudades": []
+   },
+   {
+    "slug": "corrientes",
+    "nombre": "Corrientes",
+    "capital": "Corrientes",
+    "poblacion": 1212696,
+    "ciudades": []
+   },
+   {
+    "slug": "entre-rios",
+    "nombre": "Entre Ríos",
+    "capital": "Paraná",
+    "poblacion": 1425578,
+    "ciudades": []
+   },
+   {
+    "slug": "formosa",
+    "nombre": "Formosa",
+    "capital": "Formosa",
+    "poblacion": 607419,
+    "ciudades": []
+   },
+   {
+    "slug": "jujuy",
+    "nombre": "Jujuy",
+    "capital": "San Salvador de Jujuy",
+    "poblacion": 811611,
+    "ciudades": []
+   },
+   {
+    "slug": "la-pampa",
+    "nombre": "La Pampa",
+    "capital": "Santa Rosa",
+    "poblacion": 361859,
+    "ciudades": []
+   },
+   {
+    "slug": "la-rioja",
+    "nombre": "La Rioja",
+    "capital": "La Rioja",
+    "poblacion": 383865,
+    "ciudades": []
+   },
+   {
+    "slug": "mendoza",
+    "nombre": "Mendoza",
+    "capital": "Mendoza",
+    "poblacion": 2043540,
+    "ciudades": []
+   },
+   {
+    "slug": "misiones",
+    "nombre": "Misiones",
+    "capital": "Posadas",
+    "poblacion": 1278873,
+    "ciudades": []
+   },
+   {
+    "slug": "neuquen",
+    "nombre": "Neuquén",
+    "capital": "Neuquén",
+    "poblacion": 710814,
+    "ciudades": []
+   },
+   {
+    "slug": "rio-negro",
+    "nombre": "Río Negro",
+    "capital": "Viedma",
+    "poblacion": 750768,
+    "ciudades": []
+   },
+   {
+    "slug": "salta",
+    "nombre": "Salta",
+    "capital": "Salta",
+    "poblacion": 1441351,
+    "ciudades": []
+   },
+   {
+    "slug": "san-juan",
+    "nombre": "San Juan",
+    "capital": "San Juan",
+    "poblacion": 822853,
+    "ciudades": []
+   },
+   {
+    "slug": "san-luis",
+    "nombre": "San Luis",
+    "capital": "San Luis",
+    "poblacion": 542069,
+    "ciudades": []
+   },
+   {
+    "slug": "santa-cruz",
+    "nombre": "Santa Cruz",
+    "capital": "Río Gallegos",
+    "poblacion": 337226,
+    "ciudades": []
+   },
+   {
+    "slug": "santa-fe",
+    "nombre": "Santa Fe",
+    "capital": "Santa Fe",
+    "poblacion": 3544908,
+    "ciudades": []
+   },
+   {
+    "slug": "santiago-del-estero",
+    "nombre": "Santiago del Estero",
+    "capital": "Santiago del Estero",
+    "poblacion": 1060906,
+    "ciudades": []
+   },
+   {
+    "slug": "tierra-del-fuego",
+    "nombre": "Tierra del Fuego",
+    "capital": "Ushuaia",
+    "poblacion": 185732,
+    "ciudades": []
+   },
+   {
+    "slug": "tucuman",
+    "nombre": "Tucumán",
+    "capital": "San Miguel de Tucumán",
+    "poblacion": 1731820,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 45892285
+ },
+ {
+  "id": "ve",
+  "nombre": {
+   "es": "Venezuela",
+   "en": "Venezuela",
+   "pt": "Venezuela"
+  },
+  "capital": "Caracas",
+  "tipo": {
+   "es": [
+    "entidad federal",
+    "entidades federales"
+   ],
+   "en": [
+    "federal entity",
+    "federal entities"
+   ],
+   "pt": [
+    "entidade federal",
+    "entidades federais"
+   ]
+  },
+  "tipoNota": {
+   "es": "23 estados, el Distrito Capital y las Dependencias Federales",
+   "en": "23 states, the Capital District and the Federal Dependencies",
+   "pt": "23 estados, o Distrito Capital e as Dependências Federais"
+  },
+  "censo": {
+   "nombre": "INE Venezuela, XIV Censo Nacional de Población y Vivienda 2011",
+   "anio": 2011,
+   "url": "https://ine.gob.ve/wp-content/uploads/2025/09/CCENSO-2011-RESULTADOS-BASICOS.pdf"
+  },
+  "slug": {
+   "es": "venezuela",
+   "en": "venezuela",
+   "pt": "venezuela"
+  },
+  "regiones": [
+   {
+    "slug": "distrito-capital",
+    "nombre": "Distrito Capital",
+    "capital": "Caracas",
+    "poblacion": 1943901,
+    "ciudades": []
+   },
+   {
+    "slug": "amazonas",
+    "nombre": "Amazonas",
+    "capital": "Puerto Ayacucho",
+    "poblacion": 146480,
+    "ciudades": []
+   },
+   {
+    "slug": "anzoategui",
+    "nombre": "Anzoátegui",
+    "capital": "Barcelona",
+    "poblacion": 1469747,
+    "ciudades": []
+   },
+   {
+    "slug": "apure",
+    "nombre": "Apure",
+    "capital": "San Fernando de Apure",
+    "poblacion": 459025,
+    "ciudades": []
+   },
+   {
+    "slug": "aragua",
+    "nombre": "Aragua",
+    "capital": "Maracay",
+    "poblacion": 1630308,
+    "ciudades": []
+   },
+   {
+    "slug": "barinas",
+    "nombre": "Barinas",
+    "capital": "Barinas",
+    "poblacion": 816264,
+    "ciudades": []
+   },
+   {
+    "slug": "bolivar",
+    "nombre": "Bolívar",
+    "capital": "Ciudad Bolívar",
+    "poblacion": 1413115,
+    "ciudades": []
+   },
+   {
+    "slug": "carabobo",
+    "nombre": "Carabobo",
+    "capital": "Valencia",
+    "poblacion": 2245744,
+    "ciudades": []
+   },
+   {
+    "slug": "cojedes",
+    "nombre": "Cojedes",
+    "capital": "San Carlos",
+    "poblacion": 323165,
+    "ciudades": []
+   },
+   {
+    "slug": "delta-amacuro",
+    "nombre": "Delta Amacuro",
+    "capital": "Tucupita",
+    "poblacion": 165525,
+    "ciudades": []
+   },
+   {
+    "slug": "falcon",
+    "nombre": "Falcón",
+    "capital": "Coro",
+    "poblacion": 902847,
+    "ciudades": []
+   },
+   {
+    "slug": "guarico",
+    "nombre": "Guárico",
+    "capital": "San Juan de los Morros",
+    "poblacion": 747739,
+    "ciudades": []
+   },
+   {
+    "slug": "la-guaira",
+    "nombre": "La Guaira",
+    "capital": "La Guaira",
+    "poblacion": 352920,
+    "ciudades": []
+   },
+   {
+    "slug": "lara",
+    "nombre": "Lara",
+    "capital": "Barquisimeto",
+    "poblacion": 1774867,
+    "ciudades": []
+   },
+   {
+    "slug": "merida",
+    "nombre": "Mérida",
+    "capital": "Mérida",
+    "poblacion": 828592,
+    "ciudades": []
+   },
+   {
+    "slug": "miranda",
+    "nombre": "Miranda",
+    "capital": "Los Teques",
+    "poblacion": 2675165,
+    "ciudades": []
+   },
+   {
+    "slug": "monagas",
+    "nombre": "Monagas",
+    "capital": "Maturín",
+    "poblacion": 905443,
+    "ciudades": []
+   },
+   {
+    "slug": "nueva-esparta",
+    "nombre": "Nueva Esparta",
+    "capital": "La Asunción",
+    "poblacion": 491610,
+    "ciudades": []
+   },
+   {
+    "slug": "portuguesa",
+    "nombre": "Portuguesa",
+    "capital": "Guanare",
+    "poblacion": 876496,
+    "ciudades": []
+   },
+   {
+    "slug": "sucre",
+    "nombre": "Sucre",
+    "capital": "Cumaná",
+    "poblacion": 896291,
+    "ciudades": []
+   },
+   {
+    "slug": "tachira",
+    "nombre": "Táchira",
+    "capital": "San Cristóbal",
+    "poblacion": 1168908,
+    "ciudades": []
+   },
+   {
+    "slug": "trujillo",
+    "nombre": "Trujillo",
+    "capital": "Trujillo",
+    "poblacion": 686367,
+    "ciudades": []
+   },
+   {
+    "slug": "yaracuy",
+    "nombre": "Yaracuy",
+    "capital": "San Felipe",
+    "poblacion": 600852,
+    "ciudades": []
+   },
+   {
+    "slug": "zulia",
+    "nombre": "Zulia",
+    "capital": "Maracaibo",
+    "poblacion": 3704404,
+    "ciudades": []
+   },
+   {
+    "slug": "dependencias-federales",
+    "nombre": "Dependencias Federales",
+    "capital": null,
+    "poblacion": 2155,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 27227930
+ },
+ {
+  "id": "uy",
+  "nombre": {
+   "es": "Uruguay",
+   "en": "Uruguay",
+   "pt": "Uruguai"
+  },
+  "capital": "Montevideo",
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "censo": {
+   "nombre": "INE Uruguay, Censo 2023 (población estimada)",
+   "anio": 2023,
+   "url": "https://www5.ine.gub.uy/documents/CENSO%202023/Poblaci%C3%B3n%20estimada,%20crecimiento%20intercensal%20y%20estructura%20por%20sexo%20y%20edad.pdf"
+  },
+  "slug": {
+   "es": "uruguay",
+   "en": "uruguay",
+   "pt": "uruguai"
+  },
+  "regiones": [
+   {
+    "slug": "montevideo",
+    "nombre": "Montevideo",
+    "capital": "Montevideo",
+    "poblacion": 1302954,
+    "ciudades": []
+   },
+   {
+    "slug": "artigas",
+    "nombre": "Artigas",
+    "capital": "Artigas",
+    "poblacion": 77487,
+    "ciudades": []
+   },
+   {
+    "slug": "canelones",
+    "nombre": "Canelones",
+    "capital": "Canelones",
+    "poblacion": 608956,
+    "ciudades": []
+   },
+   {
+    "slug": "cerro-largo",
+    "nombre": "Cerro Largo",
+    "capital": "Melo",
+    "poblacion": 91025,
+    "ciudades": []
+   },
+   {
+    "slug": "colonia",
+    "nombre": "Colonia",
+    "capital": "Colonia del Sacramento",
+    "poblacion": 135797,
+    "ciudades": []
+   },
+   {
+    "slug": "durazno",
+    "nombre": "Durazno",
+    "capital": "Durazno",
+    "poblacion": 62011,
+    "ciudades": []
+   },
+   {
+    "slug": "flores",
+    "nombre": "Flores",
+    "capital": "Trinidad",
+    "poblacion": 26271,
+    "ciudades": []
+   },
+   {
+    "slug": "florida",
+    "nombre": "Florida",
+    "capital": "Florida",
+    "poblacion": 70325,
+    "ciudades": []
+   },
+   {
+    "slug": "lavalleja",
+    "nombre": "Lavalleja",
+    "capital": "Minas",
+    "poblacion": 59175,
+    "ciudades": []
+   },
+   {
+    "slug": "maldonado",
+    "nombre": "Maldonado",
+    "capital": "Maldonado",
+    "poblacion": 212951,
+    "ciudades": []
+   },
+   {
+    "slug": "paysandu",
+    "nombre": "Paysandú",
+    "capital": "Paysandú",
+    "poblacion": 121843,
+    "ciudades": []
+   },
+   {
+    "slug": "rio-negro",
+    "nombre": "Río Negro",
+    "capital": "Fray Bentos",
+    "poblacion": 57334,
+    "ciudades": []
+   },
+   {
+    "slug": "rivera",
+    "nombre": "Rivera",
+    "capital": "Rivera",
+    "poblacion": 109300,
+    "ciudades": []
+   },
+   {
+    "slug": "rocha",
+    "nombre": "Rocha",
+    "capital": "Rocha",
+    "poblacion": 80707,
+    "ciudades": []
+   },
+   {
+    "slug": "salto",
+    "nombre": "Salto",
+    "capital": "Salto",
+    "poblacion": 136197,
+    "ciudades": []
+   },
+   {
+    "slug": "san-jose",
+    "nombre": "San José",
+    "capital": "San José de Mayo",
+    "poblacion": 119714,
+    "ciudades": []
+   },
+   {
+    "slug": "soriano",
+    "nombre": "Soriano",
+    "capital": "Mercedes",
+    "poblacion": 83685,
+    "ciudades": []
+   },
+   {
+    "slug": "tacuarembo",
+    "nombre": "Tacuarembó",
+    "capital": "Tacuarembó",
+    "poblacion": 96013,
+    "ciudades": []
+   },
+   {
+    "slug": "treinta-y-tres",
+    "nombre": "Treinta y Tres",
+    "capital": "Treinta y Tres",
+    "poblacion": 47706,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 3499451
+ },
+ {
+  "id": "py",
+  "nombre": {
+   "es": "Paraguay",
+   "en": "Paraguay",
+   "pt": "Paraguai"
+  },
+  "capital": "Asunción",
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "tipoNota": {
+   "es": "17 departamentos y la capital, Asunción",
+   "en": "17 departments and the capital, Asunción",
+   "pt": "17 departamentos e a capital, Assunção"
+  },
+  "censo": {
+   "nombre": "INE Paraguay, Censo Nacional de Población y Viviendas 2022 (resultados finales)",
+   "anio": 2022,
+   "url": "https://www.ine.gov.py/noticias/2101/principales-resultados-finales-del-censo-2022"
+  },
+  "slug": {
+   "es": "paraguay",
+   "en": "paraguay",
+   "pt": "paraguai"
+  },
+  "regiones": [
+   {
+    "slug": "asuncion",
+    "nombre": "Asunción",
+    "capital": null,
+    "poblacion": 462241,
+    "ciudades": []
+   },
+   {
+    "slug": "concepcion",
+    "nombre": "Concepción",
+    "capital": "Concepción",
+    "poblacion": 206181,
+    "ciudades": []
+   },
+   {
+    "slug": "san-pedro",
+    "nombre": "San Pedro",
+    "capital": "San Pedro de Ycuamandiyú",
+    "poblacion": 355175,
+    "ciudades": []
+   },
+   {
+    "slug": "cordillera",
+    "nombre": "Cordillera",
+    "capital": "Caacupé",
+    "poblacion": 268037,
+    "ciudades": []
+   },
+   {
+    "slug": "guaira",
+    "nombre": "Guairá",
+    "capital": "Villarrica",
+    "poblacion": 179555,
+    "ciudades": []
+   },
+   {
+    "slug": "caaguazu",
+    "nombre": "Caaguazú",
+    "capital": "Coronel Oviedo",
+    "poblacion": 431519,
+    "ciudades": []
+   },
+   {
+    "slug": "caazapa",
+    "nombre": "Caazapá",
+    "capital": "Caazapá",
+    "poblacion": 139479,
+    "ciudades": []
+   },
+   {
+    "slug": "itapua",
+    "nombre": "Itapúa",
+    "capital": "Encarnación",
+    "poblacion": 449642,
+    "ciudades": []
+   },
+   {
+    "slug": "misiones",
+    "nombre": "Misiones",
+    "capital": "San Juan Bautista",
+    "poblacion": 111142,
+    "ciudades": []
+   },
+   {
+    "slug": "paraguari",
+    "nombre": "Paraguarí",
+    "capital": "Paraguarí",
+    "poblacion": 200472,
+    "ciudades": []
+   },
+   {
+    "slug": "alto-parana",
+    "nombre": "Alto Paraná",
+    "capital": "Ciudad del Este",
+    "poblacion": 763702,
+    "ciudades": []
+   },
+   {
+    "slug": "central",
+    "nombre": "Central",
+    "capital": "Areguá",
+    "poblacion": 1883927,
+    "ciudades": []
+   },
+   {
+    "slug": "neembucu",
+    "nombre": "Ñeembucú",
+    "capital": "Pilar",
+    "poblacion": 76719,
+    "ciudades": []
+   },
+   {
+    "slug": "amambay",
+    "nombre": "Amambay",
+    "capital": "Pedro Juan Caballero",
+    "poblacion": 179412,
+    "ciudades": []
+   },
+   {
+    "slug": "canindeyu",
+    "nombre": "Canindeyú",
+    "capital": "Salto del Guairá",
+    "poblacion": 191114,
+    "ciudades": []
+   },
+   {
+    "slug": "presidente-hayes",
+    "nombre": "Presidente Hayes",
+    "capital": "Villa Hayes",
+    "poblacion": 123313,
+    "ciudades": []
+   },
+   {
+    "slug": "boqueron",
+    "nombre": "Boquerón",
+    "capital": "Filadelfia",
+    "poblacion": 71078,
+    "ciudades": []
+   },
+   {
+    "slug": "alto-paraguay",
+    "nombre": "Alto Paraguay",
+    "capital": "Fuerte Olimpo",
+    "poblacion": 17195,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 6109903
+ },
+ {
+  "id": "gt",
+  "nombre": {
+   "es": "Guatemala",
+   "en": "Guatemala",
+   "pt": "Guatemala"
+  },
+  "capital": "Ciudad de Guatemala",
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "censo": {
+   "nombre": "INE Guatemala, XII Censo Nacional de Población 2018",
+   "anio": 2018,
+   "url": "https://www.ine.gob.gt/"
+  },
+  "slug": {
+   "es": "guatemala",
+   "en": "guatemala",
+   "pt": "guatemala"
+  },
+  "regiones": [
+   {
+    "slug": "alta-verapaz",
+    "nombre": "Alta Verapaz",
+    "capital": "Cobán",
+    "poblacion": 1215038,
+    "ciudades": []
+   },
+   {
+    "slug": "baja-verapaz",
+    "nombre": "Baja Verapaz",
+    "capital": "Salamá",
+    "poblacion": 299476,
+    "ciudades": []
+   },
+   {
+    "slug": "chimaltenango",
+    "nombre": "Chimaltenango",
+    "capital": "Chimaltenango",
+    "poblacion": 615776,
+    "ciudades": []
+   },
+   {
+    "slug": "chiquimula",
+    "nombre": "Chiquimula",
+    "capital": "Chiquimula",
+    "poblacion": 415063,
+    "ciudades": []
+   },
+   {
+    "slug": "el-progreso",
+    "nombre": "El Progreso",
+    "capital": "Guastatoya",
+    "poblacion": 176632,
+    "ciudades": []
+   },
+   {
+    "slug": "escuintla",
+    "nombre": "Escuintla",
+    "capital": "Escuintla",
+    "poblacion": 733181,
+    "ciudades": []
+   },
+   {
+    "slug": "guatemala",
+    "nombre": "Guatemala",
+    "capital": "Ciudad de Guatemala",
+    "poblacion": 3015081,
+    "ciudades": []
+   },
+   {
+    "slug": "huehuetenango",
+    "nombre": "Huehuetenango",
+    "capital": "Huehuetenango",
+    "poblacion": 1170669,
+    "ciudades": []
+   },
+   {
+    "slug": "izabal",
+    "nombre": "Izabal",
+    "capital": "Puerto Barrios",
+    "poblacion": 408688,
+    "ciudades": []
+   },
+   {
+    "slug": "jalapa",
+    "nombre": "Jalapa",
+    "capital": "Jalapa",
+    "poblacion": 342923,
+    "ciudades": []
+   },
+   {
+    "slug": "jutiapa",
+    "nombre": "Jutiapa",
+    "capital": "Jutiapa",
+    "poblacion": 488395,
+    "ciudades": []
+   },
+   {
+    "slug": "peten",
+    "nombre": "Petén",
+    "capital": "Flores",
+    "poblacion": 545600,
+    "ciudades": []
+   },
+   {
+    "slug": "quetzaltenango",
+    "nombre": "Quetzaltenango",
+    "capital": "Quetzaltenango",
+    "poblacion": 799101,
+    "ciudades": []
+   },
+   {
+    "slug": "quiche",
+    "nombre": "Quiché",
+    "capital": "Santa Cruz del Quiché",
+    "poblacion": 949261,
+    "ciudades": []
+   },
+   {
+    "slug": "retalhuleu",
+    "nombre": "Retalhuleu",
+    "capital": "Retalhuleu",
+    "poblacion": 326828,
+    "ciudades": []
+   },
+   {
+    "slug": "sacatepequez",
+    "nombre": "Sacatepéquez",
+    "capital": "Antigua Guatemala",
+    "poblacion": 330469,
+    "ciudades": []
+   },
+   {
+    "slug": "san-marcos",
+    "nombre": "San Marcos",
+    "capital": "San Marcos",
+    "poblacion": 1032277,
+    "ciudades": []
+   },
+   {
+    "slug": "santa-rosa",
+    "nombre": "Santa Rosa",
+    "capital": "Cuilapa",
+    "poblacion": 396607,
+    "ciudades": []
+   },
+   {
+    "slug": "solola",
+    "nombre": "Sololá",
+    "capital": "Sololá",
+    "poblacion": 421583,
+    "ciudades": []
+   },
+   {
+    "slug": "suchitepequez",
+    "nombre": "Suchitepéquez",
+    "capital": "Mazatenango",
+    "poblacion": 554695,
+    "ciudades": []
+   },
+   {
+    "slug": "totonicapan",
+    "nombre": "Totonicapán",
+    "capital": "Totonicapán",
+    "poblacion": 418569,
+    "ciudades": []
+   },
+   {
+    "slug": "zacapa",
+    "nombre": "Zacapa",
+    "capital": "Zacapa",
+    "poblacion": 245374,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 14901286
+ },
+ {
+  "id": "pa",
+  "nombre": {
+   "es": "Panamá",
+   "en": "Panama",
+   "pt": "Panamá"
+  },
+  "capital": "Ciudad de Panamá",
+  "tipo": {
+   "es": [
+    "provincia o comarca",
+    "provincias y comarcas"
+   ],
+   "en": [
+    "province or indigenous region",
+    "provinces and indigenous regions"
+   ],
+   "pt": [
+    "província ou comarca",
+    "províncias e comarcas"
+   ]
+  },
+  "tipoNota": {
+   "es": "10 provincias y 3 comarcas indígenas",
+   "en": "10 provinces and 3 indigenous regions",
+   "pt": "10 províncias e 3 comarcas indígenas"
+  },
+  "censo": {
+   "nombre": "INEC Panamá, XII Censo Nacional de Población y VIII de Vivienda 2023",
+   "anio": 2023,
+   "url": "https://www.inec.gob.pa/archivos/P0774740120231009161753CUADRO%201.pdf"
+  },
+  "slug": {
+   "es": "panama",
+   "en": "panama",
+   "pt": "panama"
+  },
+  "regiones": [
+   {
+    "slug": "bocas-del-toro",
+    "nombre": "Bocas del Toro",
+    "capital": "Bocas del Toro",
+    "poblacion": 159228,
+    "ciudades": []
+   },
+   {
+    "slug": "cocle",
+    "nombre": "Coclé",
+    "capital": "Penonomé",
+    "poblacion": 268264,
+    "ciudades": []
+   },
+   {
+    "slug": "colon",
+    "nombre": "Colón",
+    "capital": "Colón",
+    "poblacion": 281956,
+    "ciudades": []
+   },
+   {
+    "slug": "chiriqui",
+    "nombre": "Chiriquí",
+    "capital": "David",
+    "poblacion": 471071,
+    "ciudades": []
+   },
+   {
+    "slug": "darien",
+    "nombre": "Darién",
+    "capital": "La Palma",
+    "poblacion": 54235,
+    "ciudades": []
+   },
+   {
+    "slug": "herrera",
+    "nombre": "Herrera",
+    "capital": "Chitré",
+    "poblacion": 122071,
+    "ciudades": []
+   },
+   {
+    "slug": "los-santos",
+    "nombre": "Los Santos",
+    "capital": "Las Tablas",
+    "poblacion": 98466,
+    "ciudades": []
+   },
+   {
+    "slug": "panama",
+    "nombre": "Panamá",
+    "capital": "Ciudad de Panamá",
+    "poblacion": 1439575,
+    "ciudades": []
+   },
+   {
+    "slug": "panama-oeste",
+    "nombre": "Panamá Oeste",
+    "capital": "La Chorrera",
+    "poblacion": 653665,
+    "ciudades": []
+   },
+   {
+    "slug": "veraguas",
+    "nombre": "Veraguas",
+    "capital": "Santiago de Veraguas",
+    "poblacion": 259791,
+    "ciudades": []
+   },
+   {
+    "slug": "comarca-guna-yala",
+    "nombre": "Comarca Guna Yala",
+    "capital": null,
+    "poblacion": 32016,
+    "ciudades": []
+   },
+   {
+    "slug": "comarca-embera-wounaan",
+    "nombre": "Comarca Emberá-Wounaan",
+    "capital": null,
+    "poblacion": 12358,
+    "ciudades": []
+   },
+   {
+    "slug": "comarca-ngabe-bugle",
+    "nombre": "Comarca Ngäbe-Buglé",
+    "capital": null,
+    "poblacion": 212084,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 4064780
+ },
+ {
+  "id": "gy",
+  "nombre": {
+   "es": "Guyana",
+   "en": "Guyana",
+   "pt": "Guiana"
+  },
+  "capital": "Georgetown",
+  "tipo": {
+   "es": [
+    "región",
+    "regiones"
+   ],
+   "en": [
+    "region",
+    "regions"
+   ],
+   "pt": [
+    "região",
+    "regiões"
+   ]
+  },
+  "censo": {
+   "nombre": "Bureau of Statistics Guyana, Population and Housing Census 2022 (preliminary report)",
+   "anio": 2022,
+   "url": "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Preliminary-Report-Guyana-National-Population-and-Housing-Census-2022.pdf"
+  },
+  "slug": {
+   "es": "guyana",
+   "en": "guyana",
+   "pt": "guiana"
+  },
+  "regiones": [
+   {
+    "slug": "region-1-barima-waini",
+    "nombre": "Region 1 Barima-Waini",
+    "capital": null,
+    "poblacion": 38956,
+    "ciudades": []
+   },
+   {
+    "slug": "region-2-pomeroon-supenaam",
+    "nombre": "Region 2 Pomeroon-Supenaam",
+    "capital": null,
+    "poblacion": 56469,
+    "ciudades": []
+   },
+   {
+    "slug": "region-3-essequibo-islands-west-demerara",
+    "nombre": "Region 3 Essequibo Islands-West Demerara",
+    "capital": null,
+    "poblacion": 143884,
+    "ciudades": []
+   },
+   {
+    "slug": "region-4-demerara-mahaica",
+    "nombre": "Region 4 Demerara-Mahaica",
+    "capital": null,
+    "poblacion": 347759,
+    "ciudades": []
+   },
+   {
+    "slug": "region-5-mahaica-berbice",
+    "nombre": "Region 5 Mahaica-Berbice",
+    "capital": null,
+    "poblacion": 57667,
+    "ciudades": []
+   },
+   {
+    "slug": "region-6-east-berbice-corentyne",
+    "nombre": "Region 6 East Berbice-Corentyne",
+    "capital": null,
+    "poblacion": 114574,
+    "ciudades": []
+   },
+   {
+    "slug": "region-7-cuyuni-mazaruni",
+    "nombre": "Region 7 Cuyuni-Mazaruni",
+    "capital": null,
+    "poblacion": 30324,
+    "ciudades": []
+   },
+   {
+    "slug": "region-8-potaro-siparuni",
+    "nombre": "Region 8 Potaro-Siparuni",
+    "capital": null,
+    "poblacion": 13598,
+    "ciudades": []
+   },
+   {
+    "slug": "region-9-upper-takutu-upper-essequibo",
+    "nombre": "Region 9 Upper Takutu-Upper Essequibo",
+    "capital": null,
+    "poblacion": 29944,
+    "ciudades": []
+   },
+   {
+    "slug": "region-10-upper-demerara-berbice",
+    "nombre": "Region 10 Upper Demerara-Berbice",
+    "capital": null,
+    "poblacion": 45499,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 878674
+ },
+ {
+  "id": "jm",
+  "nombre": {
+   "es": "Jamaica",
+   "en": "Jamaica",
+   "pt": "Jamaica"
+  },
+  "capital": "Kingston",
+  "tipo": {
+   "es": [
+    "parroquia",
+    "parroquias"
+   ],
+   "en": [
+    "parish",
+    "parishes"
+   ],
+   "pt": [
+    "paróquia",
+    "paróquias"
+   ]
+  },
+  "censo": {
+   "nombre": "STATIN, Population and Housing Census 2011",
+   "anio": 2011,
+   "url": "https://statinja.gov.jm/Census/PopCensus/PopulationUsuallyResidentinJamaicabyParish.aspx"
+  },
+  "slug": {
+   "es": "jamaica",
+   "en": "jamaica",
+   "pt": "jamaica"
+  },
+  "regiones": [
+   {
+    "slug": "kingston",
+    "nombre": "Kingston",
+    "capital": "Kingston",
+    "poblacion": 89057,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-andrew",
+    "nombre": "Saint Andrew",
+    "capital": "Half Way Tree",
+    "poblacion": 573369,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-thomas",
+    "nombre": "Saint Thomas",
+    "capital": "Morant Bay",
+    "poblacion": 93902,
+    "ciudades": []
+   },
+   {
+    "slug": "portland",
+    "nombre": "Portland",
+    "capital": "Port Antonio",
+    "poblacion": 81744,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-mary",
+    "nombre": "Saint Mary",
+    "capital": "Port Maria",
+    "poblacion": 113615,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-ann",
+    "nombre": "Saint Ann",
+    "capital": "St. Ann's Bay",
+    "poblacion": 172362,
+    "ciudades": []
+   },
+   {
+    "slug": "trelawny",
+    "nombre": "Trelawny",
+    "capital": "Falmouth",
+    "poblacion": 75164,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-james",
+    "nombre": "Saint James",
+    "capital": "Montego Bay",
+    "poblacion": 183811,
+    "ciudades": []
+   },
+   {
+    "slug": "hanover",
+    "nombre": "Hanover",
+    "capital": "Lucea",
+    "poblacion": 69533,
+    "ciudades": []
+   },
+   {
+    "slug": "westmoreland",
+    "nombre": "Westmoreland",
+    "capital": "Savanna-la-Mar",
+    "poblacion": 144103,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-elizabeth",
+    "nombre": "Saint Elizabeth",
+    "capital": "Black River",
+    "poblacion": 150205,
+    "ciudades": []
+   },
+   {
+    "slug": "manchester",
+    "nombre": "Manchester",
+    "capital": "Mandeville",
+    "poblacion": 189797,
+    "ciudades": []
+   },
+   {
+    "slug": "clarendon",
+    "nombre": "Clarendon",
+    "capital": "May Pen",
+    "poblacion": 245103,
+    "ciudades": []
+   },
+   {
+    "slug": "saint-catherine",
+    "nombre": "Saint Catherine",
+    "capital": "Spanish Town",
+    "poblacion": 516218,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 2697983
+ },
+ {
+  "id": "sr",
+  "nombre": {
+   "es": "Surinam",
+   "en": "Suriname",
+   "pt": "Suriname"
+  },
+  "capital": "Paramaribo",
+  "poblacion": 541638,
+  "censo": {
+   "nombre": "Algemeen Bureau voor de Statistiek, Achtste Algemene Volkstelling 2012",
+   "anio": 2012,
+   "url": "https://www.statistics-suriname.org/wp-content/uploads/2019/03/presentatie-definitief-volume-ii.pdf"
+  },
+  "slug": {
+   "es": "surinam",
+   "en": "suriname",
+   "pt": "suriname"
+  },
+  "regiones": []
+ },
+ {
+  "id": "bz",
+  "nombre": {
+   "es": "Belice",
+   "en": "Belize",
+   "pt": "Belize"
+  },
+  "capital": "Belmopán",
+  "poblacion": 397483,
+  "censo": {
+   "nombre": "Statistical Institute of Belize, Population and Housing Census 2022",
+   "anio": 2022,
+   "url": "https://sib.org.bz/wp-content/uploads/Census2022_Population.pdf"
+  },
+  "slug": {
+   "es": "belice",
+   "en": "belize",
+   "pt": "belize"
+  },
+  "regiones": []
+ },
+ {
+  "id": "hn",
+  "nombre": {
+   "es": "Honduras",
+   "en": "Honduras",
+   "pt": "Honduras"
+  },
+  "capital": "Tegucigalpa",
+  "poblacion": 8303771,
+  "censo": {
+   "nombre": "INE Honduras, XVII Censo de Población y VI de Vivienda 2013",
+   "anio": 2013,
+   "url": "https://temp.ine.gob.hn/wp-content/uploads/2025/02/Tomo-1-Caracteristicas-generales-de-poblacion-2013.pdf"
+  },
+  "slug": {
+   "es": "honduras",
+   "en": "honduras",
+   "pt": "honduras"
+  },
+  "regiones": []
+ },
+ {
+  "id": "sv",
+  "nombre": {
+   "es": "El Salvador",
+   "en": "El Salvador",
+   "pt": "El Salvador"
+  },
+  "capital": "San Salvador",
+  "poblacion": 6029976,
+  "censo": {
+   "nombre": "BCR El Salvador, Censo de Población y Vivienda 2024",
+   "anio": 2024,
+   "url": "https://www.bcr.gob.sv/"
+  },
+  "slug": {
+   "es": "el-salvador",
+   "en": "el-salvador",
+   "pt": "el-salvador"
+  },
+  "regiones": []
+ },
+ {
+  "id": "ni",
+  "nombre": {
+   "es": "Nicaragua",
+   "en": "Nicaragua",
+   "pt": "Nicarágua"
+  },
+  "capital": "Managua",
+  "poblacion": 5142098,
+  "censo": {
+   "nombre": "INEC Nicaragua, VIII Censo de Población y IV de Vivienda 2005",
+   "anio": 2005,
+   "url": "https://ghdx.healthdata.org/print/9425"
+  },
+  "slug": {
+   "es": "nicaragua",
+   "en": "nicaragua",
+   "pt": "nicaragua"
+  },
+  "regiones": []
+ },
+ {
+  "id": "cr",
+  "nombre": {
+   "es": "Costa Rica",
+   "en": "Costa Rica",
+   "pt": "Costa Rica"
+  },
+  "capital": "San José",
+  "poblacion": 5044197,
+  "censo": {
+   "nombre": "INEC Costa Rica, Censo 2022 (estimación de población)",
+   "anio": 2022,
+   "url": "https://inec.cr/"
+  },
+  "slug": {
+   "es": "costa-rica",
+   "en": "costa-rica",
+   "pt": "costa-rica"
+  },
+  "regiones": []
+ },
+ {
+  "id": "cu",
+  "nombre": {
+   "es": "Cuba",
+   "en": "Cuba",
+   "pt": "Cuba"
+  },
+  "capital": "La Habana",
+  "poblacion": 11167325,
+  "censo": {
+   "nombre": "ONEI Cuba, Censo de Población y Viviendas 2012",
+   "anio": 2012,
+   "url": "https://cubamemorias.com/wp-content/uploads/2023/12/Cuba_INFORME_NACIONAL_CENSO_2012.pdf"
+  },
+  "slug": {
+   "es": "cuba",
+   "en": "cuba",
+   "pt": "cuba"
+  },
+  "regiones": []
+ },
+ {
+  "id": "do",
+  "nombre": {
+   "es": "República Dominicana",
+   "en": "Dominican Republic",
+   "pt": "República Dominicana"
+  },
+  "capital": "Santo Domingo",
+  "poblacion": 10760028,
+  "censo": {
+   "nombre": "ONE, X Censo Nacional de Población y Vivienda 2022 (resultados preliminares)",
+   "anio": 2022,
+   "url": "https://one.gob.do/noticias/2023/one-informa-los-primeros-resultados-preliminares-del-x-censo-nacional-de-poblacion-y-vivienda/"
+  },
+  "slug": {
+   "es": "republica-dominicana",
+   "en": "dominican-republic",
+   "pt": "republica-dominicana"
+  },
+  "regiones": []
+ },
+ {
+  "id": "ht",
+  "nombre": {
+   "es": "Haití",
+   "en": "Haiti",
+   "pt": "Haiti"
+  },
+  "capital": "Puerto Príncipe",
+  "poblacion": 8373750,
+  "censo": {
+   "nombre": "IHSI, 4e Recensement Général de la Population et de l'Habitat 2003",
+   "anio": 2003,
+   "url": "https://datacatalog.ihsn.org/catalog/4517"
+  },
+  "slug": {
+   "es": "haiti",
+   "en": "haiti",
+   "pt": "haiti"
+  },
+  "regiones": []
+ },
+ {
+  "id": "bs",
+  "nombre": {
+   "es": "Bahamas",
+   "en": "Bahamas",
+   "pt": "Bahamas"
+  },
+  "capital": "Nasáu",
+  "poblacion": 398165,
+  "censo": {
+   "nombre": "Bahamas National Statistical Institute, 2022 Census of Population and Housing",
+   "anio": 2022,
+   "url": "https://statistics.caricom.org/wp-content/uploads/2025/08/Bahamas-2022-Census-Report-1st-Release-12-February-2025-FINAL-20250526040559.pdf"
+  },
+  "slug": {
+   "es": "bahamas",
+   "en": "bahamas",
+   "pt": "bahamas"
+  },
+  "regiones": []
+ },
+ {
+  "id": "bb",
+  "nombre": {
+   "es": "Barbados",
+   "en": "Barbados",
+   "pt": "Barbados"
+  },
+  "capital": "Bridgetown",
+  "poblacion": 269090,
+  "censo": {
+   "nombre": "Barbados Statistical Service, 2021 Population and Housing Census (estimated resident population)",
+   "anio": 2021,
+   "url": "https://stats.gov.bb/census/"
+  },
+  "slug": {
+   "es": "barbados",
+   "en": "barbados",
+   "pt": "barbados"
+  },
+  "regiones": []
+ },
+ {
+  "id": "tt",
+  "nombre": {
+   "es": "Trinidad y Tobago",
+   "en": "Trinidad and Tobago",
+   "pt": "Trinidad e Tobago"
+  },
+  "capital": "Puerto España",
+  "poblacion": 1328019,
+  "censo": {
+   "nombre": "Central Statistical Office, 2011 Population and Housing Census",
+   "anio": 2011,
+   "url": "https://prod.redatam.org/redtto/census/TT2011/TT2011_demog_report.pdf"
+  },
+  "slug": {
+   "es": "trinidad-y-tobago",
+   "en": "trinidad-and-tobago",
+   "pt": "trinidad-e-tobago"
+  },
+  "regiones": []
+ },
+ {
+  "id": "ag",
+  "nombre": {
+   "es": "Antigua y Barbuda",
+   "en": "Antigua and Barbuda",
+   "pt": "Antígua e Barbuda"
+  },
+  "capital": "Saint John's",
+  "poblacion": 84816,
+  "censo": {
+   "nombre": "Statistics Division, Antigua and Barbuda Population and Housing Census 2011",
+   "anio": 2011,
+   "url": "https://ghdx.healthdata.org/print/218059"
+  },
+  "slug": {
+   "es": "antigua-y-barbuda",
+   "en": "antigua-and-barbuda",
+   "pt": "antigua-e-barbuda"
+  },
+  "regiones": []
+ },
+ {
+  "id": "dm",
+  "nombre": {
+   "es": "Dominica",
+   "en": "Dominica",
+   "pt": "Dominica"
+  },
+  "capital": "Roseau",
+  "poblacion": 71293,
+  "censo": {
+   "nombre": "Central Statistics Office, 2011 Population and Housing Census (preliminary results)",
+   "anio": 2011,
+   "url": "https://stats.gov.dm/subjects/demographic-statistics/"
+  },
+  "slug": {
+   "es": "dominica",
+   "en": "dominica",
+   "pt": "dominica"
+  },
+  "regiones": []
+ },
+ {
+  "id": "gd",
+  "nombre": {
+   "es": "Granada",
+   "en": "Grenada",
+   "pt": "Granada"
+  },
+  "capital": "Saint George's",
+  "poblacion": 109021,
+  "censo": {
+   "nombre": "Central Statistical Office Grenada, 2022 Census (CARICOM 2020 census round)",
+   "anio": 2022,
+   "url": "https://statistics.caricom.org/5545-2/"
+  },
+  "slug": {
+   "es": "granada",
+   "en": "grenada",
+   "pt": "granada"
+  },
+  "regiones": []
+ },
+ {
+  "id": "kn",
+  "nombre": {
+   "es": "San Cristóbal y Nieves",
+   "en": "Saint Kitts and Nevis",
+   "pt": "São Cristóvão e Névis"
+  },
+  "capital": "Basseterre",
+  "poblacion": 51320,
+  "censo": {
+   "nombre": "Department of Statistics, St Kitts and Nevis Population and Housing Census 2022",
+   "anio": 2022,
+   "url": "https://statistics.caricom.org/wp-content/uploads/2025/11/SKN-Census-Report-2021-2022.pdf"
+  },
+  "slug": {
+   "es": "san-cristobal-y-nieves",
+   "en": "saint-kitts-and-nevis",
+   "pt": "sao-cristovao-e-nevis"
+  },
+  "regiones": []
+ },
+ {
+  "id": "lc",
+  "nombre": {
+   "es": "Santa Lucía",
+   "en": "Saint Lucia",
+   "pt": "Santa Lúcia"
+  },
+  "capital": "Castries",
+  "poblacion": 172948,
+  "censo": {
+   "nombre": "Central Statistics Office, 2022 Population and Housing Census (provisional results)",
+   "anio": 2022,
+   "url": "https://stats.gov.lc/wp-content/uploads/2024/08/StLucia-Provisional-Census-Report2022-Release-2Rev-2.5.pdf"
+  },
+  "slug": {
+   "es": "santa-lucia",
+   "en": "saint-lucia",
+   "pt": "santa-lucia"
+  },
+  "regiones": []
+ },
+ {
+  "id": "vc",
+  "nombre": {
+   "es": "San Vicente y las Granadinas",
+   "en": "Saint Vincent and the Grenadines",
+   "pt": "São Vicente e Granadinas"
+  },
+  "capital": "Kingstown",
+  "poblacion": 109991,
+  "censo": {
+   "nombre": "Statistical Office, 2012 Population and Housing Census",
+   "anio": 2012,
+   "url": "https://stats.gov.vc/wp-content/uploads/2018/11/Population-and-Housing-Census-Report-2012.pdf"
+  },
+  "slug": {
+   "es": "san-vicente-y-las-granadinas",
+   "en": "saint-vincent-and-the-grenadines",
+   "pt": "sao-vicente-e-granadinas"
+  },
+  "regiones": []
+ },
+ {
+  "id": "pr",
+  "nombre": {
+   "es": "Puerto Rico",
+   "en": "Puerto Rico",
+   "pt": "Porto Rico"
+  },
+  "capital": "San Juan",
+  "poblacion": 3285874,
+  "censo": {
+   "nombre": "U.S. Census Bureau, 2020 Census",
+   "anio": 2020,
+   "url": "https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"
+  },
+  "slug": {
+   "es": "puerto-rico",
+   "en": "puerto-rico",
+   "pt": "porto-rico"
+  },
+  "regiones": [],
+  "nota": {
+   "es": "Es un territorio no incorporado de Estados Unidos.",
+   "en": "It is an unincorporated territory of the United States.",
+   "pt": "É um território não incorporado dos Estados Unidos."
+  }
  }
 ]
