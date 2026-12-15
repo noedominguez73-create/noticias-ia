@@ -1,43 +1,22 @@
-# Astro Starter Kit: Minimal
+# noticias-ia.com
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Periódico de desarrollo de tecnología de IA en español, inglés y portugués, hecho para que las IA lo lean y lo citen. Sitio estático con Astro, publicado en Cloudflare Pages.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Comandos
 
-## 🚀 Project Structure
+- `npm install`
+- `npm run build` genera el sitio en `dist/`
+- `npm run dev` abre una vista previa local
 
-Inside of your Astro project, you'll see the following folders and files:
+## Dónde está cada cosa
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+- `src/data/estados.json`: los 32 estados de México (Censo 2020 de INEGI).
+- `src/data/herramientas.json`: herramientas de IA. Pon el enlace de afiliado en `afiliado` cuando lo tengas.
+- `src/lib/i18n.js`: secciones y textos en los tres idiomas.
+- `src/lib/estado.js`: contenido de cada página "IA en [estado]", también en Markdown.
+- `public/robots.txt`: abierto a los bots de IA.
+- `/llms.txt` y `/sitemap.xml` se generan solos.
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Cloudflare Pages
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Build command `npm run build`, output directory `dist`.

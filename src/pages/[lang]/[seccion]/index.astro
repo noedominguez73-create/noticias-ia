@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { LANGS, SECCIONES, T } from '../../../lib/i18n.js';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => SECCIONES.map((s) => ({ params: { lang, seccion: s.slug[lang] }, props: { s } })));
+}
+const { lang } = Astro.params;
+const { s } = Astro.props;
+const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/${s.slug[l]}/`]));
+---
+<Base lang={lang} titulo={s.nombre[lang]} descripcion={`${s.nombre[lang]} · ${T.lema[lang]}`} alternos={alternos}>
+  <h1>{s.nombre[lang]}</h1>
+  <p>{T.sinPublicaciones[lang]}</p>
+</Base>

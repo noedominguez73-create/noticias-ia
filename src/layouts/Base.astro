@@ -1,0 +1,47 @@
+---
+import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
+const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
+---
+<!doctype html>
+<html lang={HTML_LANG[lang]}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{titulo} | {T.sitio[lang]}</title>
+  <meta name="description" content={descripcion} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={canonical} />
+  {LANGS.filter((l) => alternos[l]).map((l) => (
+    <link rel="alternate" hreflang={HTML_LANG[l]} href={new URL(alternos[l], Astro.site).href} />
+  ))}
+  {alternos.es && <link rel="alternate" hreflang="x-default" href={new URL(alternos.es, Astro.site).href} />}
+  {mdUrl && <link rel="alternate" type="text/markdown" href={mdUrl} />}
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  <style>
+    body{font-family:Georgia,serif;max-width:52rem;margin:0 auto;padding:1rem;line-height:1.55;color:#111}
+    header a,nav a{color:#111}
+    nav{font-family:system-ui,sans-serif;font-size:.9rem;border-block:1px solid #ccc;padding:.4rem 0;margin-bottom:1rem}
+    nav a{margin-right:.8rem}
+    table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:.35rem .5rem;text-align:left}
+    footer{font-family:system-ui,sans-serif;font-size:.85rem;border-top:1px solid #ccc;margin-top:2rem;padding-top:.5rem}
+  </style>
+</head>
+<body>
+  <header>
+    <p><strong><a href={`/${lang}/`}>{T.sitio[lang]}</a></strong> · {T.lema[lang]}</p>
+  </header>
+  <nav>
+    <a href={`/${lang}/`}>{T.portada[lang]}</a>
+    {SECCIONES.map((s) => <a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a>)}
+    <a href={`/${lang}/${IA_EN[lang]}/mexico/`}>{T.iaEn[lang]} {T.mexico[lang]}</a>
+  </nav>
+  <main><slot /></main>
+  <footer>
+    <p>{T.otrosIdiomas[lang]}: {LANGS.filter((l) => l !== lang && alternos[l]).map((l) => <a href={alternos[l]} hreflang={HTML_LANG[l]} style="margin-right:.6rem">{nombresIdioma[l]}</a>)}</p>
+    <p><a href="/acerca/">Acerca de</a> · <a href="/contacto/">Contacto</a> · NexusTechHub</p>
+    {mdUrl && <p><a href={mdUrl}>{T.versionTexto[lang]}</a> · <a href="/llms.txt">llms.txt</a></p>}
+  </footer>
+</body>
+</html>
