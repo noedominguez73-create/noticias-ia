@@ -12,6 +12,7 @@ const jsonld = [{
 }];
 ---
 <Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld}>
+  <p><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a> › {T.mexico[lang]}</p>
   <h1>{titulo}</h1>
   <table>
     <thead><tr><th>{T.estados[lang]}</th><th>{T.capital[lang]}</th><th>{T.poblacion[lang]}</th></tr></thead>

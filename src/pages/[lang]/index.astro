@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { LANGS, SECCIONES, T, IA_EN } from '../../lib/i18n.js';
+import { listaPaises } from '../../lib/america.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const { lang } = Astro.params;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/`]));
@@ -10,5 +11,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'NewsMediaOrganizat
   <h1>{T.sitio[lang]}</h1>
   <p>{T.lema[lang]}</p>
   {SECCIONES.map((s) => (<section><h2><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h2><p>{T.sinPublicaciones[lang]}</p></section>))}
-  <section><h2><a href={`/${lang}/${IA_EN[lang]}/mexico/`}>{T.iaEn[lang]} {T.mexico[lang]}</a></h2></section>
+  <section><h2><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a></h2>
+    <ul>{listaPaises(lang).map((p) => <li><a href={p.url}>{p.nombre}</a></li>)}</ul>
+  </section>
 </Base>

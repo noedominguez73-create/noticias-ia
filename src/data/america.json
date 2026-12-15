@@ -1,0 +1,2718 @@
+[
+ {
+  "id": "us",
+  "nombre": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "pt": "Estados Unidos"
+  },
+  "slug": {
+   "es": "estados-unidos",
+   "en": "united-states",
+   "pt": "estados-unidos"
+  },
+  "tipo": {
+   "es": [
+    "estado",
+    "estados"
+   ],
+   "en": [
+    "state",
+    "states"
+   ],
+   "pt": [
+    "estado",
+    "estados"
+   ]
+  },
+  "tipoNota": {
+   "es": "50 estados y el Distrito de Columbia",
+   "en": "50 states and the District of Columbia",
+   "pt": "50 estados e o Distrito de Columbia"
+  },
+  "censo": {
+   "nombre": "U.S. Census Bureau, 2020 Census",
+   "anio": 2020,
+   "url": "https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"
+  },
+  "censoCiudades": {
+   "nombre": "U.S. Census Bureau, 2020 Census",
+   "anio": 2020,
+   "url": "https://data.census.gov/"
+  },
+  "regiones": [
+   {
+    "slug": "alabama",
+    "nombre": "Alabama",
+    "capital": "Montgomery",
+    "poblacion": 5024279,
+    "ciudades": [
+     {
+      "slug": "huntsville",
+      "nombre": "Huntsville",
+      "poblacion": 215006,
+      "areaKm2": 564.9,
+      "areaOrig": "218.1 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "alaska",
+    "nombre": "Alaska",
+    "capital": "Juneau",
+    "poblacion": 733391,
+    "ciudades": [
+     {
+      "slug": "anchorage",
+      "nombre": "Anchorage",
+      "poblacion": 291247,
+      "areaKm2": 4420.6,
+      "areaOrig": "1706.8 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "arizona",
+    "nombre": "Arizona",
+    "capital": "Phoenix",
+    "poblacion": 7151502,
+    "ciudades": [
+     {
+      "slug": "phoenix",
+      "nombre": "Phoenix",
+      "poblacion": 1608139,
+      "areaKm2": 1341.6,
+      "areaOrig": "518.0 sq mi"
+     },
+     {
+      "slug": "tucson",
+      "nombre": "Tucson",
+      "poblacion": 542629,
+      "areaKm2": 624.2,
+      "areaOrig": "241.0 sq mi"
+     },
+     {
+      "slug": "mesa",
+      "nombre": "Mesa",
+      "poblacion": 504258,
+      "areaKm2": 359.2,
+      "areaOrig": "138.7 sq mi"
+     },
+     {
+      "slug": "gilbert",
+      "nombre": "Gilbert",
+      "poblacion": 267918,
+      "areaKm2": 177.7,
+      "areaOrig": "68.6 sq mi"
+     },
+     {
+      "slug": "chandler",
+      "nombre": "Chandler",
+      "poblacion": 275987,
+      "areaKm2": 169.1,
+      "areaOrig": "65.3 sq mi"
+     },
+     {
+      "slug": "glendale",
+      "nombre": "Glendale",
+      "poblacion": 248325,
+      "areaKm2": 159.5,
+      "areaOrig": "61.6 sq mi"
+     },
+     {
+      "slug": "scottsdale",
+      "nombre": "Scottsdale",
+      "poblacion": 241361,
+      "areaKm2": 476.6,
+      "areaOrig": "184.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "arkansas",
+    "nombre": "Arkansas",
+    "capital": "Little Rock",
+    "poblacion": 3011524,
+    "ciudades": []
+   },
+   {
+    "slug": "california",
+    "nombre": "California",
+    "capital": "Sacramento",
+    "poblacion": 39538223,
+    "ciudades": [
+     {
+      "slug": "los-angeles",
+      "nombre": "Los Angeles",
+      "poblacion": 3898747,
+      "areaKm2": 1216.0,
+      "areaOrig": "469.5 sq mi"
+     },
+     {
+      "slug": "san-diego",
+      "nombre": "San Diego",
+      "poblacion": 1386932,
+      "areaKm2": 844.1,
+      "areaOrig": "325.9 sq mi"
+     },
+     {
+      "slug": "san-jose",
+      "nombre": "San Jose",
+      "poblacion": 1013240,
+      "areaKm2": 461.8,
+      "areaOrig": "178.3 sq mi"
+     },
+     {
+      "slug": "san-francisco",
+      "nombre": "San Francisco",
+      "poblacion": 873965,
+      "areaKm2": 121.5,
+      "areaOrig": "46.9 sq mi"
+     },
+     {
+      "slug": "fresno",
+      "nombre": "Fresno",
+      "poblacion": 542107,
+      "areaKm2": 298.4,
+      "areaOrig": "115.2 sq mi"
+     },
+     {
+      "slug": "sacramento",
+      "nombre": "Sacramento",
+      "poblacion": 524943,
+      "areaKm2": 255.4,
+      "areaOrig": "98.6 sq mi"
+     },
+     {
+      "slug": "long-beach",
+      "nombre": "Long Beach",
+      "poblacion": 466742,
+      "areaKm2": 131.3,
+      "areaOrig": "50.7 sq mi"
+     },
+     {
+      "slug": "oakland",
+      "nombre": "Oakland",
+      "poblacion": 440646,
+      "areaKm2": 144.8,
+      "areaOrig": "55.9 sq mi"
+     },
+     {
+      "slug": "bakersfield",
+      "nombre": "Bakersfield",
+      "poblacion": 403455,
+      "areaKm2": 388.0,
+      "areaOrig": "149.8 sq mi"
+     },
+     {
+      "slug": "anaheim",
+      "nombre": "Anaheim",
+      "poblacion": 346824,
+      "areaKm2": 130.3,
+      "areaOrig": "50.3 sq mi"
+     },
+     {
+      "slug": "stockton",
+      "nombre": "Stockton",
+      "poblacion": 320804,
+      "areaKm2": 161.1,
+      "areaOrig": "62.2 sq mi"
+     },
+     {
+      "slug": "riverside",
+      "nombre": "Riverside",
+      "poblacion": 314998,
+      "areaKm2": 210.3,
+      "areaOrig": "81.2 sq mi"
+     },
+     {
+      "slug": "irvine",
+      "nombre": "Irvine",
+      "poblacion": 307670,
+      "areaKm2": 169.9,
+      "areaOrig": "65.6 sq mi"
+     },
+     {
+      "slug": "santa-ana",
+      "nombre": "Santa Ana",
+      "poblacion": 310227,
+      "areaKm2": 70.7,
+      "areaOrig": "27.3 sq mi"
+     },
+     {
+      "slug": "chula-vista",
+      "nombre": "Chula Vista",
+      "poblacion": 275487,
+      "areaKm2": 128.5,
+      "areaOrig": "49.6 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "colorado",
+    "nombre": "Colorado",
+    "capital": "Denver",
+    "poblacion": 5773714,
+    "ciudades": [
+     {
+      "slug": "denver",
+      "nombre": "Denver",
+      "poblacion": 715522,
+      "areaKm2": 396.5,
+      "areaOrig": "153.1 sq mi"
+     },
+     {
+      "slug": "colorado-springs",
+      "nombre": "Colorado Springs",
+      "poblacion": 478961,
+      "areaKm2": 506.1,
+      "areaOrig": "195.4 sq mi"
+     },
+     {
+      "slug": "aurora",
+      "nombre": "Aurora",
+      "poblacion": 386261,
+      "areaKm2": 414.7,
+      "areaOrig": "160.1 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "connecticut",
+    "nombre": "Connecticut",
+    "capital": "Hartford",
+    "poblacion": 3605944,
+    "ciudades": []
+   },
+   {
+    "slug": "delaware",
+    "nombre": "Delaware",
+    "capital": "Dover",
+    "poblacion": 989948,
+    "ciudades": []
+   },
+   {
+    "slug": "district-of-columbia",
+    "nombre": "District of Columbia",
+    "capital": "Washington",
+    "poblacion": 689545,
+    "ciudades": []
+   },
+   {
+    "slug": "florida",
+    "nombre": "Florida",
+    "capital": "Tallahassee",
+    "poblacion": 21538187,
+    "ciudades": [
+     {
+      "slug": "jacksonville",
+      "nombre": "Jacksonville",
+      "poblacion": 949611,
+      "areaKm2": 1935.5,
+      "areaOrig": "747.3 sq mi"
+     },
+     {
+      "slug": "miami",
+      "nombre": "Miami",
+      "poblacion": 442241,
+      "areaKm2": 93.2,
+      "areaOrig": "36.0 sq mi"
+     },
+     {
+      "slug": "tampa",
+      "nombre": "Tampa",
+      "poblacion": 384959,
+      "areaKm2": 295.3,
+      "areaOrig": "114.0 sq mi"
+     },
+     {
+      "slug": "orlando",
+      "nombre": "Orlando",
+      "poblacion": 307573,
+      "areaKm2": 286.5,
+      "areaOrig": "110.6 sq mi"
+     },
+     {
+      "slug": "port-st-lucie",
+      "nombre": "Port St. Lucie",
+      "poblacion": 204851,
+      "areaKm2": 308.7,
+      "areaOrig": "119.2 sq mi"
+     },
+     {
+      "slug": "st-petersburg",
+      "nombre": "St. Petersburg",
+      "poblacion": 258308,
+      "areaKm2": 160.1,
+      "areaOrig": "61.8 sq mi"
+     },
+     {
+      "slug": "cape-coral",
+      "nombre": "Cape Coral",
+      "poblacion": 194016,
+      "areaKm2": 274.5,
+      "areaOrig": "106.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "georgia",
+    "nombre": "Georgia",
+    "capital": "Atlanta",
+    "poblacion": 10711908,
+    "ciudades": [
+     {
+      "slug": "atlanta",
+      "nombre": "Atlanta",
+      "poblacion": 498715,
+      "areaKm2": 350.4,
+      "areaOrig": "135.3 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "hawaii",
+    "nombre": "Hawaii",
+    "capital": "Honolulu",
+    "poblacion": 1455271,
+    "ciudades": [
+     {
+      "slug": "honolulu",
+      "nombre": "Honolulu",
+      "poblacion": 350964,
+      "areaKm2": 156.7,
+      "areaOrig": "60.5 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "idaho",
+    "nombre": "Idaho",
+    "capital": "Boise",
+    "poblacion": 1839106,
+    "ciudades": [
+     {
+      "slug": "boise",
+      "nombre": "Boise",
+      "poblacion": 235684,
+      "areaKm2": 217.6,
+      "areaOrig": "84.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "illinois",
+    "nombre": "Illinois",
+    "capital": "Springfield",
+    "poblacion": 12812508,
+    "ciudades": [
+     {
+      "slug": "chicago",
+      "nombre": "Chicago",
+      "poblacion": 2746388,
+      "areaKm2": 589.7,
+      "areaOrig": "227.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "indiana",
+    "nombre": "Indiana",
+    "capital": "Indianapolis",
+    "poblacion": 6785528,
+    "ciudades": [
+     {
+      "slug": "indianapolis",
+      "nombre": "Indianapolis",
+      "poblacion": 887642,
+      "areaKm2": 936.5,
+      "areaOrig": "361.6 sq mi"
+     },
+     {
+      "slug": "fort-wayne",
+      "nombre": "Fort Wayne",
+      "poblacion": 263886,
+      "areaKm2": 286.7,
+      "areaOrig": "110.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "iowa",
+    "nombre": "Iowa",
+    "capital": "Des Moines",
+    "poblacion": 3190369,
+    "ciudades": []
+   },
+   {
+    "slug": "kansas",
+    "nombre": "Kansas",
+    "capital": "Topeka",
+    "poblacion": 2937880,
+    "ciudades": [
+     {
+      "slug": "wichita",
+      "nombre": "Wichita",
+      "poblacion": 397532,
+      "areaKm2": 419.6,
+      "areaOrig": "162.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "kentucky",
+    "nombre": "Kentucky",
+    "capital": "Frankfort",
+    "poblacion": 4505836,
+    "ciudades": [
+     {
+      "slug": "louisville",
+      "nombre": "Louisville",
+      "poblacion": 633045,
+      "areaKm2": 841.5,
+      "areaOrig": "324.9 sq mi"
+     },
+     {
+      "slug": "lexington",
+      "nombre": "Lexington",
+      "poblacion": 322570,
+      "areaKm2": 734.5,
+      "areaOrig": "283.6 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "louisiana",
+    "nombre": "Louisiana",
+    "capital": "Baton Rouge",
+    "poblacion": 4657757,
+    "ciudades": [
+     {
+      "slug": "new-orleans",
+      "nombre": "New Orleans",
+      "poblacion": 383997,
+      "areaKm2": 439.0,
+      "areaOrig": "169.5 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "maine",
+    "nombre": "Maine",
+    "capital": "Augusta",
+    "poblacion": 1362359,
+    "ciudades": []
+   },
+   {
+    "slug": "maryland",
+    "nombre": "Maryland",
+    "capital": "Annapolis",
+    "poblacion": 6177224,
+    "ciudades": [
+     {
+      "slug": "baltimore",
+      "nombre": "Baltimore",
+      "poblacion": 585708,
+      "areaKm2": 209.5,
+      "areaOrig": "80.9 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "massachusetts",
+    "nombre": "Massachusetts",
+    "capital": "Boston",
+    "poblacion": 7029917,
+    "ciudades": [
+     {
+      "slug": "boston",
+      "nombre": "Boston",
+      "poblacion": 675647,
+      "areaKm2": 125.1,
+      "areaOrig": "48.3 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "michigan",
+    "nombre": "Michigan",
+    "capital": "Lansing",
+    "poblacion": 10077331,
+    "ciudades": [
+     {
+      "slug": "detroit",
+      "nombre": "Detroit",
+      "poblacion": 639111,
+      "areaKm2": 359.2,
+      "areaOrig": "138.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "minnesota",
+    "nombre": "Minnesota",
+    "capital": "Saint Paul",
+    "poblacion": 5706494,
+    "ciudades": [
+     {
+      "slug": "minneapolis",
+      "nombre": "Minneapolis",
+      "poblacion": 429954,
+      "areaKm2": 139.9,
+      "areaOrig": "54.0 sq mi"
+     },
+     {
+      "slug": "st-paul",
+      "nombre": "St. Paul",
+      "poblacion": 311527,
+      "areaKm2": 134.7,
+      "areaOrig": "52.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "mississippi",
+    "nombre": "Mississippi",
+    "capital": "Jackson",
+    "poblacion": 2961279,
+    "ciudades": []
+   },
+   {
+    "slug": "missouri",
+    "nombre": "Missouri",
+    "capital": "Jefferson City",
+    "poblacion": 6154913,
+    "ciudades": [
+     {
+      "slug": "kansas-city",
+      "nombre": "Kansas City",
+      "poblacion": 508090,
+      "areaKm2": 815.1,
+      "areaOrig": "314.7 sq mi"
+     },
+     {
+      "slug": "st-louis",
+      "nombre": "St. Louis",
+      "poblacion": 301578,
+      "areaKm2": 159.8,
+      "areaOrig": "61.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "montana",
+    "nombre": "Montana",
+    "capital": "Helena",
+    "poblacion": 1084225,
+    "ciudades": []
+   },
+   {
+    "slug": "nebraska",
+    "nombre": "Nebraska",
+    "capital": "Lincoln",
+    "poblacion": 1961504,
+    "ciudades": [
+     {
+      "slug": "omaha",
+      "nombre": "Omaha",
+      "poblacion": 486051,
+      "areaKm2": 366.7,
+      "areaOrig": "141.6 sq mi"
+     },
+     {
+      "slug": "lincoln",
+      "nombre": "Lincoln",
+      "poblacion": 291082,
+      "areaKm2": 253.0,
+      "areaOrig": "97.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "nevada",
+    "nombre": "Nevada",
+    "capital": "Carson City",
+    "poblacion": 3104614,
+    "ciudades": [
+     {
+      "slug": "las-vegas",
+      "nombre": "Las Vegas",
+      "poblacion": 641903,
+      "areaKm2": 367.3,
+      "areaOrig": "141.8 sq mi"
+     },
+     {
+      "slug": "henderson",
+      "nombre": "Henderson",
+      "poblacion": 317610,
+      "areaKm2": 275.1,
+      "areaOrig": "106.2 sq mi"
+     },
+     {
+      "slug": "north-las-vegas",
+      "nombre": "North Las Vegas",
+      "poblacion": 262527,
+      "areaKm2": 262.4,
+      "areaOrig": "101.3 sq mi"
+     },
+     {
+      "slug": "reno",
+      "nombre": "Reno",
+      "poblacion": 264165,
+      "areaKm2": 281.8,
+      "areaOrig": "108.8 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "new-hampshire",
+    "nombre": "New Hampshire",
+    "capital": "Concord",
+    "poblacion": 1377529,
+    "ciudades": []
+   },
+   {
+    "slug": "new-jersey",
+    "nombre": "New Jersey",
+    "capital": "Trenton",
+    "poblacion": 9288994,
+    "ciudades": [
+     {
+      "slug": "newark",
+      "nombre": "Newark",
+      "poblacion": 311549,
+      "areaKm2": 62.4,
+      "areaOrig": "24.1 sq mi"
+     },
+     {
+      "slug": "jersey-city",
+      "nombre": "Jersey City",
+      "poblacion": 292449,
+      "areaKm2": 38.1,
+      "areaOrig": "14.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "new-mexico",
+    "nombre": "New Mexico",
+    "capital": "Santa Fe",
+    "poblacion": 2117522,
+    "ciudades": [
+     {
+      "slug": "albuquerque",
+      "nombre": "Albuquerque",
+      "poblacion": 564559,
+      "areaKm2": 485.1,
+      "areaOrig": "187.3 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "new-york",
+    "nombre": "New York",
+    "capital": "Albany",
+    "poblacion": 20201249,
+    "ciudades": [
+     {
+      "slug": "new-york",
+      "nombre": "New York",
+      "poblacion": 8804190,
+      "areaKm2": 778.3,
+      "areaOrig": "300.5 sq mi"
+     },
+     {
+      "slug": "buffalo",
+      "nombre": "Buffalo",
+      "poblacion": 278349,
+      "areaKm2": 104.6,
+      "areaOrig": "40.4 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "north-carolina",
+    "nombre": "North Carolina",
+    "capital": "Raleigh",
+    "poblacion": 10439388,
+    "ciudades": [
+     {
+      "slug": "charlotte",
+      "nombre": "Charlotte",
+      "poblacion": 874579,
+      "areaKm2": 798.5,
+      "areaOrig": "308.3 sq mi"
+     },
+     {
+      "slug": "raleigh",
+      "nombre": "Raleigh",
+      "poblacion": 467665,
+      "areaKm2": 381.0,
+      "areaOrig": "147.1 sq mi"
+     },
+     {
+      "slug": "greensboro",
+      "nombre": "Greensboro",
+      "poblacion": 299035,
+      "areaKm2": 335.7,
+      "areaOrig": "129.6 sq mi"
+     },
+     {
+      "slug": "durham",
+      "nombre": "Durham",
+      "poblacion": 283506,
+      "areaKm2": 292.2,
+      "areaOrig": "112.8 sq mi"
+     },
+     {
+      "slug": "winston-salem",
+      "nombre": "Winston-Salem",
+      "poblacion": 249545,
+      "areaKm2": 343.7,
+      "areaOrig": "132.7 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "north-dakota",
+    "nombre": "North Dakota",
+    "capital": "Bismarck",
+    "poblacion": 779094,
+    "ciudades": []
+   },
+   {
+    "slug": "ohio",
+    "nombre": "Ohio",
+    "capital": "Columbus",
+    "poblacion": 11799448,
+    "ciudades": [
+     {
+      "slug": "columbus",
+      "nombre": "Columbus",
+      "poblacion": 905748,
+      "areaKm2": 569.8,
+      "areaOrig": "220.0 sq mi"
+     },
+     {
+      "slug": "cleveland",
+      "nombre": "Cleveland",
+      "poblacion": 372624,
+      "areaKm2": 201.2,
+      "areaOrig": "77.7 sq mi"
+     },
+     {
+      "slug": "cincinnati",
+      "nombre": "Cincinnati",
+      "poblacion": 309317,
+      "areaKm2": 201.5,
+      "areaOrig": "77.8 sq mi"
+     },
+     {
+      "slug": "toledo",
+      "nombre": "Toledo",
+      "poblacion": 270871,
+      "areaKm2": 208.5,
+      "areaOrig": "80.5 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "oklahoma",
+    "nombre": "Oklahoma",
+    "capital": "Oklahoma City",
+    "poblacion": 3959353,
+    "ciudades": [
+     {
+      "slug": "oklahoma-city",
+      "nombre": "Oklahoma City",
+      "poblacion": 681054,
+      "areaKm2": 1570.1,
+      "areaOrig": "606.2 sq mi"
+     },
+     {
+      "slug": "tulsa",
+      "nombre": "Tulsa",
+      "poblacion": 413066,
+      "areaKm2": 511.5,
+      "areaOrig": "197.5 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "oregon",
+    "nombre": "Oregon",
+    "capital": "Salem",
+    "poblacion": 4237256,
+    "ciudades": [
+     {
+      "slug": "portland",
+      "nombre": "Portland",
+      "poblacion": 652503,
+      "areaKm2": 345.8,
+      "areaOrig": "133.5 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "pennsylvania",
+    "nombre": "Pennsylvania",
+    "capital": "Harrisburg",
+    "poblacion": 13002700,
+    "ciudades": [
+     {
+      "slug": "philadelphia",
+      "nombre": "Philadelphia",
+      "poblacion": 1603797,
+      "areaKm2": 348.1,
+      "areaOrig": "134.4 sq mi"
+     },
+     {
+      "slug": "pittsburgh",
+      "nombre": "Pittsburgh",
+      "poblacion": 302971,
+      "areaKm2": 143.5,
+      "areaOrig": "55.4 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "rhode-island",
+    "nombre": "Rhode Island",
+    "capital": "Providence",
+    "poblacion": 1097379,
+    "ciudades": []
+   },
+   {
+    "slug": "south-carolina",
+    "nombre": "South Carolina",
+    "capital": "Columbia",
+    "poblacion": 5118425,
+    "ciudades": []
+   },
+   {
+    "slug": "south-dakota",
+    "nombre": "South Dakota",
+    "capital": "Pierre",
+    "poblacion": 886667,
+    "ciudades": []
+   },
+   {
+    "slug": "tennessee",
+    "nombre": "Tennessee",
+    "capital": "Nashville",
+    "poblacion": 6910840,
+    "ciudades": [
+     {
+      "slug": "nashville",
+      "nombre": "Nashville",
+      "poblacion": 689447,
+      "areaKm2": 1232.3,
+      "areaOrig": "475.8 sq mi"
+     },
+     {
+      "slug": "memphis",
+      "nombre": "Memphis",
+      "poblacion": 633104,
+      "areaKm2": 769.2,
+      "areaOrig": "297.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "texas",
+    "nombre": "Texas",
+    "capital": "Austin",
+    "poblacion": 29145505,
+    "ciudades": [
+     {
+      "slug": "houston",
+      "nombre": "Houston",
+      "poblacion": 2304580,
+      "areaKm2": 1658.6,
+      "areaOrig": "640.4 sq mi"
+     },
+     {
+      "slug": "san-antonio",
+      "nombre": "San Antonio",
+      "poblacion": 1434625,
+      "areaKm2": 1291.9,
+      "areaOrig": "498.8 sq mi"
+     },
+     {
+      "slug": "dallas",
+      "nombre": "Dallas",
+      "poblacion": 1304379,
+      "areaKm2": 879.6,
+      "areaOrig": "339.6 sq mi"
+     },
+     {
+      "slug": "fort-worth",
+      "nombre": "Fort Worth",
+      "poblacion": 918915,
+      "areaKm2": 899.5,
+      "areaOrig": "347.3 sq mi"
+     },
+     {
+      "slug": "austin",
+      "nombre": "Austin",
+      "poblacion": 961855,
+      "areaKm2": 828.5,
+      "areaOrig": "319.9 sq mi"
+     },
+     {
+      "slug": "el-paso",
+      "nombre": "El Paso",
+      "poblacion": 678815,
+      "areaKm2": 669.3,
+      "areaOrig": "258.4 sq mi"
+     },
+     {
+      "slug": "arlington",
+      "nombre": "Arlington",
+      "poblacion": 394266,
+      "areaKm2": 248.4,
+      "areaOrig": "95.9 sq mi"
+     },
+     {
+      "slug": "corpus-christi",
+      "nombre": "Corpus Christi",
+      "poblacion": 317863,
+      "areaKm2": 420.1,
+      "areaOrig": "162.2 sq mi"
+     },
+     {
+      "slug": "plano",
+      "nombre": "Plano",
+      "poblacion": 285494,
+      "areaKm2": 185.7,
+      "areaOrig": "71.7 sq mi"
+     },
+     {
+      "slug": "lubbock",
+      "nombre": "Lubbock",
+      "poblacion": 257141,
+      "areaKm2": 348.6,
+      "areaOrig": "134.6 sq mi"
+     },
+     {
+      "slug": "laredo",
+      "nombre": "Laredo",
+      "poblacion": 255205,
+      "areaKm2": 275.8,
+      "areaOrig": "106.5 sq mi"
+     },
+     {
+      "slug": "irving",
+      "nombre": "Irving",
+      "poblacion": 256684,
+      "areaKm2": 173.5,
+      "areaOrig": "67.0 sq mi"
+     },
+     {
+      "slug": "garland",
+      "nombre": "Garland",
+      "poblacion": 246018,
+      "areaKm2": 147.9,
+      "areaOrig": "57.1 sq mi"
+     },
+     {
+      "slug": "frisco",
+      "nombre": "Frisco",
+      "poblacion": 200509,
+      "areaKm2": 177.7,
+      "areaOrig": "68.6 sq mi"
+     },
+     {
+      "slug": "mckinney",
+      "nombre": "McKinney",
+      "poblacion": 195308,
+      "areaKm2": 173.5,
+      "areaOrig": "67.0 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "utah",
+    "nombre": "Utah",
+    "capital": "Salt Lake City",
+    "poblacion": 3271616,
+    "ciudades": []
+   },
+   {
+    "slug": "vermont",
+    "nombre": "Vermont",
+    "capital": "Montpelier",
+    "poblacion": 643077,
+    "ciudades": []
+   },
+   {
+    "slug": "virginia",
+    "nombre": "Virginia",
+    "capital": "Richmond",
+    "poblacion": 8631393,
+    "ciudades": [
+     {
+      "slug": "virginia-beach",
+      "nombre": "Virginia Beach",
+      "poblacion": 459470,
+      "areaKm2": 633.8,
+      "areaOrig": "244.7 sq mi"
+     },
+     {
+      "slug": "chesapeake",
+      "nombre": "Chesapeake",
+      "poblacion": 249422,
+      "areaKm2": 876.7,
+      "areaOrig": "338.5 sq mi"
+     },
+     {
+      "slug": "richmond",
+      "nombre": "Richmond",
+      "poblacion": 226610,
+      "areaKm2": 155.1,
+      "areaOrig": "59.9 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "washington",
+    "nombre": "Washington",
+    "capital": "Olympia",
+    "poblacion": 7705281,
+    "ciudades": [
+     {
+      "slug": "seattle",
+      "nombre": "Seattle",
+      "poblacion": 737015,
+      "areaKm2": 217.0,
+      "areaOrig": "83.8 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "west-virginia",
+    "nombre": "West Virginia",
+    "capital": "Charleston",
+    "poblacion": 1793716,
+    "ciudades": []
+   },
+   {
+    "slug": "wisconsin",
+    "nombre": "Wisconsin",
+    "capital": "Madison",
+    "poblacion": 5893718,
+    "ciudades": [
+     {
+      "slug": "milwaukee",
+      "nombre": "Milwaukee",
+      "poblacion": 577222,
+      "areaKm2": 249.2,
+      "areaOrig": "96.2 sq mi"
+     },
+     {
+      "slug": "madison",
+      "nombre": "Madison",
+      "poblacion": 269840,
+      "areaKm2": 206.2,
+      "areaOrig": "79.6 sq mi"
+     }
+    ]
+   },
+   {
+    "slug": "wyoming",
+    "nombre": "Wyoming",
+    "capital": "Cheyenne",
+    "poblacion": 576851,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 331449281
+ },
+ {
+  "id": "ca",
+  "nombre": {
+   "es": "Canadá",
+   "en": "Canada",
+   "pt": "Canadá"
+  },
+  "slug": {
+   "es": "canada",
+   "en": "canada",
+   "pt": "canada"
+  },
+  "tipo": {
+   "es": [
+    "provincia o territorio",
+    "provincias y territorios"
+   ],
+   "en": [
+    "province or territory",
+    "provinces and territories"
+   ],
+   "pt": [
+    "província ou território",
+    "províncias e territórios"
+   ]
+  },
+  "censo": {
+   "nombre": "Statistics Canada, 2021 Census of Population",
+   "anio": 2021,
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220209/t001a-eng.htm"
+  },
+  "censoCiudades": {
+   "nombre": "Statistics Canada, 2021 Census of Population",
+   "anio": 2021,
+   "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/about-apropos/about-apropos.cfm?Lang=E"
+  },
+  "regiones": [
+   {
+    "slug": "newfoundland-and-labrador",
+    "nombre": "Newfoundland and Labrador",
+    "capital": "St. John's",
+    "poblacion": 510550,
+    "ciudades": [
+     {
+      "slug": "st-john-s",
+      "nombre": "St. John's",
+      "poblacion": 110525,
+      "areaKm2": 446.02
+     }
+    ]
+   },
+   {
+    "slug": "prince-edward-island",
+    "nombre": "Prince Edward Island",
+    "capital": "Charlottetown",
+    "poblacion": 154331,
+    "ciudades": []
+   },
+   {
+    "slug": "nova-scotia",
+    "nombre": "Nova Scotia",
+    "capital": "Halifax",
+    "poblacion": 969383,
+    "ciudades": [
+     {
+      "slug": "halifax",
+      "nombre": "Halifax",
+      "poblacion": 439819,
+      "areaKm2": 5475.57
+     }
+    ]
+   },
+   {
+    "slug": "new-brunswick",
+    "nombre": "New Brunswick",
+    "capital": "Fredericton",
+    "poblacion": 775610,
+    "ciudades": []
+   },
+   {
+    "slug": "quebec",
+    "nombre": "Quebec",
+    "capital": "Quebec City",
+    "poblacion": 8501833,
+    "ciudades": [
+     {
+      "slug": "montreal",
+      "nombre": "Montreal",
+      "poblacion": 1762949,
+      "areaKm2": 364.74
+     },
+     {
+      "slug": "quebec-city",
+      "nombre": "Quebec City",
+      "poblacion": 549459,
+      "areaKm2": 452.3
+     },
+     {
+      "slug": "laval",
+      "nombre": "Laval",
+      "poblacion": 438366,
+      "areaKm2": 246.13
+     },
+     {
+      "slug": "gatineau",
+      "nombre": "Gatineau",
+      "poblacion": 291041,
+      "areaKm2": 341.84
+     },
+     {
+      "slug": "longueuil",
+      "nombre": "Longueuil",
+      "poblacion": 254483,
+      "areaKm2": 115.77
+     },
+     {
+      "slug": "sherbrooke",
+      "nombre": "Sherbrooke",
+      "poblacion": 172950,
+      "areaKm2": 353.4
+     },
+     {
+      "slug": "levis",
+      "nombre": "Lévis",
+      "poblacion": 149683,
+      "areaKm2": 448.07
+     },
+     {
+      "slug": "saguenay",
+      "nombre": "Saguenay",
+      "poblacion": 144723,
+      "areaKm2": 1124.63
+     },
+     {
+      "slug": "trois-rivieres",
+      "nombre": "Trois-Rivières",
+      "poblacion": 139163,
+      "areaKm2": 288.65
+     },
+     {
+      "slug": "terrebonne",
+      "nombre": "Terrebonne",
+      "poblacion": 119944,
+      "areaKm2": 153.76
+     }
+    ]
+   },
+   {
+    "slug": "ontario",
+    "nombre": "Ontario",
+    "capital": "Toronto",
+    "poblacion": 14223942,
+    "ciudades": [
+     {
+      "slug": "toronto",
+      "nombre": "Toronto",
+      "poblacion": 2794356,
+      "areaKm2": 631.1
+     },
+     {
+      "slug": "ottawa",
+      "nombre": "Ottawa",
+      "poblacion": 1017449,
+      "areaKm2": 2788.2
+     },
+     {
+      "slug": "mississauga",
+      "nombre": "Mississauga",
+      "poblacion": 717961,
+      "areaKm2": 292.74
+     },
+     {
+      "slug": "brampton",
+      "nombre": "Brampton",
+      "poblacion": 656480,
+      "areaKm2": 265.89
+     },
+     {
+      "slug": "hamilton",
+      "nombre": "Hamilton",
+      "poblacion": 569353,
+      "areaKm2": 1118.31
+     },
+     {
+      "slug": "london",
+      "nombre": "London",
+      "poblacion": 422324,
+      "areaKm2": 420.5
+     },
+     {
+      "slug": "markham",
+      "nombre": "Markham",
+      "poblacion": 338503,
+      "areaKm2": 210.93
+     },
+     {
+      "slug": "vaughan",
+      "nombre": "Vaughan",
+      "poblacion": 323103,
+      "areaKm2": 272.44
+     },
+     {
+      "slug": "kitchener",
+      "nombre": "Kitchener",
+      "poblacion": 256885,
+      "areaKm2": 136.81
+     },
+     {
+      "slug": "windsor",
+      "nombre": "Windsor",
+      "poblacion": 229660,
+      "areaKm2": 146.02
+     },
+     {
+      "slug": "oakville",
+      "nombre": "Oakville",
+      "poblacion": 213759,
+      "areaKm2": 138.94
+     },
+     {
+      "slug": "richmond-hill",
+      "nombre": "Richmond Hill",
+      "poblacion": 202022,
+      "areaKm2": 100.79
+     },
+     {
+      "slug": "burlington",
+      "nombre": "Burlington",
+      "poblacion": 186948,
+      "areaKm2": 186.12
+     },
+     {
+      "slug": "oshawa",
+      "nombre": "Oshawa",
+      "poblacion": 175383,
+      "areaKm2": 145.72
+     },
+     {
+      "slug": "greater-sudbury",
+      "nombre": "Greater Sudbury",
+      "poblacion": 166004,
+      "areaKm2": 3186.26
+     },
+     {
+      "slug": "barrie",
+      "nombre": "Barrie",
+      "poblacion": 147829,
+      "areaKm2": 99.01
+     },
+     {
+      "slug": "guelph",
+      "nombre": "Guelph",
+      "poblacion": 143740,
+      "areaKm2": 87.43
+     },
+     {
+      "slug": "whitby",
+      "nombre": "Whitby",
+      "poblacion": 138501,
+      "areaKm2": 146.69
+     },
+     {
+      "slug": "cambridge",
+      "nombre": "Cambridge",
+      "poblacion": 138479,
+      "areaKm2": 112.99
+     },
+     {
+      "slug": "st-catharines",
+      "nombre": "St. Catharines",
+      "poblacion": 136803,
+      "areaKm2": 96.2
+     },
+     {
+      "slug": "milton",
+      "nombre": "Milton",
+      "poblacion": 132979,
+      "areaKm2": 363.83
+     },
+     {
+      "slug": "kingston",
+      "nombre": "Kingston",
+      "poblacion": 132485,
+      "areaKm2": 451.58
+     },
+     {
+      "slug": "ajax",
+      "nombre": "Ajax",
+      "poblacion": 126666,
+      "areaKm2": 66.64
+     },
+     {
+      "slug": "waterloo",
+      "nombre": "Waterloo",
+      "poblacion": 121436,
+      "areaKm2": 64.06
+     }
+    ]
+   },
+   {
+    "slug": "manitoba",
+    "nombre": "Manitoba",
+    "capital": "Winnipeg",
+    "poblacion": 1342153,
+    "ciudades": [
+     {
+      "slug": "winnipeg",
+      "nombre": "Winnipeg",
+      "poblacion": 749607,
+      "areaKm2": 461.78
+     }
+    ]
+   },
+   {
+    "slug": "saskatchewan",
+    "nombre": "Saskatchewan",
+    "capital": "Regina",
+    "poblacion": 1132505,
+    "ciudades": [
+     {
+      "slug": "saskatoon",
+      "nombre": "Saskatoon",
+      "poblacion": 266141,
+      "areaKm2": 226.56
+     },
+     {
+      "slug": "regina",
+      "nombre": "Regina",
+      "poblacion": 226404,
+      "areaKm2": 178.81
+     }
+    ]
+   },
+   {
+    "slug": "alberta",
+    "nombre": "Alberta",
+    "capital": "Edmonton",
+    "poblacion": 4262635,
+    "ciudades": [
+     {
+      "slug": "calgary",
+      "nombre": "Calgary",
+      "poblacion": 1306784,
+      "areaKm2": 820.62
+     },
+     {
+      "slug": "edmonton",
+      "nombre": "Edmonton",
+      "poblacion": 1010899,
+      "areaKm2": 765.61
+     }
+    ]
+   },
+   {
+    "slug": "british-columbia",
+    "nombre": "British Columbia",
+    "capital": "Victoria",
+    "poblacion": 5000879,
+    "ciudades": [
+     {
+      "slug": "vancouver",
+      "nombre": "Vancouver",
+      "poblacion": 662248,
+      "areaKm2": 115.18
+     },
+     {
+      "slug": "surrey",
+      "nombre": "Surrey",
+      "poblacion": 568322,
+      "areaKm2": 316.11
+     },
+     {
+      "slug": "burnaby",
+      "nombre": "Burnaby",
+      "poblacion": 249125,
+      "areaKm2": 90.57
+     },
+     {
+      "slug": "richmond",
+      "nombre": "Richmond",
+      "poblacion": 209937,
+      "areaKm2": 128.87
+     },
+     {
+      "slug": "abbotsford",
+      "nombre": "Abbotsford",
+      "poblacion": 153524,
+      "areaKm2": 375.33
+     },
+     {
+      "slug": "coquitlam",
+      "nombre": "Coquitlam",
+      "poblacion": 148625,
+      "areaKm2": 122.15
+     },
+     {
+      "slug": "kelowna",
+      "nombre": "Kelowna",
+      "poblacion": 144576,
+      "areaKm2": 211.85
+     },
+     {
+      "slug": "langley",
+      "nombre": "Langley",
+      "poblacion": 132603,
+      "areaKm2": 307.22
+     },
+     {
+      "slug": "saanich",
+      "nombre": "Saanich",
+      "poblacion": 117735,
+      "areaKm2": 103.59
+     }
+    ]
+   },
+   {
+    "slug": "yukon",
+    "nombre": "Yukon",
+    "capital": "Whitehorse",
+    "poblacion": 40232,
+    "ciudades": []
+   },
+   {
+    "slug": "northwest-territories",
+    "nombre": "Northwest Territories",
+    "capital": "Yellowknife",
+    "poblacion": 41070,
+    "ciudades": []
+   },
+   {
+    "slug": "nunavut",
+    "nombre": "Nunavut",
+    "capital": "Iqaluit",
+    "poblacion": 36858,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 36991981
+ },
+ {
+  "id": "br",
+  "nombre": {
+   "es": "Brasil",
+   "en": "Brazil",
+   "pt": "Brasil"
+  },
+  "slug": {
+   "es": "brasil",
+   "en": "brazil",
+   "pt": "brasil"
+  },
+  "tipo": {
+   "es": [
+    "estado",
+    "estados"
+   ],
+   "en": [
+    "state",
+    "states"
+   ],
+   "pt": [
+    "unidade da federação",
+    "unidades da federação"
+   ]
+  },
+  "censo": {
+   "nombre": "IBGE, Censo Demográfico 2022",
+   "anio": 2022,
+   "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/22827-censo-demografico-2022.html"
+  },
+  "regiones": [
+   {
+    "slug": "rondonia",
+    "nombre": "Rondônia",
+    "capital": "Porto Velho",
+    "poblacion": 1581196,
+    "ciudades": []
+   },
+   {
+    "slug": "acre",
+    "nombre": "Acre",
+    "capital": "Rio Branco",
+    "poblacion": 830018,
+    "ciudades": []
+   },
+   {
+    "slug": "amazonas",
+    "nombre": "Amazonas",
+    "capital": "Manaus",
+    "poblacion": 3941613,
+    "ciudades": []
+   },
+   {
+    "slug": "roraima",
+    "nombre": "Roraima",
+    "capital": "Boa Vista",
+    "poblacion": 636707,
+    "ciudades": []
+   },
+   {
+    "slug": "para",
+    "nombre": "Pará",
+    "capital": "Belém",
+    "poblacion": 8120131,
+    "ciudades": []
+   },
+   {
+    "slug": "amapa",
+    "nombre": "Amapá",
+    "capital": "Macapá",
+    "poblacion": 733759,
+    "ciudades": []
+   },
+   {
+    "slug": "tocantins",
+    "nombre": "Tocantins",
+    "capital": "Palmas",
+    "poblacion": 1511460,
+    "ciudades": []
+   },
+   {
+    "slug": "maranhao",
+    "nombre": "Maranhão",
+    "capital": "São Luís",
+    "poblacion": 6776699,
+    "ciudades": []
+   },
+   {
+    "slug": "piaui",
+    "nombre": "Piauí",
+    "capital": "Teresina",
+    "poblacion": 3271199,
+    "ciudades": []
+   },
+   {
+    "slug": "ceara",
+    "nombre": "Ceará",
+    "capital": "Fortaleza",
+    "poblacion": 8794957,
+    "ciudades": []
+   },
+   {
+    "slug": "rio-grande-do-norte",
+    "nombre": "Rio Grande do Norte",
+    "capital": "Natal",
+    "poblacion": 3302729,
+    "ciudades": []
+   },
+   {
+    "slug": "paraiba",
+    "nombre": "Paraíba",
+    "capital": "João Pessoa",
+    "poblacion": 3974687,
+    "ciudades": []
+   },
+   {
+    "slug": "pernambuco",
+    "nombre": "Pernambuco",
+    "capital": "Recife",
+    "poblacion": 9058931,
+    "ciudades": []
+   },
+   {
+    "slug": "alagoas",
+    "nombre": "Alagoas",
+    "capital": "Maceió",
+    "poblacion": 3127683,
+    "ciudades": []
+   },
+   {
+    "slug": "sergipe",
+    "nombre": "Sergipe",
+    "capital": "Aracaju",
+    "poblacion": 2210004,
+    "ciudades": []
+   },
+   {
+    "slug": "bahia",
+    "nombre": "Bahia",
+    "capital": "Salvador",
+    "poblacion": 14141626,
+    "ciudades": []
+   },
+   {
+    "slug": "minas-gerais",
+    "nombre": "Minas Gerais",
+    "capital": "Belo Horizonte",
+    "poblacion": 20539989,
+    "ciudades": []
+   },
+   {
+    "slug": "espirito-santo",
+    "nombre": "Espírito Santo",
+    "capital": "Vitória",
+    "poblacion": 3833712,
+    "ciudades": []
+   },
+   {
+    "slug": "rio-de-janeiro",
+    "nombre": "Rio de Janeiro",
+    "capital": "Rio de Janeiro",
+    "poblacion": 16055174,
+    "ciudades": []
+   },
+   {
+    "slug": "sao-paulo",
+    "nombre": "São Paulo",
+    "capital": "São Paulo",
+    "poblacion": 44411238,
+    "ciudades": []
+   },
+   {
+    "slug": "parana",
+    "nombre": "Paraná",
+    "capital": "Curitiba",
+    "poblacion": 11444380,
+    "ciudades": []
+   },
+   {
+    "slug": "santa-catarina",
+    "nombre": "Santa Catarina",
+    "capital": "Florianópolis",
+    "poblacion": 7610361,
+    "ciudades": []
+   },
+   {
+    "slug": "rio-grande-do-sul",
+    "nombre": "Rio Grande do Sul",
+    "capital": "Porto Alegre",
+    "poblacion": 10882965,
+    "ciudades": []
+   },
+   {
+    "slug": "mato-grosso-do-sul",
+    "nombre": "Mato Grosso do Sul",
+    "capital": "Campo Grande",
+    "poblacion": 2757013,
+    "ciudades": []
+   },
+   {
+    "slug": "mato-grosso",
+    "nombre": "Mato Grosso",
+    "capital": "Cuiabá",
+    "poblacion": 3658649,
+    "ciudades": []
+   },
+   {
+    "slug": "goias",
+    "nombre": "Goiás",
+    "capital": "Goiânia",
+    "poblacion": 7056495,
+    "ciudades": []
+   },
+   {
+    "slug": "distrito-federal",
+    "nombre": "Distrito Federal",
+    "capital": "Brasília",
+    "poblacion": 2817381,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 203080756
+ },
+ {
+  "id": "co",
+  "nombre": {
+   "es": "Colombia",
+   "en": "Colombia",
+   "pt": "Colômbia"
+  },
+  "slug": {
+   "es": "colombia",
+   "en": "colombia",
+   "pt": "colombia"
+  },
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "censo": {
+   "nombre": "DANE, Censo Nacional de Población y Vivienda 2018 (población censada)",
+   "anio": 2018,
+   "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/censo-nacional-de-poblacion-y-vivenda-2018"
+  },
+  "regiones": [
+   {
+    "slug": "antioquia",
+    "nombre": "Antioquia",
+    "capital": "Medellín",
+    "poblacion": 5974788,
+    "ciudades": []
+   },
+   {
+    "slug": "atlantico",
+    "nombre": "Atlántico",
+    "capital": "Barranquilla",
+    "poblacion": 2342265,
+    "ciudades": []
+   },
+   {
+    "slug": "bogota-d-c",
+    "nombre": "Bogotá D.C.",
+    "capital": "Bogotá",
+    "poblacion": 7181469,
+    "ciudades": []
+   },
+   {
+    "slug": "bolivar",
+    "nombre": "Bolívar",
+    "capital": "Cartagena de Indias",
+    "poblacion": 1909460,
+    "ciudades": []
+   },
+   {
+    "slug": "boyaca",
+    "nombre": "Boyacá",
+    "capital": "Tunja",
+    "poblacion": 1135698,
+    "ciudades": []
+   },
+   {
+    "slug": "caldas",
+    "nombre": "Caldas",
+    "capital": "Manizales",
+    "poblacion": 923472,
+    "ciudades": []
+   },
+   {
+    "slug": "caqueta",
+    "nombre": "Caquetá",
+    "capital": "Florencia",
+    "poblacion": 359602,
+    "ciudades": []
+   },
+   {
+    "slug": "cauca",
+    "nombre": "Cauca",
+    "capital": "Popayán",
+    "poblacion": 1243503,
+    "ciudades": []
+   },
+   {
+    "slug": "cesar",
+    "nombre": "Cesar",
+    "capital": "Valledupar",
+    "poblacion": 1098577,
+    "ciudades": []
+   },
+   {
+    "slug": "cordoba",
+    "nombre": "Córdoba",
+    "capital": "Montería",
+    "poblacion": 1555596,
+    "ciudades": []
+   },
+   {
+    "slug": "cundinamarca",
+    "nombre": "Cundinamarca",
+    "capital": "Bogotá",
+    "poblacion": 2792877,
+    "ciudades": []
+   },
+   {
+    "slug": "choco",
+    "nombre": "Chocó",
+    "capital": "Quibdó",
+    "poblacion": 457412,
+    "ciudades": []
+   },
+   {
+    "slug": "huila",
+    "nombre": "Huila",
+    "capital": "Neiva",
+    "poblacion": 1009548,
+    "ciudades": []
+   },
+   {
+    "slug": "la-guajira",
+    "nombre": "La Guajira",
+    "capital": "Riohacha",
+    "poblacion": 825364,
+    "ciudades": []
+   },
+   {
+    "slug": "magdalena",
+    "nombre": "Magdalena",
+    "capital": "Santa Marta",
+    "poblacion": 1263788,
+    "ciudades": []
+   },
+   {
+    "slug": "meta",
+    "nombre": "Meta",
+    "capital": "Villavicencio",
+    "poblacion": 919129,
+    "ciudades": []
+   },
+   {
+    "slug": "narino",
+    "nombre": "Nariño",
+    "capital": "Pasto",
+    "poblacion": 1335521,
+    "ciudades": []
+   },
+   {
+    "slug": "norte-de-santander",
+    "nombre": "Norte de Santander",
+    "capital": "Cúcuta",
+    "poblacion": 1346806,
+    "ciudades": []
+   },
+   {
+    "slug": "quindio",
+    "nombre": "Quindío",
+    "capital": "Armenia",
+    "poblacion": 509640,
+    "ciudades": []
+   },
+   {
+    "slug": "risaralda",
+    "nombre": "Risaralda",
+    "capital": "Pereira",
+    "poblacion": 839597,
+    "ciudades": []
+   },
+   {
+    "slug": "santander",
+    "nombre": "Santander",
+    "capital": "Bucaramanga",
+    "poblacion": 2008841,
+    "ciudades": []
+   },
+   {
+    "slug": "sucre",
+    "nombre": "Sucre",
+    "capital": "Sincelejo",
+    "poblacion": 864036,
+    "ciudades": []
+   },
+   {
+    "slug": "tolima",
+    "nombre": "Tolima",
+    "capital": "Ibagué",
+    "poblacion": 1228763,
+    "ciudades": []
+   },
+   {
+    "slug": "valle-del-cauca",
+    "nombre": "Valle del Cauca",
+    "capital": "Cali",
+    "poblacion": 3789874,
+    "ciudades": []
+   },
+   {
+    "slug": "arauca",
+    "nombre": "Arauca",
+    "capital": "Arauca",
+    "poblacion": 239503,
+    "ciudades": []
+   },
+   {
+    "slug": "casanare",
+    "nombre": "Casanare",
+    "capital": "Yopal",
+    "poblacion": 379892,
+    "ciudades": []
+   },
+   {
+    "slug": "putumayo",
+    "nombre": "Putumayo",
+    "capital": "Mocoa",
+    "poblacion": 283197,
+    "ciudades": []
+   },
+   {
+    "slug": "san-andres-y-providencia",
+    "nombre": "San Andrés y Providencia",
+    "capital": "San Andrés",
+    "poblacion": 48299,
+    "ciudades": []
+   },
+   {
+    "slug": "amazonas",
+    "nombre": "Amazonas",
+    "capital": "Leticia",
+    "poblacion": 66056,
+    "ciudades": []
+   },
+   {
+    "slug": "guainia",
+    "nombre": "Guainía",
+    "capital": "Inírida",
+    "poblacion": 44431,
+    "ciudades": []
+   },
+   {
+    "slug": "guaviare",
+    "nombre": "Guaviare",
+    "capital": "San José del Guaviare",
+    "poblacion": 73081,
+    "ciudades": []
+   },
+   {
+    "slug": "vaupes",
+    "nombre": "Vaupés",
+    "capital": "Mitú",
+    "poblacion": 37690,
+    "ciudades": []
+   },
+   {
+    "slug": "vichada",
+    "nombre": "Vichada",
+    "capital": "Puerto Carreño",
+    "poblacion": 76642,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 44164417
+ },
+ {
+  "id": "pe",
+  "nombre": {
+   "es": "Perú",
+   "en": "Peru",
+   "pt": "Peru"
+  },
+  "slug": {
+   "es": "peru",
+   "en": "peru",
+   "pt": "peru"
+  },
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "censo": {
+   "nombre": "INEI, Censos Nacionales 2017 (población censada)",
+   "anio": 2017,
+   "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1541/resumen.pdf"
+  },
+  "regiones": [
+   {
+    "slug": "amazonas",
+    "nombre": "Amazonas",
+    "capital": "Chachapoyas",
+    "poblacion": 379384,
+    "ciudades": []
+   },
+   {
+    "slug": "ancash",
+    "nombre": "Áncash",
+    "capital": "Huaraz",
+    "poblacion": 1083519,
+    "ciudades": []
+   },
+   {
+    "slug": "apurimac",
+    "nombre": "Apurímac",
+    "capital": "Abancay",
+    "poblacion": 405759,
+    "ciudades": []
+   },
+   {
+    "slug": "arequipa",
+    "nombre": "Arequipa",
+    "capital": "Arequipa",
+    "poblacion": 1382730,
+    "ciudades": []
+   },
+   {
+    "slug": "ayacucho",
+    "nombre": "Ayacucho",
+    "capital": "Ayacucho",
+    "poblacion": 616176,
+    "ciudades": []
+   },
+   {
+    "slug": "cajamarca",
+    "nombre": "Cajamarca",
+    "capital": "Cajamarca",
+    "poblacion": 1341012,
+    "ciudades": []
+   },
+   {
+    "slug": "callao",
+    "nombre": "Callao",
+    "capital": "Callao",
+    "poblacion": 994494,
+    "ciudades": []
+   },
+   {
+    "slug": "cusco",
+    "nombre": "Cusco",
+    "capital": "Cusco",
+    "poblacion": 1205527,
+    "ciudades": []
+   },
+   {
+    "slug": "huancavelica",
+    "nombre": "Huancavelica",
+    "capital": "Huancavelica",
+    "poblacion": 347639,
+    "ciudades": []
+   },
+   {
+    "slug": "huanuco",
+    "nombre": "Huánuco",
+    "capital": "Huánuco",
+    "poblacion": 721047,
+    "ciudades": []
+   },
+   {
+    "slug": "ica",
+    "nombre": "Ica",
+    "capital": "Ica",
+    "poblacion": 850765,
+    "ciudades": []
+   },
+   {
+    "slug": "junin",
+    "nombre": "Junín",
+    "capital": "Huancayo",
+    "poblacion": 1246038,
+    "ciudades": []
+   },
+   {
+    "slug": "la-libertad",
+    "nombre": "La Libertad",
+    "capital": "Trujillo",
+    "poblacion": 1778080,
+    "ciudades": []
+   },
+   {
+    "slug": "lambayeque",
+    "nombre": "Lambayeque",
+    "capital": "Chiclayo",
+    "poblacion": 1197260,
+    "ciudades": []
+   },
+   {
+    "slug": "lima",
+    "nombre": "Lima",
+    "capital": "Lima",
+    "poblacion": 9485405,
+    "ciudades": []
+   },
+   {
+    "slug": "loreto",
+    "nombre": "Loreto",
+    "capital": "Iquitos",
+    "poblacion": 883510,
+    "ciudades": []
+   },
+   {
+    "slug": "madre-de-dios",
+    "nombre": "Madre de Dios",
+    "capital": "Puerto Maldonado",
+    "poblacion": 141070,
+    "ciudades": []
+   },
+   {
+    "slug": "moquegua",
+    "nombre": "Moquegua",
+    "capital": "Moquegua",
+    "poblacion": 174863,
+    "ciudades": []
+   },
+   {
+    "slug": "pasco",
+    "nombre": "Pasco",
+    "capital": "Cerro de Pasco",
+    "poblacion": 254065,
+    "ciudades": []
+   },
+   {
+    "slug": "piura",
+    "nombre": "Piura",
+    "capital": "Piura",
+    "poblacion": 1856809,
+    "ciudades": []
+   },
+   {
+    "slug": "puno",
+    "nombre": "Puno",
+    "capital": "Puno",
+    "poblacion": 1172697,
+    "ciudades": []
+   },
+   {
+    "slug": "san-martin",
+    "nombre": "San Martín",
+    "capital": "Moyobamba",
+    "poblacion": 813381,
+    "ciudades": []
+   },
+   {
+    "slug": "tacna",
+    "nombre": "Tacna",
+    "capital": "Tacna",
+    "poblacion": 329332,
+    "ciudades": []
+   },
+   {
+    "slug": "tumbes",
+    "nombre": "Tumbes",
+    "capital": "Tumbes",
+    "poblacion": 224863,
+    "ciudades": []
+   },
+   {
+    "slug": "ucayali",
+    "nombre": "Ucayali",
+    "capital": "Pucallpa",
+    "poblacion": 496459,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 29381884
+ },
+ {
+  "id": "cl",
+  "nombre": {
+   "es": "Chile",
+   "en": "Chile",
+   "pt": "Chile"
+  },
+  "slug": {
+   "es": "chile",
+   "en": "chile",
+   "pt": "chile"
+  },
+  "tipo": {
+   "es": [
+    "región",
+    "regiones"
+   ],
+   "en": [
+    "region",
+    "regions"
+   ],
+   "pt": [
+    "região",
+    "regiões"
+   ]
+  },
+  "censo": {
+   "nombre": "INE Chile, Censo de Población y Vivienda 2024",
+   "anio": 2024,
+   "url": "https://censo2024.ine.gob.cl/resultados/"
+  },
+  "regiones": [
+   {
+    "slug": "arica-y-parinacota",
+    "nombre": "Arica y Parinacota",
+    "capital": "Arica",
+    "poblacion": 244569,
+    "ciudades": []
+   },
+   {
+    "slug": "tarapaca",
+    "nombre": "Tarapacá",
+    "capital": "Iquique",
+    "poblacion": 369806,
+    "ciudades": []
+   },
+   {
+    "slug": "antofagasta",
+    "nombre": "Antofagasta",
+    "capital": "Antofagasta",
+    "poblacion": 635416,
+    "ciudades": []
+   },
+   {
+    "slug": "atacama",
+    "nombre": "Atacama",
+    "capital": "Copiapó",
+    "poblacion": 299180,
+    "ciudades": []
+   },
+   {
+    "slug": "coquimbo",
+    "nombre": "Coquimbo",
+    "capital": "La Serena",
+    "poblacion": 832864,
+    "ciudades": []
+   },
+   {
+    "slug": "valparaiso",
+    "nombre": "Valparaíso",
+    "capital": "Valparaíso",
+    "poblacion": 1896053,
+    "ciudades": []
+   },
+   {
+    "slug": "region-metropolitana-de-santiago",
+    "nombre": "Región Metropolitana de Santiago",
+    "capital": "Santiago",
+    "poblacion": 7400741,
+    "ciudades": []
+   },
+   {
+    "slug": "o-higgins",
+    "nombre": "O'Higgins",
+    "capital": "Rancagua",
+    "poblacion": 987228,
+    "ciudades": []
+   },
+   {
+    "slug": "maule",
+    "nombre": "Maule",
+    "capital": "Talca",
+    "poblacion": 1123008,
+    "ciudades": []
+   },
+   {
+    "slug": "nuble",
+    "nombre": "Ñuble",
+    "capital": "Chillán",
+    "poblacion": 512289,
+    "ciudades": []
+   },
+   {
+    "slug": "biobio",
+    "nombre": "Biobío",
+    "capital": "Concepción",
+    "poblacion": 1613059,
+    "ciudades": []
+   },
+   {
+    "slug": "la-araucania",
+    "nombre": "La Araucanía",
+    "capital": "Temuco",
+    "poblacion": 1010423,
+    "ciudades": []
+   },
+   {
+    "slug": "los-rios",
+    "nombre": "Los Ríos",
+    "capital": "Valdivia",
+    "poblacion": 398230,
+    "ciudades": []
+   },
+   {
+    "slug": "los-lagos",
+    "nombre": "Los Lagos",
+    "capital": "Puerto Montt",
+    "poblacion": 890284,
+    "ciudades": []
+   },
+   {
+    "slug": "aysen",
+    "nombre": "Aysén",
+    "capital": "Coyhaique",
+    "poblacion": 100745,
+    "ciudades": []
+   },
+   {
+    "slug": "magallanes-y-de-la-antartica-chilena",
+    "nombre": "Magallanes y de la Antártica Chilena",
+    "capital": "Punta Arenas",
+    "poblacion": 166537,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 18480432
+ },
+ {
+  "id": "ec",
+  "nombre": {
+   "es": "Ecuador",
+   "en": "Ecuador",
+   "pt": "Equador"
+  },
+  "slug": {
+   "es": "ecuador",
+   "en": "ecuador",
+   "pt": "equador"
+  },
+  "tipo": {
+   "es": [
+    "provincia",
+    "provincias"
+   ],
+   "en": [
+    "province",
+    "provinces"
+   ],
+   "pt": [
+    "província",
+    "províncias"
+   ]
+  },
+  "censo": {
+   "nombre": "INEC, Censo Ecuador 2022",
+   "anio": 2022,
+   "url": "https://www.censoecuador.gob.ec/wp-content/uploads/2023/09/Presentacio%CC%81n_ResultadosClave_Censo_2022.pdf"
+  },
+  "regiones": [
+   {
+    "slug": "guayas",
+    "nombre": "Guayas",
+    "capital": "Guayaquil",
+    "poblacion": 4391923,
+    "ciudades": []
+   },
+   {
+    "slug": "pichincha",
+    "nombre": "Pichincha",
+    "capital": "Quito",
+    "poblacion": 3089473,
+    "ciudades": []
+   },
+   {
+    "slug": "manabi",
+    "nombre": "Manabí",
+    "capital": "Portoviejo",
+    "poblacion": 1592840,
+    "ciudades": []
+   },
+   {
+    "slug": "los-rios",
+    "nombre": "Los Ríos",
+    "capital": "Babahoyo",
+    "poblacion": 898652,
+    "ciudades": []
+   },
+   {
+    "slug": "azuay",
+    "nombre": "Azuay",
+    "capital": "Cuenca",
+    "poblacion": 801609,
+    "ciudades": []
+   },
+   {
+    "slug": "el-oro",
+    "nombre": "El Oro",
+    "capital": "Machala",
+    "poblacion": 714592,
+    "ciudades": []
+   },
+   {
+    "slug": "tungurahua",
+    "nombre": "Tungurahua",
+    "capital": "Ambato",
+    "poblacion": 563532,
+    "ciudades": []
+   },
+   {
+    "slug": "esmeraldas",
+    "nombre": "Esmeraldas",
+    "capital": "Esmeraldas",
+    "poblacion": 553900,
+    "ciudades": []
+   },
+   {
+    "slug": "santo-domingo-de-los-tsachilas",
+    "nombre": "Santo Domingo de los Tsáchilas",
+    "capital": "Santo Domingo",
+    "poblacion": 492969,
+    "ciudades": []
+   },
+   {
+    "slug": "loja",
+    "nombre": "Loja",
+    "capital": "Loja",
+    "poblacion": 485421,
+    "ciudades": []
+   },
+   {
+    "slug": "chimborazo",
+    "nombre": "Chimborazo",
+    "capital": "Riobamba",
+    "poblacion": 471933,
+    "ciudades": []
+   },
+   {
+    "slug": "cotopaxi",
+    "nombre": "Cotopaxi",
+    "capital": "Latacunga",
+    "poblacion": 470210,
+    "ciudades": []
+   },
+   {
+    "slug": "imbabura",
+    "nombre": "Imbabura",
+    "capital": "Ibarra",
+    "poblacion": 469879,
+    "ciudades": []
+   },
+   {
+    "slug": "santa-elena",
+    "nombre": "Santa Elena",
+    "capital": "Santa Elena",
+    "poblacion": 385735,
+    "ciudades": []
+   },
+   {
+    "slug": "canar",
+    "nombre": "Cañar",
+    "capital": "Azogues",
+    "poblacion": 227578,
+    "ciudades": []
+   },
+   {
+    "slug": "bolivar",
+    "nombre": "Bolívar",
+    "capital": "Guaranda",
+    "poblacion": 199078,
+    "ciudades": []
+   },
+   {
+    "slug": "sucumbios",
+    "nombre": "Sucumbíos",
+    "capital": "Nueva Loja",
+    "poblacion": 199014,
+    "ciudades": []
+   },
+   {
+    "slug": "morona-santiago",
+    "nombre": "Morona Santiago",
+    "capital": "Macas",
+    "poblacion": 192508,
+    "ciudades": []
+   },
+   {
+    "slug": "orellana",
+    "nombre": "Orellana",
+    "capital": "Puerto Francisco de Orellana",
+    "poblacion": 182166,
+    "ciudades": []
+   },
+   {
+    "slug": "carchi",
+    "nombre": "Carchi",
+    "capital": "Tulcán",
+    "poblacion": 172828,
+    "ciudades": []
+   },
+   {
+    "slug": "napo",
+    "nombre": "Napo",
+    "capital": "Tena",
+    "poblacion": 131675,
+    "ciudades": []
+   },
+   {
+    "slug": "pastaza",
+    "nombre": "Pastaza",
+    "capital": "Puyo",
+    "poblacion": 111915,
+    "ciudades": []
+   },
+   {
+    "slug": "zamora-chinchipe",
+    "nombre": "Zamora Chinchipe",
+    "capital": "Zamora",
+    "poblacion": 110973,
+    "ciudades": []
+   },
+   {
+    "slug": "galapagos",
+    "nombre": "Galápagos",
+    "capital": "Puerto Baquerizo Moreno",
+    "poblacion": 28583,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 16938986
+ },
+ {
+  "id": "bo",
+  "nombre": {
+   "es": "Bolivia",
+   "en": "Bolivia",
+   "pt": "Bolívia"
+  },
+  "slug": {
+   "es": "bolivia",
+   "en": "bolivia",
+   "pt": "bolivia"
+  },
+  "tipo": {
+   "es": [
+    "departamento",
+    "departamentos"
+   ],
+   "en": [
+    "department",
+    "departments"
+   ],
+   "pt": [
+    "departamento",
+    "departamentos"
+   ]
+  },
+  "censo": {
+   "nombre": "INE Bolivia, Censo de Población y Vivienda 2024",
+   "anio": 2024,
+   "url": "https://cpv2024.ine.gob.bo/"
+  },
+  "regiones": [
+   {
+    "slug": "santa-cruz",
+    "nombre": "Santa Cruz",
+    "capital": "Santa Cruz de la Sierra",
+    "poblacion": 3115386,
+    "ciudades": []
+   },
+   {
+    "slug": "la-paz",
+    "nombre": "La Paz",
+    "capital": "La Paz",
+    "poblacion": 3022566,
+    "ciudades": []
+   },
+   {
+    "slug": "cochabamba",
+    "nombre": "Cochabamba",
+    "capital": "Cochabamba",
+    "poblacion": 2005373,
+    "ciudades": []
+   },
+   {
+    "slug": "potosi",
+    "nombre": "Potosí",
+    "capital": "Potosí",
+    "poblacion": 856419,
+    "ciudades": []
+   },
+   {
+    "slug": "chuquisaca",
+    "nombre": "Chuquisaca",
+    "capital": "Sucre",
+    "poblacion": 600132,
+    "ciudades": []
+   },
+   {
+    "slug": "oruro",
+    "nombre": "Oruro",
+    "capital": "Oruro",
+    "poblacion": 570194,
+    "ciudades": []
+   },
+   {
+    "slug": "tarija",
+    "nombre": "Tarija",
+    "capital": "Tarija",
+    "poblacion": 534348,
+    "ciudades": []
+   },
+   {
+    "slug": "beni",
+    "nombre": "Beni",
+    "capital": "Trinidad",
+    "poblacion": 477441,
+    "ciudades": []
+   },
+   {
+    "slug": "pando",
+    "nombre": "Pando",
+    "capital": "Cobija",
+    "poblacion": 130761,
+    "ciudades": []
+   }
+  ],
+  "poblacion": 11312620
+ }
+]

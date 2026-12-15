@@ -35,7 +35,7 @@ const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
   <nav>
     <a href={`/${lang}/`}>{T.portada[lang]}</a>
     {SECCIONES.map((s) => <a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a>)}
-    <a href={`/${lang}/${IA_EN[lang]}/mexico/`}>{T.iaEn[lang]} {T.mexico[lang]}</a>
+    <a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a>
   </nav>
   <main><slot /></main>
   <footer>
