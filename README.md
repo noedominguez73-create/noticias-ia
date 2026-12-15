@@ -19,4 +19,4 @@ Periódico de desarrollo de tecnología de IA en español, inglés y portugués,
 
 ## Cloudflare Pages
 
-Build command `npm run build`, output directory `dist`.
+Build command `npm run build`, output directory `dist`. Astro 7 necesita Node 22.23.4 o superior; `.node-version` fija Node 22.
