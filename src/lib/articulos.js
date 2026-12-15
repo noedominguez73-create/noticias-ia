@@ -39,12 +39,15 @@ const inline = (s) => esc(s)
   .replace(/\*(.+?)\*/g, '<em>$1</em>')
   .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 
+export const ancla = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const minutos = (a, lang) => Math.max(1, Math.round(a.cuerpo[lang].split(/\s+/).length / 200));
+
 export function mdAHtml(md) {
   const out = [];
   const bloques = md.trim().split(/\n\s*\n/);
   for (const b of bloques) {
     const lineas = b.split('\n');
-    if (b.startsWith('## ')) out.push(`<h2>${inline(b.slice(3))}</h2>`);
+    if (b.startsWith('## ')) out.push(`<h2 id="${ancla(b.slice(3))}">${inline(b.slice(3))}</h2>`);
     else if (lineas.every((l) => l.startsWith('- '))) out.push(`<ul>${lineas.map((l) => `<li>${inline(l.slice(2))}</li>`).join('')}</ul>`);
     else if (lineas.every((l) => /^\d+\. /.test(l))) out.push(`<ol>${lineas.map((l) => `<li>${inline(l.replace(/^\d+\. /, ''))}</li>`).join('')}</ol>`);
     else if (lineas.every((l) => l.startsWith('|'))) {
@@ -76,10 +79,39 @@ export function jsonldArticulo(a, lang) {
   };
 }
 
+// Secciones "## pregunta?" del cuerpo, para FAQPage.
+export function preguntas(a, lang) {
+  return a.cuerpo[lang].split(/\n## /).slice(1).map((b) => {
+    const [q, ...resto] = b.split('\n');
+    return { q: q.trim(), r: resto.map((l) => l.replace(/^- /, '')).join(' ').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim() };
+  }).filter((x) => x.q.endsWith('?'));
+}
+
+// Pasos numerados del cuerpo, para HowTo.
+export const pasos = (a, lang) => (a.cuerpo[lang].match(/^\d+\. .+$/gm) || []).map((l) => l.replace(/^\d+\. /, ''));
+
+export function jsonldExtra(a, lang) {
+  const url = `${BASE}${rutaArticulo(lang, a)}`;
+  const extra = [];
+  if (a.presentacion === 'preguntas') extra.push({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: HTML_LANG[lang], url, mainEntity: preguntas(a, lang).map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) });
+  if (a.presentacion === 'guia') extra.push({ '@context': 'https://schema.org', '@type': 'HowTo', name: a.titulo[lang], inLanguage: HTML_LANG[lang], url, totalTime: 'PT2M', step: pasos(a, lang).map((t, i) => ({ '@type': 'HowToStep', position: i + 1, text: t })) });
+  if (a.presentacion === 'evento') {
+    const e = a.evento;
+    extra.push({ '@context': 'https://schema.org', '@type': 'Event', name: 'GITEX AI LATAM 2027', startDate: e.inicio, endDate: e.fin, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', url: e.web, location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } }, description: a.resumen[lang] });
+  }
+  if (a.presentacion === 'catalogo') extra.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: a.titulo[lang], itemListElement: a.cursos.map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Course', name: c.nombre, inLanguage: 'es', isAccessibleForFree: true, provider: { '@type': 'GovernmentOrganization', name: 'MITIC Paraguay', url: 'https://cursos.gov.py/' }, timeRequired: `PT${c.horas}H` } })) });
+  return extra;
+}
+
+const fichaMd = (a, lang) => a.ficha ? `## ${a.ficha.titulo[lang]}\n\n| | |\n|---|---|\n${a.ficha.filas[lang].map(([k, v]) => `| ${k} | ${v} |`).join('\n')}\n\n` : '';
+const cursosMd = (a, lang) => a.cursos ? `| ${T.curso[lang]} | ${T.area[lang]} | ${T.horas[lang]} |\n|---|---|---|\n${a.cursos.map((c) => `| ${c.nombre} | ${c.area} | ${c.horas} |`).join('\n')}\n\n` : '';
+
 export function markdownArticulo(a, lang) {
   const rel = relacionados(a, lang);
   let md = `# ${a.titulo[lang]}\n\n> ${a.resumen[lang]}\n\n`;
   md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]}\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
+  if (a.cita) md += `> "${a.cita[lang]}"\n\n`;
+  md += fichaMd(a, lang) + cursosMd(a, lang);
   md += `${a.cuerpo[lang].trim()}\n\n## ${T.fuentes[lang]}\n\n${a.fuentes.map((f) => `- [${f.nombre}](${f.url})`).join('\n')}\n`;
   if (rel.length) md += `\n## ${T.relacionados[lang]}\n\n${rel.map((r) => `- [${r.nombre}](${BASE}${r.url})`).join('\n')}\n`;
   md += `\n${T.otrosIdiomas[lang]}: ${LANGS.filter((l) => l !== lang).map((l) => `${BASE}${rutaArticuloMd(l, a)}`).join(' · ')}\n`;

@@ -8,6 +8,7 @@ export default [
     id: 'g20-trump-rechaza-regulacion-global-ia',
     seccion: 'noticias',
     tipo: 'NewsArticle',
+    presentacion: 'cronica',
     fecha: '2026-12-15',
     slug: {
       es: 'g20-trump-rechaza-regulacion-global-ia',
@@ -43,12 +44,11 @@ Al mismo tiempo, dijo estar abierto a conversar con China, y quizá con unos poc
 - **Vladimir Putin (Rusia):** por videoconferencia, pidió "control riguroso" de la IA y evitar su uso "descontrolado o caótico" por los ejércitos.
 - **Xi Jinping (China):** dijo que es responsabilidad de todos orientar la innovación en beneficio de la humanidad.
 
-## Datos clave
+## Cronología
 
-- Sede: Trump National Doral, Doral, Florida (EE. UU.). La cena del 14 de diciembre fue en Mar-a-Lago, Palm Beach.
-- Fechas: 14 y 15 de diciembre de 2026.
-- Sudáfrica no fue invitada. Putin participó solo por video.
-- La agenda oficial incluyó menos cargas regulatorias, cadenas de suministro de energía e innovación en tecnologías emergentes.
+- **27 de noviembre de 2025:** Trump anuncia que Sudáfrica no será invitada a la cumbre.
+- **14 de diciembre de 2026:** primer día en Doral. Carney habla de ciberataques con IA, Stubb advierte de una "catástrofe" y Putin participa solo por video. Por la noche, cena en Mar-a-Lago con directivos de OpenAI, SpaceX y Anthropic.
+- **15 de diciembre de 2026:** segundo día. Trump rechaza un régimen global para regular la IA y se abre a pactar límites con China. Al final está prevista una cena privada Trump-Xi.
 
 ## Lo que aún no está confirmado
 
@@ -71,12 +71,11 @@ At the same time, he said he was open to talks with China, and perhaps a few oth
 - **Vladimir Putin (Russia):** speaking by video link, urged "rigorous control" over AI and preventing its "uncontrolled or chaotic use" by militaries.
 - **Xi Jinping (China):** said it is everyone's responsibility to steer innovation toward benefiting humanity.
 
-## Key facts
+## Timeline
 
-- Venue: Trump National Doral, Doral, Florida (US). The December 14 dinner was at Mar-a-Lago, Palm Beach.
-- Dates: December 14 and 15, 2026.
-- South Africa was not invited. Putin took part only by video.
-- The official agenda included reducing regulatory burdens, energy supply chains and innovation in emerging technologies.
+- **November 27, 2025:** Trump announces South Africa will not be invited to the summit.
+- **December 14, 2026:** day one at Doral. Carney speaks about AI-enabled cyberattacks, Stubb warns of a "catastrophe" and Putin joins only by video. In the evening, dinner at Mar-a-Lago with executives from OpenAI, SpaceX and Anthropic.
+- **December 15, 2026:** day two. Trump rejects a global regime to regulate AI and is open to agreeing limits with China. A private Trump–Xi dinner is scheduled at the close.
 
 ## Not yet confirmed
 
@@ -99,12 +98,11 @@ Ao mesmo tempo, disse estar aberto a conversar com a China, e talvez com alguns 
 - **Vladimir Putin (Rússia):** por vídeo, pediu "controle rigoroso" da IA e evitar seu uso "descontrolado ou caótico" por forças armadas.
 - **Xi Jinping (China):** disse que é responsabilidade de todos orientar a inovação em benefício da humanidade.
 
-## Dados principais
+## Linha do tempo
 
-- Local: Trump National Doral, Doral, Flórida (EUA). O jantar de 14 de dezembro foi em Mar-a-Lago, Palm Beach.
-- Datas: 14 e 15 de dezembro de 2026.
-- A África do Sul não foi convidada. Putin participou apenas por vídeo.
-- A agenda oficial incluiu redução de exigências regulatórias, cadeias de suprimento de energia e inovação em tecnologias emergentes.
+- **27 de novembro de 2025:** Trump anuncia que a África do Sul não será convidada para a cúpula.
+- **14 de dezembro de 2026:** primeiro dia em Doral. Carney fala de ciberataques com IA, Stubb alerta para uma "catástrofe" e Putin participa só por vídeo. À noite, jantar em Mar-a-Lago com executivos da OpenAI, SpaceX e Anthropic.
+- **15 de dezembro de 2026:** segundo dia. Trump rejeita um regime global para regular a IA e se abre a combinar limites com a China. Um jantar privado Trump-Xi está previsto no encerramento.
 
 ## O que ainda não está confirmado
 
@@ -131,6 +129,15 @@ Até a publicação (15 de dezembro de 2026) não encontramos em fontes confiáv
     id: 'jumpad-ronda-semilla',
     seccion: 'startups',
     tipo: 'NewsArticle',
+    presentacion: 'ficha',
+    ficha: {
+      titulo: { es: 'Ficha de la empresa', en: 'Company profile', pt: 'Ficha da empresa' },
+      filas: {
+        es: [['Empresa', 'Jumpad'], ['País', 'Brasil'], ['Fundación', '2025'], ['Fundadores', 'Maurício Chamati (cofundador de Mercado Bitcoin) y Danilo Barsotti (exCTO de Mercado Bitcoin e idwall)'], ['Ronda', 'Semilla, US$2,6 millones (la anterior fue de US$1 millón)'], ['Lidera', 'Citrino (principal aportante: Totvs)'], ['Clientes', '10, entre ellos Irani y Pacific Sec'], ['Meta 2027', '30 clientes y facturación mensual de US$500 mil a US$1 millón (dato de la empresa)'], ['Expansión', 'Socios en África y Dubái; busca distribuidor en EE. UU.']],
+        en: [['Company', 'Jumpad'], ['Country', 'Brazil'], ['Founded', '2025'], ['Founders', 'Maurício Chamati (Mercado Bitcoin co-founder) and Danilo Barsotti (former CTO of Mercado Bitcoin and idwall)'], ['Round', 'Seed, US$2.6 million (previous round: US$1 million)'], ['Lead investor', 'Citrino (main backer: Totvs)'], ['Customers', '10, including Irani and Pacific Sec'], ['2027 goal', '30 customers and US$500,000 to US$1 million in monthly revenue (company figure)'], ['Expansion', 'Partners in Africa and Dubai; seeking a US distributor']],
+        pt: [['Empresa', 'Jumpad'], ['País', 'Brasil'], ['Fundação', '2025'], ['Fundadores', 'Maurício Chamati (cofundador do Mercado Bitcoin) e Danilo Barsotti (ex-CTO do Mercado Bitcoin e da idwall)'], ['Rodada', 'Seed, US$ 2,6 milhões (a anterior foi de US$ 1 milhão)'], ['Liderança', 'Citrino (principal cotista: Totvs)'], ['Clientes', '10, entre eles Irani e Pacific Sec'], ['Meta 2027', '30 clientes e faturamento mensal de US$ 500 mil a US$ 1 milhão (dado da empresa)'], ['Expansão', 'Parceiros na África e em Dubai; busca distribuidor nos EUA']],
+      },
+    },
     fecha: '2026-12-15',
     slug: {
       es: 'jumpad-levanta-2-6-millones-ia-empresarial-brasil',
@@ -156,15 +163,7 @@ Jumpad es una plataforma de IA para empresas que se instala en la infraestructur
 
 "En la era de la IA, el conocimiento de las empresas es oro", dijo el cofundador Danilo Barsotti.
 
-## Datos clave
-
-- Fundadores: Maurício Chamati, cofundador de Mercado Bitcoin, y Danilo Barsotti, exCTO de Mercado Bitcoin y de idwall.
-- Año de fundación: 2025.
-- Clientes: 10, entre ellos Irani y Pacific Sec, según Brazil Journal.
-- Meta: cerrar 2027 con 30 clientes y una facturación mensual de entre US$500 mil y US$1 millón (dato de la empresa, no verificado de forma independiente).
-- Planes: entrar en nuevos países, con socios ya en África y Dubái, y buscar un distribuidor en Estados Unidos.
-
-## Por qué importa
+## El contexto
 
 La ronda llega cuando el capital de riesgo regional apuesta fuerte por la IA aplicada a empresas: en noviembre de 2026, Kaszek cerró un fondo de US$650 millones enfocado en startups de IA de América Latina, con Brasil y México como mercados principales, según Bloomberg Línea.`,
       en: `Brazilian startup Jumpad closed a **US$2.6 million** seed round led by Citrino, a fund whose main backer is software company Totvs. Headline Ventures and a third fund also took part (Startups Latam calls it Lynx Ventures; Ecosistema Startup, Link Ventures), according to Startups Latam and Ecosistema Startup, citing Brazil Journal. It is the company’s second round; the previous one was US$1 million.
@@ -175,15 +174,7 @@ Jumpad is an enterprise AI platform that installs in the customer’s own infras
 
 "In the AI era, a company’s knowledge is gold," co-founder Danilo Barsotti said.
 
-## Key facts
-
-- Founders: Maurício Chamati, co-founder of Mercado Bitcoin, and Danilo Barsotti, former CTO of Mercado Bitcoin and idwall.
-- Founded: 2025.
-- Customers: 10, including Irani and Pacific Sec, according to Brazil Journal.
-- Goal: end 2027 with 30 customers and monthly revenue of US$500,000 to US$1 million (company figure, not independently verified).
-- Plans: enter new countries, with partners already in Africa and Dubai, and find a distributor in the United States.
-
-## Why it matters
+## The bigger picture
 
 The round comes as regional venture capital bets heavily on enterprise AI: in November 2026, Kaszek closed a US$650 million fund focused on Latin American AI startups, with Brazil and Mexico as its main markets, according to Bloomberg Línea.`,
       pt: `A startup brasileira Jumpad fechou uma rodada seed de **US$ 2,6 milhões** liderada pela Citrino, fundo cujo principal cotista é a empresa de software Totvs. Headline Ventures e um terceiro fundo também participaram (a Startups Latam o chama de Lynx Ventures e a Ecosistema Startup, de Link Ventures), segundo Startups Latam e Ecosistema Startup, que citam o Brazil Journal. É a segunda captação da empresa; a anterior foi de US$ 1 milhão.
@@ -194,15 +185,7 @@ A Jumpad é uma plataforma de IA para empresas instalada na infraestrutura do pr
 
 "Na era da IA, o conhecimento das empresas é ouro", disse o cofundador Danilo Barsotti.
 
-## Dados principais
-
-- Fundadores: Maurício Chamati, cofundador do Mercado Bitcoin, e Danilo Barsotti, ex-CTO do Mercado Bitcoin e da idwall.
-- Fundação: 2025.
-- Clientes: 10, entre eles Irani e Pacific Sec, segundo o Brazil Journal.
-- Meta: fechar 2027 com 30 clientes e faturamento mensal entre US$ 500 mil e US$ 1 milhão (dado da empresa, não verificado de forma independente).
-- Planos: entrar em novos países, com parceiros já na África e em Dubai, e buscar um distribuidor nos Estados Unidos.
-
-## Por que importa
+## O cenário
 
 A rodada chega quando o capital de risco regional aposta forte em IA aplicada a empresas: em novembro de 2026, a Kaszek fechou um fundo de US$ 650 milhões focado em startups de IA da América Latina, com Brasil e México como principais mercados, segundo a Bloomberg Línea.`,
     },
@@ -218,6 +201,7 @@ A rodada chega quando o capital de risco regional aposta forte em IA aplicada a 
     id: 'google-gemini-agent',
     seccion: 'herramientas',
     tipo: 'NewsArticle',
+    presentacion: 'preguntas',
     fecha: '2026-12-15',
     slug: {
       es: 'google-lanza-gemini-agent-gratis',
@@ -237,76 +221,82 @@ A rodada chega quando o capital de risco regional aposta forte em IA aplicada a 
     cuerpo: {
       es: `Google presentó el 14 de diciembre de 2026 un nuevo **agente de Gemini**, una pestaña dentro de la app de Gemini que reúne preguntas rápidas, planes y tareas en segundo plano en una sola conversación que recuerda dónde te quedaste.
 
-## Qué puede hacer
+## ¿Qué puede hacer el agente?
 
 - Preparar un resumen matutino con tu correo y tu calendario, y avisarte de facturas sin pagar, citas encimadas o correos urgentes.
 - Trabajar con Gmail, Calendar, Drive y la web: comparar precios, redactar respuestas y buscar información.
 - Iniciar sesión en sitios con el Administrador de contraseñas de Google, vigilar ofertas y pagar con Google Pay (este último, solo en EE. UU.).
 - Llamar a negocios para pedir cotizaciones o reservas (solo en EE. UU., Canadá, Australia y Nueva Zelanda).
 
-## Disponibilidad
+## ¿Dónde y cuándo se puede usar?
 
 - Gratis para usuarios elegibles en **Estados Unidos, Canadá, Australia y Corea del Sur** desde el 14 de diciembre. Google dice que llegará a más países a inicios del próximo año.
 - Funciona en Android, iOS, web, macOS y Windows.
 - Para usarlo: abre la app de Gemini y elige la pestaña "Agent" en el menú izquierdo.
 
-## Seguridad
+## ¿Puede comprar o enviar mensajes sin permiso?
 
 Las acciones importantes, como enviar mensajes o completar compras, piden tu aprobación con voz o un toque. Puedes ver el avance en la sección "Activity" y tomar el control. Las tareas web corren en máquinas virtuales aisladas por hardware en la nube de Google.
 
-## Gemini Live
+## ¿Qué cambió en Gemini Live?
 
 Google también actualizó Gemini Live, gratis en Android e iOS en más de 70 idiomas (por ahora sin Reino Unido ni el Espacio Económico Europeo). Puede usar la cámara o compartir pantalla y sigue trabajando en tareas aunque cuelgues.
 
-Para lectores en México y el resto de América Latina: el agente aún no está disponible en la región; sí lo está la nueva versión de Gemini Live.`,
+## ¿Llega a México y América Latina?
+
+Todavía no: el agente no está disponible en la región por ahora; la nueva versión de Gemini Live sí.`,
       en: `On December 14, 2026, Google introduced a new **Gemini agent**, a tab inside the Gemini app that brings quick questions, plans and background tasks into a single conversation that remembers where you left off.
 
-## What it can do
+## What can the agent do?
 
 - Prepare a morning rundown from your email and calendar, and flag unpaid invoices, double bookings or urgent emails.
 - Work across Gmail, Calendar, Drive and the web: compare prices, draft replies and look things up.
 - Sign in to sites with Google Password Manager, monitor deals and check out with Google Pay (US only).
 - Call businesses for quotes or bookings (US, Canada, Australia and New Zealand only).
 
-## Availability
+## Where and when can I use it?
 
 - Free for eligible users in the **United States, Canada, Australia and South Korea** from December 14. Google says more countries will follow early next year.
 - Works on Android, iOS, web, macOS and Windows.
 - To use it: open the Gemini app and pick the "Agent" tab in the left menu.
 
-## Safety
+## Can it buy things or send messages without permission?
 
 Important actions such as sending messages or completing purchases require approval by voice or a single tap. You can follow progress in the "Activity" section and take over. Web tasks run in hardware-isolated virtual machines in Google’s cloud.
 
-## Gemini Live
+## What changed in Gemini Live?
 
 Google also upgraded Gemini Live, free on Android and iOS in more than 70 languages (for now excluding the UK and the European Economic Area). It can use your camera or screen and keeps working on tasks after you hang up.
 
-For readers in Mexico and the rest of Latin America: the agent is not yet available in the region; the new Gemini Live is.`,
+## Is it coming to Latin America?
+
+Not yet: the agent is not available in the region; the new Gemini Live is.`,
       pt: `Em 14 de dezembro de 2026, o Google apresentou um novo **agente do Gemini**, uma aba no app do Gemini que reúne perguntas rápidas, planos e tarefas em segundo plano em uma única conversa que lembra onde você parou.
 
-## O que ele faz
+## O que o agente faz?
 
 - Prepara um resumo matinal com seu e-mail e agenda, e avisa sobre faturas em aberto, compromissos sobrepostos ou e-mails urgentes.
 - Trabalha com Gmail, Agenda, Drive e a web: compara preços, redige respostas e pesquisa informações.
 - Faz login em sites com o Gerenciador de Senhas do Google, monitora ofertas e paga com Google Pay (somente nos EUA).
 - Liga para empresas para pedir orçamentos ou reservas (somente EUA, Canadá, Austrália e Nova Zelândia).
 
-## Disponibilidade
+## Onde e quando dá para usar?
 
 - Gratuito para usuários elegíveis nos **Estados Unidos, Canadá, Austrália e Coreia do Sul** desde 14 de dezembro. O Google diz que chegará a mais países no início do próximo ano.
 - Funciona em Android, iOS, web, macOS e Windows.
 - Para usar: abra o app do Gemini e escolha a aba "Agent" no menu à esquerda.
 
-## Segurança
+## Ele pode comprar ou enviar mensagens sem permissão?
 
 Ações importantes, como enviar mensagens ou concluir compras, exigem aprovação por voz ou um toque. Você acompanha o progresso na seção "Activity" e pode assumir o controle. As tarefas na web rodam em máquinas virtuais isoladas por hardware na nuvem do Google.
 
-## Gemini Live
+## O que mudou no Gemini Live?
 
 O Google também atualizou o Gemini Live, gratuito no Android e no iOS em mais de 70 idiomas (por enquanto sem Reino Unido e Espaço Econômico Europeu). Ele pode usar a câmera ou compartilhar a tela e continua as tarefas mesmo depois que você desliga.
 
-Para leitores no Brasil e no resto da América Latina: o agente ainda não está disponível na região; o novo Gemini Live, sim.`,
+## Chega ao Brasil e à América Latina?
+
+Ainda não: o agente não está disponível na região por enquanto; o novo Gemini Live, sim.`,
     },
     fuentes: [
       { nombre: 'Google (blog oficial): New Gemini agent (14/12/2026)', url: 'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/' },
@@ -319,6 +309,15 @@ Para leitores no Brasil e no resto da América Latina: o agente ainda não está
     id: 'deepseek-v4-1-flash-1214',
     seccion: 'investigacion',
     tipo: 'NewsArticle',
+    presentacion: 'tecnica',
+    ficha: {
+      titulo: { es: 'Ficha técnica', en: 'Spec sheet', pt: 'Ficha técnica' },
+      filas: {
+        es: [['Modelo', 'DeepSeek-V4.1-Flash-1214'], ['Laboratorio', 'DeepSeek (China)'], ['Parámetros totales', '763.000 millones (activos por token: no publicado)'], ['Licencia', 'MIT (pesos y código)'], ['Contexto recomendado', '1 millón de tokens; salida de al menos 256.000'], ['Formatos de pesos', 'BF16, F32, F8_E4M3, I8'], ['Cómo servirlo', 'Transformers, vLLM, SGLang, Docker Model Runner'], ['Versión anterior', 'V4.1-Flash-1017']],
+        en: [['Model', 'DeepSeek-V4.1-Flash-1214'], ['Lab', 'DeepSeek (China)'], ['Total parameters', '763 billion (active per token: not published)'], ['License', 'MIT (weights and code)'], ['Recommended context', '1 million tokens; at least 256,000 output'], ['Weight formats', 'BF16, F32, F8_E4M3, I8'], ['Serving', 'Transformers, vLLM, SGLang, Docker Model Runner'], ['Previous version', 'V4.1-Flash-1017']],
+        pt: [['Modelo', 'DeepSeek-V4.1-Flash-1214'], ['Laboratório', 'DeepSeek (China)'], ['Parâmetros totais', '763 bilhões (ativos por token: não publicado)'], ['Licença', 'MIT (pesos e código)'], ['Contexto recomendado', '1 milhão de tokens; saída de pelo menos 256 mil'], ['Formatos dos pesos', 'BF16, F32, F8_E4M3, I8'], ['Como servir', 'Transformers, vLLM, SGLang, Docker Model Runner'], ['Versão anterior', 'V4.1-Flash-1017']],
+      },
+    },
     fecha: '2026-12-15',
     slug: {
       es: 'deepseek-v4-1-flash-1214-modelo-abierto',
@@ -338,14 +337,7 @@ Para leitores no Brasil e no resto da América Latina: o agente ainda não está
     cuerpo: {
       es: `El laboratorio chino DeepSeek publicó en Hugging Face **DeepSeek-V4.1-Flash-1214**, una actualización de su modelo V4.1-Flash enfocada en programación y control de computadoras. Los pesos y el código están bajo licencia **MIT**, que permite uso comercial.
 
-## Datos técnicos
-
-- Parámetros totales: 763.000 millones (la ficha no indica cuántos se activan por token).
-- Contexto recomendado: 1 millón de tokens, con al menos 256.000 tokens de salida.
-- Formatos de pesos: BF16, F32, F8_E4M3 e I8.
-- Se puede servir con Transformers, vLLM, SGLang o Docker Model Runner.
-
-## Resultados que reporta DeepSeek
+## Lo que mejoró, según sus propias pruebas
 
 | Prueba | V4.1-Flash-1017 | V4.1-Flash-1214 |
 |---|---|---|
@@ -359,14 +351,7 @@ Según la ficha, el modelo iguala aproximadamente a modelos abiertos varias vece
 Estas cifras las publica DeepSeek; no las hemos verificado de forma independiente.`,
       en: `Chinese lab DeepSeek released **DeepSeek-V4.1-Flash-1214** on Hugging Face, an update to its V4.1-Flash model focused on coding and computer control. Weights and code are under the **MIT** license, which allows commercial use.
 
-## Technical details
-
-- Total parameters: 763 billion (the model card does not state how many are active per token).
-- Recommended context: 1 million tokens, with at least 256,000 output tokens.
-- Weight formats: BF16, F32, F8_E4M3 and I8.
-- Can be served with Transformers, vLLM, SGLang or Docker Model Runner.
-
-## Results reported by DeepSeek
+## What improved, by its own benchmarks
 
 | Benchmark | V4.1-Flash-1017 | V4.1-Flash-1214 |
 |---|---|---|
@@ -380,14 +365,7 @@ According to the model card, the model roughly matches open models several times
 These figures are published by DeepSeek; we have not verified them independently.`,
       pt: `O laboratório chinês DeepSeek publicou no Hugging Face o **DeepSeek-V4.1-Flash-1214**, uma atualização do modelo V4.1-Flash focada em programação e controle de computadores. Pesos e código estão sob licença **MIT**, que permite uso comercial.
 
-## Dados técnicos
-
-- Parâmetros totais: 763 bilhões (a ficha não informa quantos são ativados por token).
-- Contexto recomendado: 1 milhão de tokens, com pelo menos 256 mil tokens de saída.
-- Formatos dos pesos: BF16, F32, F8_E4M3 e I8.
-- Pode ser servido com Transformers, vLLM, SGLang ou Docker Model Runner.
-
-## Resultados informados pela DeepSeek
+## O que melhorou, segundo os próprios testes
 
 | Teste | V4.1-Flash-1017 | V4.1-Flash-1214 |
 |---|---|---|
@@ -411,6 +389,15 @@ Esses números são publicados pela DeepSeek; não os verificamos de forma indep
     id: 'tutorial-openai-skydive',
     seccion: 'tutoriales',
     tipo: 'TechArticle',
+    presentacion: 'guia',
+    ficha: {
+      titulo: { es: 'Antes de empezar', en: 'Before you start', pt: 'Antes de começar' },
+      filas: {
+        es: [['Necesitas', 'Mac con la app de escritorio de ChatGPT actualizada'], ['Planes', 'Pro (fuera de EEE, Reino Unido y Suiza) o Business Premium'], ['Tiempo', 'Unos 2 minutos para activarlo'], ['Para detenerlo', 'Botón de detener o Escape dos veces']],
+        en: [['You need', 'A Mac with the latest ChatGPT desktop app'], ['Plans', 'Pro (outside the EEA, UK and Switzerland) or Business Premium'], ['Time', 'About 2 minutes to turn on'], ['To stop it', 'Stop button or press Escape twice']],
+        pt: [['Você precisa', 'Mac com o app de desktop do ChatGPT atualizado'], ['Planos', 'Pro (fora do EEE, Reino Unido e Suíça) ou Business Premium'], ['Tempo', 'Cerca de 2 minutos para ativar'], ['Para parar', 'Botão de parar ou Escape duas vezes']],
+      },
+    },
     fecha: '2026-12-15',
     slug: {
       es: 'como-usar-openai-skydive-en-mac',
@@ -553,6 +540,12 @@ A OpenAI diz que ele responde 17 vezes mais rápido (26 no nível mais veloz) qu
     id: 'opinion-regular-ia-g20-microsoft',
     seccion: 'opinion',
     tipo: 'OpinionNewsArticle',
+    presentacion: 'columna',
+    cita: {
+      es: 'Si Washington y Pekín acuerdan límites entre ellos, el resto del continente recibirá reglas escritas por otros.',
+      en: 'If Washington and Beijing agree limits between themselves, the rest of the hemisphere will receive rules written by others.',
+      pt: 'Se Washington e Pequim combinarem limites entre si, o resto do continente receberá regras escritas por outros.',
+    },
     fecha: '2026-12-15',
     slug: {
       es: 'regular-la-ia-trump-contra-microsoft-y-america-latina',
@@ -578,7 +571,7 @@ El 15 de diciembre, en la cumbre del G20 en Doral, Florida, Donald Trump dijo qu
 
 Una semana antes, el 8 de diciembre, Brad Smith, presidente de Microsoft, publicó un documento con cinco prioridades: límites a las capacidades más peligrosas de la IA, reglas de seguridad para los modelos de frontera, esfuerzos de la industria contra el mal uso, resiliencia y respuesta a incidentes, y cooperación internacional. Pidió al próximo Congreso una ley amplia y bipartidista en los primeros seis meses de 2027. "No deberíamos esperar", dijo.
 
-## Lo que vemos
+## El fondo del asunto
 
 Cuando una de las empresas que más gana con la IA pide reglas, la discusión ya no es si regular, sino quién pone las reglas y con qué alcance. Si Washington y Pekín acuerdan límites entre ellos, como sugirió Trump, el resto del continente recibirá reglas escritas por otros.
 
@@ -599,7 +592,7 @@ On December 15, at the G20 summit in Doral, Florida, Donald Trump said the Unite
 
 A week earlier, on December 8, Microsoft president Brad Smith published a paper with five priorities: limits on the most dangerous AI capabilities, safety rules for frontier models, industry efforts against misuse, resilience and incident response, and international cooperation. He asked the next Congress for a broad bipartisan law within the first six months of 2027. "We should not wait," he said.
 
-## What we see
+## What is really at stake
 
 When one of the companies that earns most from AI asks for rules, the debate is no longer whether to regulate, but who writes the rules and how far they reach. If Washington and Beijing agree limits between themselves, as Trump suggested, the rest of the hemisphere will receive rules written by others.
 
@@ -620,7 +613,7 @@ Em 15 de dezembro, na cúpula do G20 em Doral, na Flórida, Donald Trump disse q
 
 Uma semana antes, em 8 de dezembro, Brad Smith, presidente da Microsoft, publicou um documento com cinco prioridades: limites às capacidades mais perigosas da IA, regras de segurança para modelos de fronteira, esforços da indústria contra o mau uso, resiliência e resposta a incidentes, e cooperação internacional. Ele pediu ao próximo Congresso uma lei ampla e bipartidária nos primeiros seis meses de 2027. "Não deveríamos esperar", disse.
 
-## O que vemos
+## O que está em jogo
 
 Quando uma das empresas que mais ganham com a IA pede regras, o debate já não é se regular, e sim quem escreve as regras e com que alcance. Se Washington e Pequim combinarem limites entre si, como sugeriu Trump, o resto do continente receberá regras escritas por outros.
 
@@ -646,6 +639,16 @@ A IA não vai esperar a região entrar em acordo. As regras também não.`,
     id: 'gitex-ai-latam-2027',
     seccion: 'eventos',
     tipo: 'NewsArticle',
+    presentacion: 'evento',
+    evento: { inicio: '2027-03-16T09:00-03:00', fin: '2027-03-17T19:00-03:00', lugar: 'Anhembi Convention Center', ciudad: 'São Paulo', pais: 'BR', web: 'https://www.gitexlatam.com/' },
+    ficha: {
+      titulo: { es: 'El evento en breve', en: 'Event at a glance', pt: 'O evento em resumo' },
+      filas: {
+        es: [['Qué', 'GITEX AI LATAM 2027'], ['Cuándo', '16 y 17 de marzo de 2027, 9:00 a 19:00'], ['Dónde', 'Anhembi Convention Center, São Paulo, Brasil'], ['Organiza', 'KAOUN International (inD, DWTC e Informa); anfitrión: Ayuntamiento de São Paulo'], ['Temas de IA', 'Agentic AI & Enterprise Frontier; Sovereign AI & National Capability'], ['Startups', 'STARTUPS NORTH STAR LATAM: LATAM 100, AI 100, Supernova'], ['Acceso', 'Solo profesionales, mayores de 18; preregistro en gitexlatam.com']],
+        en: [['What', 'GITEX AI LATAM 2027'], ['When', 'March 16–17, 2027, 9 AM to 7 PM'], ['Where', 'Anhembi Convention Center, São Paulo, Brazil'], ['Organizer', 'KAOUN International (inD, DWTC and Informa); host: São Paulo City Hall'], ['AI themes', 'Agentic AI & Enterprise Frontier; Sovereign AI & National Capability'], ['Startups', 'STARTUPS NORTH STAR LATAM: LATAM 100, AI 100, Supernova'], ['Admission', 'Professionals only, 18+; pre-register at gitexlatam.com']],
+        pt: [['O quê', 'GITEX AI LATAM 2027'], ['Quando', '16 e 17 de março de 2027, das 9h às 19h'], ['Onde', 'Anhembi Convention Center, São Paulo, Brasil'], ['Organização', 'KAOUN International (inD, DWTC e Informa); anfitriã: Prefeitura de São Paulo'], ['Temas de IA', 'Agentic AI & Enterprise Frontier; Sovereign AI & National Capability'], ['Startups', 'STARTUPS NORTH STAR LATAM: LATAM 100, AI 100, Supernova'], ['Acesso', 'Só profissionais, maiores de 18; pré-cadastro em gitexlatam.com']],
+      },
+    },
     fecha: '2026-12-15',
     slug: {
       es: 'gitex-ai-latam-2027-sao-paulo',
@@ -665,52 +668,31 @@ A IA não vai esperar a região entrar em acordo. As regras também não.`,
     cuerpo: {
       es: `**GITEX AI LATAM** (también llamada GITEX LATAM) tendrá su edición 2027 el **16 y 17 de marzo de 2027**, de 9:00 a 19:00, en el **Anhembi Convention Center** (Distrito Anhembi) de **São Paulo, Brasil**, según el sitio oficial del evento.
 
-## Datos clave
-
-- Organiza: KAOUN International, filial de inD, empresa del Dubai World Trade Centre (DWTC) e Informa. Anfitrión: Ayuntamiento de São Paulo.
-- Temas de IA: "Agentic AI & Enterprise Frontier" (IA agéntica y empresas) y "Sovereign AI & National Capability" (IA soberana y capacidad nacional). También habrá ciberseguridad, computación cuántica, centros de datos y fintech.
-- Startups: el programa STARTUPS NORTH STAR LATAM incluye los concursos de pitch LATAM 100, AI 100 y Supernova Startups Pitch Competition.
-- Acceso: solo para profesionales y mayores de 18 años. Los visitantes se preregistran en el sitio con el formulario "Register to Visit" y luego eligen tipo de entrada. Empresas y startups pueden reservar espacio como expositores.
-
 ## Qué no sabemos todavía
 
 El sitio oficial aún no publica cifras de asistentes, expositores ni precios de entradas. Las agregaremos cuando estén disponibles.
 
-## Por qué importa
+## Para quién es
 
-Es una de las ferias de tecnología más grandes del mundo con edición propia en América Latina, y pone la IA en el centro justo cuando los fondos de la región, como Kaszek, apuestan por startups de IA con Brasil y México como mercados principales.`,
+Para startups, inversionistas y equipos de tecnología de empresas de la región. Es una de las ferias de tecnología más grandes del mundo con edición propia en América Latina, y pone la IA en el centro justo cuando los fondos de la región, como Kaszek, apuestan por startups de IA con Brasil y México como mercados principales.`,
       en: `**GITEX AI LATAM** (also called GITEX LATAM) will hold its 2027 edition on **March 16–17, 2027**, from 9 AM to 7 PM, at the **Anhembi Convention Center** (Distrito Anhembi) in **São Paulo, Brazil**, according to the event’s official website.
-
-## Key facts
-
-- Organizer: KAOUN International, an affiliate of inD, a Dubai World Trade Centre (DWTC) Informa company. Host: São Paulo City Hall.
-- AI themes: "Agentic AI & Enterprise Frontier" and "Sovereign AI & National Capability." Cybersecurity, quantum computing, data centers and fintech are also on the program.
-- Startups: the STARTUPS NORTH STAR LATAM program includes the LATAM 100, AI 100 and Supernova Startups Pitch Competition.
-- Admission: trade and business professionals only, 18 and over. Visitors pre-register on the website through the "Register to Visit" form and then pick a ticket type. Companies and startups can book exhibition space.
 
 ## What we don’t know yet
 
 The official site does not yet publish attendance, exhibitor numbers or ticket prices. We will add them when available.
 
-## Why it matters
+## Who it is for
 
-It is one of the world’s largest tech fairs with its own Latin American edition, and it puts AI at the center just as regional funds such as Kaszek bet on AI startups with Brazil and Mexico as their main markets.`,
+Startups, investors and corporate tech teams in the region. It is one of the world’s largest tech fairs with its own Latin American edition, and it puts AI at the center just as regional funds such as Kaszek bet on AI startups with Brazil and Mexico as their main markets.`,
       pt: `O **GITEX AI LATAM** (também chamado GITEX LATAM) terá sua edição 2027 em **16 e 17 de março de 2027**, das 9h às 19h, no **Anhembi Convention Center** (Distrito Anhembi), em **São Paulo**, segundo o site oficial do evento.
-
-## Dados principais
-
-- Organização: KAOUN International, afiliada da inD, empresa do Dubai World Trade Centre (DWTC) e da Informa. Anfitriã: Prefeitura de São Paulo.
-- Temas de IA: "Agentic AI & Enterprise Frontier" (IA agêntica e empresas) e "Sovereign AI & National Capability" (IA soberana e capacidade nacional). Também haverá cibersegurança, computação quântica, data centers e fintech.
-- Startups: o programa STARTUPS NORTH STAR LATAM inclui as competições de pitch LATAM 100, AI 100 e Supernova Startups Pitch Competition.
-- Acesso: apenas para profissionais e maiores de 18 anos. Os visitantes fazem o pré-cadastro no site pelo formulário "Register to Visit" e depois escolhem o tipo de ingresso. Empresas e startups podem reservar espaço como expositoras.
 
 ## O que ainda não sabemos
 
 O site oficial ainda não publica números de público, expositores nem preços de ingressos. Vamos incluí-los quando estiverem disponíveis.
 
-## Por que importa
+## Para quem é
 
-É uma das maiores feiras de tecnologia do mundo com edição própria na América Latina, e coloca a IA no centro justamente quando fundos da região, como a Kaszek, apostam em startups de IA com Brasil e México como principais mercados.`,
+Startups, investidores e equipes de tecnologia de empresas da região. É uma das maiores feiras de tecnologia do mundo com edição própria na América Latina, e coloca a IA no centro justamente quando fundos da região, como a Kaszek, apostam em startups de IA com Brasil e México como principais mercados.`,
     },
     fuentes: [
       { nombre: 'GITEX LATAM (sitio oficial)', url: 'https://www.gitexlatam.com/' },
@@ -724,6 +706,15 @@ O site oficial ainda não publica números de público, expositores nem preços 
     id: 'mitic-paraguay-cursos-ia-gratis',
     seccion: 'empleos',
     tipo: 'NewsArticle',
+    presentacion: 'catalogo',
+    cursos: [
+      { nombre: 'IA Práctica para Principiantes: productividad, calidad y seguridad', horas: 20, area: 'IA' },
+      { nombre: 'IA para Equipos: documentación, procesos y automatización inicial', horas: 20, area: 'IA' },
+      { nombre: 'IA para Productos y Servicios: diseño, seguridad y gobernanza', horas: 20, area: 'IA' },
+      { nombre: 'Ciberseguridad en Aplicaciones Web – OWASP Top 10 (Web)', horas: 30, area: 'Ciberseguridad' },
+      { nombre: 'Ciberseguridad en Aplicaciones Web – OWASP Top 10 (API)', horas: 30, area: 'Ciberseguridad' },
+      { nombre: 'Análisis de Datos con Python II: Marketing Digital para Emprendedores', horas: 20, area: 'Python' },
+    ],
     fecha: '2026-12-15',
     slug: {
       es: 'paraguay-mitic-cursos-gratis-ia-python-ciberseguridad',
@@ -839,6 +830,7 @@ A matéria do La Nación não informa prazos de inscrição, se há certificado,
     id: 'blog-cloudflare-8600-millones-ia',
     seccion: 'blog',
     tipo: 'BlogPosting',
+    presentacion: 'bitacora',
     fecha: '2026-12-15',
     slug: {
       es: 'cloudflare-contrato-8600-millones-empresa-ia',
@@ -872,7 +864,7 @@ Matthew Prince, director general de Cloudflare, dijo que su plataforma Workers e
 
 Las GPU entrenan y ejecutan los modelos. Pero un agente de IA hace mucho más que generar texto: abre páginas, llama a herramientas, ejecuta código y espera respuestas. Ese trabajo alrededor del modelo corre en CPU. Lo vimos esta misma semana: Google dice que su nuevo agente de Gemini ejecuta las tareas web en máquinas virtuales aisladas en su nube. Mientras más agentes haya, más CPU se necesita.
 
-## Nota de transparencia
+## Nota de transparencia (aparte)
 
 Noticias IA está alojado en Cloudflare Pages, en el plan gratuito. No tenemos relación comercial con Cloudflare más allá de eso.`,
       en: `When people talk about AI infrastructure they almost always mean GPUs. That is why Cloudflare’s filing with the SEC on December 14, 2026 stands out: a contract worth **more than US$8.6 billion over seven years** with a "leading U.S.-based AI company," which it did not name, to provide **CPU compute** for AI agent workflows.

@@ -1,15 +1,17 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { LANGS, T } from '../../../lib/i18n.js';
-import { todos, seccionDe, rutaArticulo, rutaArticuloMd, mdAHtml, jsonldArticulo, relacionados, fechaLarga } from '../../../lib/articulos.js';
+import { todos, seccionDe, rutaArticulo, rutaArticuloMd, mdAHtml, jsonldArticulo, jsonldExtra, relacionados, fechaLarga, preguntas, ancla, minutos } from '../../../lib/articulos.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => todos.map((a) => ({ params: { lang, seccion: seccionDe(a).slug[lang], articulo: a.slug[lang] }, props: { a } })));
 }
 const { lang } = Astro.params;
 const { a } = Astro.props;
 const s = seccionDe(a);
+const p = a.presentacion || 'cronica';
 const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaArticulo(l, a)]));
 const rel = relacionados(a, lang);
+const fecha = fechaLarga(a.fecha, lang);
 const breadcrumb = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
@@ -18,16 +20,82 @@ const breadcrumb = {
     { '@type': 'ListItem', position: 3, name: a.titulo[lang] },
   ],
 };
+const filas = a.ficha ? a.ficha.filas[lang] : [];
 ---
-<Base lang={lang} titulo={a.titulo[lang]} descripcion={a.resumen[lang]} alternos={alternos} jsonld={[jsonldArticulo(a, lang), breadcrumb]} mdUrl={rutaArticuloMd(lang, a)}>
-  <article>
-    <p><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></p>
+<Base lang={lang} titulo={a.titulo[lang]} descripcion={a.resumen[lang]} alternos={alternos} jsonld={[jsonldArticulo(a, lang), ...jsonldExtra(a, lang), breadcrumb]} mdUrl={rutaArticuloMd(lang, a)}>
+  <article class={`p-${p}`}>
+    <p class="kicker"><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></p>
     <h1>{a.titulo[lang]}</h1>
-    <p><strong>{a.resumen[lang]}</strong></p>
-    <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fechaLarga(a.fecha, lang)}</time> · {T.redaccion[lang]}</p>
+
+    {p === 'cronica' && (<>
+      <p><strong>{a.resumen[lang]}</strong></p>
+      <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+    </>)}
+
+    {p === 'ficha' && (<>
+      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+      <p>{a.resumen[lang]}</p>
+      <table class="ficha"><caption>{a.ficha.titulo[lang]}</caption><tbody>{filas.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody></table>
+    </>)}
+
+    {p === 'tecnica' && (<>
+      <p><em>{a.resumen[lang]}</em></p>
+      <h2>{a.ficha.titulo[lang]}</h2>
+      <dl>{filas.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
+      <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time></p>
+    </>)}
+
+    {p === 'preguntas' && (<>
+      <p>{a.resumen[lang]}</p>
+      <nav aria-label="FAQ"><ol>{preguntas(a, lang).map((x) => <li><a href={`#${ancla(x.q)}`}>{x.q}</a></li>)}</ol></nav>
+      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+    </>)}
+
+    {p === 'guia' && (<>
+      <p>{a.resumen[lang]}</p>
+      <aside class="caja"><h2>{a.ficha.titulo[lang]}</h2><dl>{filas.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl></aside>
+    </>)}
+
+    {p === 'columna' && (<>
+      <p>{a.resumen[lang]}</p>
+      <blockquote><p>“{a.cita[lang]}”</p></blockquote>
+    </>)}
+
+    {p === 'evento' && (<>
+      <aside class="caja"><h2>{a.ficha.titulo[lang]}</h2><dl>{filas.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl></aside>
+      <p><strong>{a.resumen[lang]}</strong></p>
+    </>)}
+
+    {p === 'catalogo' && (<>
+      <p>{a.resumen[lang]}</p>
+      <table><caption>{T.cursosTitulo[lang]}</caption><thead><tr><th>{T.curso[lang]}</th><th>{T.area[lang]}</th><th>{T.horas[lang]}</th></tr></thead>
+        <tbody>{a.cursos.map((c) => <tr><td>{c.nombre}</td><td>{c.area}</td><td>{c.horas}</td></tr>)}</tbody></table>
+      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+    </>)}
+
+    {p === 'bitacora' && (<>
+      <p><time datetime={a.fecha}>{fecha}</time> · {minutos(a, lang)} {T.lectura[lang]}</p>
+      <p><strong>{a.resumen[lang]}</strong></p>
+    </>)}
+
     <Fragment set:html={mdAHtml(a.cuerpo[lang])} />
+
+    {p === 'columna' && <p>— {T.firma[lang]}, <time datetime={a.fecha}>{fecha}</time></p>}
+    {p === 'guia' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>}
+    {p === 'evento' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time></p>}
+
     <h2>{T.fuentes[lang]}</h2>
     <ol>{a.fuentes.map((f) => <li><a href={f.url} rel="nofollow">{f.nombre}</a></li>)}</ol>
     {rel.length > 0 && (<><h2>{T.relacionados[lang]}</h2><ul>{rel.map((r) => <li><a href={r.url}>{r.nombre}</a></li>)}</ul></>)}
   </article>
 </Base>
+<style>
+  .kicker{font-family:system-ui,sans-serif;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+  .ficha th{width:30%;background:#f5f5f5}
+  .caja{border:1px solid #ccc;padding:.2rem 1rem;margin:1rem 0;background:#fafafa}
+  dt{font-weight:bold}dd{margin:0 0 .4rem 0}
+  blockquote{border-left:4px solid #111;margin:1rem 0;padding-left:1rem;font-size:1.25rem;font-style:italic}
+  .p-columna h1{font-style:italic}
+  .p-bitacora h1{font-family:system-ui,sans-serif}
+  caption{text-align:left;font-weight:bold;padding:.3rem 0}
+</style>
