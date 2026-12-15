@@ -110,7 +110,7 @@ export function jsonldExtra(a, lang) {
   }
   if (a.presentacion === 'comparativa' && a.oferta) {
     const o = a.oferta;
-    extra.push({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: o.nombre, applicationCategory: 'BusinessApplication', operatingSystem: o.sistema, publisher: { '@type': 'Organization', name: 'OpenAI' },
+    extra.push({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: o.nombre, applicationCategory: 'BusinessApplication', operatingSystem: o.sistema, publisher: { '@type': 'Organization', name: o.empresa || 'OpenAI' },
       offers: o.planes.map(([n, usd]) => ({ '@type': 'Offer', name: n, price: usd, priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: usd, priceCurrency: 'USD', billingDuration: 'P1M' } })) });
   }
   if (a.presentacion === 'ranking') extra.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: a.ranking.titulo[lang], inLanguage: HTML_LANG[lang], url, itemListElement: a.ranking.filas[lang].map(([g, p], i) => ({ '@type': 'ListItem', position: i + 1, name: `${g}: ${p}` })) });
