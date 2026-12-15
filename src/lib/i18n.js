@@ -1,0 +1,54 @@
+export const LANGS = ['es', 'en', 'pt'];
+export const HTML_LANG = { es: 'es-MX', en: 'en', pt: 'pt-BR' };
+
+export const SECCIONES = [
+  { id: 'noticias', slug: { es: 'noticias', en: 'news', pt: 'noticias' }, nombre: { es: 'Noticias', en: 'News', pt: 'Notícias' } },
+  { id: 'herramientas', slug: { es: 'herramientas', en: 'tools', pt: 'ferramentas' }, nombre: { es: 'Herramientas', en: 'Tools', pt: 'Ferramentas' } },
+  { id: 'startups', slug: { es: 'startups-y-empresas', en: 'startups-and-companies', pt: 'startups-e-empresas' }, nombre: { es: 'Startups y empresas', en: 'Startups and companies', pt: 'Startups e empresas' } },
+  { id: 'investigacion', slug: { es: 'investigacion', en: 'research', pt: 'pesquisa' }, nombre: { es: 'Investigación', en: 'Research', pt: 'Pesquisa' } },
+  { id: 'tutoriales', slug: { es: 'tutoriales', en: 'tutorials', pt: 'tutoriais' }, nombre: { es: 'Tutoriales', en: 'Tutorials', pt: 'Tutoriais' } },
+  { id: 'opinion', slug: { es: 'opinion', en: 'opinion', pt: 'opiniao' }, nombre: { es: 'Opinión', en: 'Opinion', pt: 'Opinião' } },
+  { id: 'eventos', slug: { es: 'eventos', en: 'events', pt: 'eventos' }, nombre: { es: 'Eventos', en: 'Events', pt: 'Eventos' } },
+  { id: 'empleos', slug: { es: 'empleos-y-cursos', en: 'jobs-and-courses', pt: 'empregos-e-cursos' }, nombre: { es: 'Empleos y cursos', en: 'Jobs and courses', pt: 'Empregos e cursos' } },
+  { id: 'blog', slug: { es: 'blog', en: 'blog', pt: 'blog' }, nombre: { es: 'Blog', en: 'Blog', pt: 'Blog' } },
+];
+
+export const IA_EN = { es: 'ia-en', en: 'ai-in', pt: 'ia-em' };
+
+export const T = {
+  sitio: { es: 'Noticias IA', en: 'Noticias IA', pt: 'Noticias IA' },
+  lema: {
+    es: 'Periódico de desarrollo de tecnología de inteligencia artificial en América.',
+    en: 'Newspaper on artificial intelligence technology development in the Americas.',
+    pt: 'Jornal sobre desenvolvimento de tecnologia de inteligência artificial nas Américas.',
+  },
+  portada: { es: 'Portada', en: 'Home', pt: 'Capa' },
+  iaEn: { es: 'IA en', en: 'AI in', pt: 'IA em' },
+  mexico: { es: 'México', en: 'Mexico', pt: 'México' },
+  sinPublicaciones: { es: 'Aún no hay publicaciones en esta sección.', en: 'No articles in this section yet.', pt: 'Ainda não há publicações nesta seção.' },
+  actualizado: { es: 'Actualizado', en: 'Updated', pt: 'Atualizado' },
+  fuente: { es: 'Fuente', en: 'Source', pt: 'Fonte' },
+  dato: { es: 'Dato', en: 'Data', pt: 'Dado' },
+  valor: { es: 'Valor', en: 'Value', pt: 'Valor' },
+  capital: { es: 'Capital', en: 'Capital', pt: 'Capital' },
+  poblacion: { es: 'Población (2020)', en: 'Population (2020)', pt: 'População (2020)' },
+  claveInegi: { es: 'Clave de entidad INEGI', en: 'INEGI state code', pt: 'Código INEGI do estado' },
+  pendiente: { es: 'En recopilación', en: 'Being compiled', pt: 'Em levantamento' },
+  empresasTi: { es: 'Empresas de software y servicios de cómputo', en: 'Software and computing services companies', pt: 'Empresas de software e serviços de computação' },
+  universidades: { es: 'Universidades con carreras de IA y datos', en: 'Universities with AI and data programs', pt: 'Universidades com cursos de IA e dados' },
+  eventos: { es: 'Eventos y comunidades de IA', en: 'AI events and communities', pt: 'Eventos e comunidades de IA' },
+  herramientas: { es: 'Herramientas de IA recomendadas', en: 'Recommended AI tools', pt: 'Ferramentas de IA recomendadas' },
+  patrocinado: {
+    es: 'Algunos enlaces son de afiliado: si compras, el sitio recibe una comisión sin costo extra para ti.',
+    en: 'Some links are affiliate links: if you buy, the site earns a commission at no extra cost to you.',
+    pt: 'Alguns links são de afiliado: se você comprar, o site recebe uma comissão sem custo extra.',
+  },
+  preguntas: { es: 'Preguntas frecuentes', en: 'Frequently asked questions', pt: 'Perguntas frequentes' },
+  otrosIdiomas: { es: 'Otros idiomas', en: 'Other languages', pt: 'Outros idiomas' },
+  versionTexto: { es: 'Versión en texto (Markdown)', en: 'Text version (Markdown)', pt: 'Versão em texto (Markdown)' },
+  estados: { es: 'Estados', en: 'States', pt: 'Estados' },
+};
+
+export const ACTUALIZADO = '2026-12-15';
+
+export const fmt = (n, lang) => new Intl.NumberFormat(HTML_LANG[lang]).format(n);

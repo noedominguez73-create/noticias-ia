@@ -1,0 +1,12 @@
+[
+ {"id":"synthesia","nombre":"Synthesia","url":"https://www.synthesia.io/","afiliado":"",
+  "uso":{"es":"Crear videos con avatares de IA a partir de texto.","en":"Create videos with AI avatars from text.","pt":"Criar vídeos com avatares de IA a partir de texto."}},
+ {"id":"elevenlabs","nombre":"ElevenLabs","url":"https://elevenlabs.io/","afiliado":"",
+  "uso":{"es":"Generar voces y doblaje con IA.","en":"Generate AI voices and dubbing.","pt":"Gerar vozes e dublagem com IA."}},
+ {"id":"jasper","nombre":"Jasper","url":"https://www.jasper.ai/","afiliado":"",
+  "uso":{"es":"Escribir textos de marketing con IA.","en":"Write marketing copy with AI.","pt":"Escrever textos de marketing com IA."}},
+ {"id":"surfer","nombre":"Surfer SEO","url":"https://surferseo.com/","afiliado":"",
+  "uso":{"es":"Optimizar contenido para buscadores con IA.","en":"Optimize content for search with AI.","pt":"Otimizar conteúdo para buscadores com IA."}},
+ {"id":"pictory","nombre":"Pictory","url":"https://pictory.ai/","afiliado":"",
+  "uso":{"es":"Convertir textos y artículos en videos cortos.","en":"Turn text and articles into short videos.","pt":"Transformar textos e artigos em vídeos curtos."}}
+]

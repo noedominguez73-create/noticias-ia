@@ -1,0 +1,20 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { LANGS, T, IA_EN, fmt } from '../../../../lib/i18n.js';
+import { estados, rutaEstado, rutaPais } from '../../../../lib/estado.js';
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang, iaen: IA_EN[lang] } })); }
+const { lang } = Astro.params;
+const titulo = `${T.iaEn[lang]} ${T.mexico[lang]}`;
+const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaPais(l)]));
+const jsonld = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
+  itemListElement: estados.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.nombre, url: new URL(rutaEstado(lang, e.slug), Astro.site).href })),
+}];
+---
+<Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld}>
+  <h1>{titulo}</h1>
+  <table>
+    <thead><tr><th>{T.estados[lang]}</th><th>{T.capital[lang]}</th><th>{T.poblacion[lang]}</th></tr></thead>
+    <tbody>{estados.map((e) => <tr><td><a href={rutaEstado(lang, e.slug)}>{e.nombre}</a></td><td>{e.capital}</td><td>{fmt(e.poblacion, lang)}</td></tr>)}</tbody>
+  </table>
+</Base>
