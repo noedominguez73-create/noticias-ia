@@ -2,13 +2,14 @@
 import Base from '../../../layouts/Base.astro';
 import ListaArticulos from '../../../components/ListaArticulos.astro';
 import { LANGS, SECCIONES, T } from '../../../lib/i18n.js';
-import { deSeccion, rutaArticulo } from '../../../lib/articulos.js';
+import { deSeccion, rutaArticulo, todos } from '../../../lib/articulos.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => SECCIONES.map((s) => ({ params: { lang, seccion: s.slug[lang] }, props: { s } })));
 }
 const { lang } = Astro.params;
 const { s } = Astro.props;
 const lista = deSeccion(s.id);
+const otras = todos.filter((a) => a.seccion !== s.id).slice(0, 6);
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/${s.slug[l]}/`]));
 const jsonld = lista.length ? [{
   '@context': 'https://schema.org', '@type': 'CollectionPage', name: s.nombre[lang], inLanguage: lang,
@@ -17,5 +18,8 @@ const jsonld = lista.length ? [{
 ---
 <Base lang={lang} titulo={s.nombre[lang]} descripcion={`${s.nombre[lang]} · ${T.lema[lang]}`} alternos={alternos} jsonld={jsonld}>
   <h1>{s.nombre[lang]}</h1>
+  <p class="cuenta">{lista.length} {(lista.length === 1 ? T.enEstaSeccion1 : T.enEstaSeccion)[lang]}</p>
   {lista.length ? <ListaArticulos lang={lang} articulos={lista} nivel="h2" /> : <p>{T.sinPublicaciones[lang]}</p>}
+  {otras.length > 0 && (<section><h2>{T.otrasSecciones[lang]}</h2><ListaArticulos lang={lang} articulos={otras} conSeccion /></section>)}
 </Base>
+<style>.cuenta{font-family:system-ui,sans-serif;font-size:.85rem;color:#555}</style>
