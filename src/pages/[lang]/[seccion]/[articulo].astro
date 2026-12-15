@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { LANGS, T } from '../../../lib/i18n.js';
+import { RUTA_QUIENES } from '../../../lib/editorial.js';
 import { todos, seccionDe, rutaArticulo, rutaArticuloMd, mdAHtml, jsonldArticulo, jsonldExtra, relacionados, fechaLarga, preguntas, ancla, minutos } from '../../../lib/articulos.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => todos.map((a) => ({ params: { lang, seccion: seccionDe(a).slug[lang], articulo: a.slug[lang] }, props: { a } })));
@@ -29,11 +30,11 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
 
     {p === 'cronica' && (<>
       <p><strong>{a.resumen[lang]}</strong></p>
-      <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+      <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: Noe Dominguez</p>
     </>)}
 
     {p === 'ficha' && (<>
-      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+      <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: Noe Dominguez</p>
       <p>{a.resumen[lang]}</p>
       <table class="ficha"><caption>{a.ficha.titulo[lang]}</caption><tbody>{filas.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody></table>
     </>)}
@@ -48,7 +49,7 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
     {p === 'preguntas' && (<>
       <p>{a.resumen[lang]}</p>
       <nav aria-label="FAQ"><ol>{preguntas(a, lang).map((x) => <li><a href={`#${ancla(x.q)}`}>{x.q}</a></li>)}</ol></nav>
-      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+      <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: Noe Dominguez</p>
     </>)}
 
     {p === 'guia' && (<>
@@ -70,7 +71,7 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
       <p>{a.resumen[lang]}</p>
       <table><caption>{T.cursosTitulo[lang]}</caption><thead><tr><th>{T.curso[lang]}</th><th>{T.area[lang]}</th><th>{T.horas[lang]}</th></tr></thead>
         <tbody>{a.cursos.map((c) => <tr><td>{c.nombre}</td><td>{c.area}</td><td>{c.horas}</td></tr>)}</tbody></table>
-      <p><time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>
+      <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: Noe Dominguez</p>
     </>)}
 
     {p === 'bitacora' && (<>
@@ -80,8 +81,8 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
 
     <Fragment set:html={mdAHtml(a.cuerpo[lang])} />
 
-    {p === 'columna' && <p>— {T.firma[lang]}, <time datetime={a.fecha}>{fecha}</time></p>}
-    {p === 'guia' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · {T.redaccion[lang]}</p>}
+    {p === 'columna' && <p>— {T.firma[lang]} ({T.editor[lang]}: Noe Dominguez), <time datetime={a.fecha}>{fecha}</time></p>}
+    {p === 'guia' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: Noe Dominguez</p>}
     {p === 'evento' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time></p>}
 
     <h2>{T.fuentes[lang]}</h2>

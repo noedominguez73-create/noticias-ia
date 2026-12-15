@@ -1,5 +1,7 @@
 ---
 import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
+import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
+const INST = { quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' }, politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' }, contacto: { es: 'Contacto', en: 'Contact', pt: 'Contato' } };
 const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
@@ -40,7 +42,7 @@ const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
   <main><slot /></main>
   <footer>
     <p>{T.otrosIdiomas[lang]}: {LANGS.filter((l) => l !== lang && alternos[l]).map((l) => <a href={alternos[l]} hreflang={HTML_LANG[l]} style="margin-right:.6rem">{nombresIdioma[l]}</a>)}</p>
-    <p><a href="/acerca/">Acerca de</a> · <a href="/contacto/">Contacto</a> · NexusTechHub</p>
+    <p><a href={RUTA_QUIENES[lang]}>{INST.quienes[lang]}</a> · <a href={RUTA_POLITICA[lang]}>{INST.politica[lang]}</a> · <a href="/contacto/">{INST.contacto[lang]}</a> · <a href={`mailto:${CORREO}`}>{CORREO}</a> · NexusTech Hub, Ciudad Juárez</p>
     {mdUrl && <p><a href={mdUrl}>{T.versionTexto[lang]}</a> · <a href="/llms.txt">llms.txt</a></p>}
   </footer>
 </body>

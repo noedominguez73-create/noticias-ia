@@ -76,6 +76,7 @@ export const T = {
   cursosTitulo: { es: 'Los cursos de un vistazo', en: 'The courses at a glance', pt: 'Os cursos num relance' },
   firma: { es: 'La redacción de Noticias IA', en: 'The Noticias IA newsroom', pt: 'A redação do Noticias IA' },
   lectura: { es: 'min de lectura', en: 'min read', pt: 'min de leitura' },
+  editor: { es: 'editor', en: 'editor', pt: 'editor' },
   ultimas: { es: 'Últimas publicaciones', en: 'Latest articles', pt: 'Últimas publicações' },
 };
 

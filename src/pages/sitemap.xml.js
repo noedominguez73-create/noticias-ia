@@ -1,11 +1,14 @@
 import { LANGS, SECCIONES, ACTUALIZADO } from '../lib/i18n.js';
 import { estados, rutaEstado, rutaPais as rutaMexico } from '../lib/estado.js';
 import { todos, rutaArticulo } from '../lib/articulos.js';
+import { RUTA_QUIENES, RUTA_POLITICA } from '../lib/editorial.js';
 import { paises, mexico, rutaAmerica, rutaPais, rutaRegion, rutaCiudad } from '../lib/america.js';
 export function GET() {
   const base = 'https://noticias-ia.com';
   const urls = ['/acerca/', '/contacto/', ...LANGS.flatMap((l) => [
     `/${l}/`,
+    RUTA_QUIENES[l],
+    RUTA_POLITICA[l],
     ...SECCIONES.map((s) => `/${l}/${s.slug[l]}/`),
     ...todos.map((a) => rutaArticulo(l, a)),
     rutaAmerica(l),

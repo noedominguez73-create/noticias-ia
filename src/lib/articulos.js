@@ -3,6 +3,7 @@ import paises from '../data/america.json';
 import { SECCIONES, T, HTML_LANG, LANGS } from './i18n.js';
 import { rutaPais, rutaRegion, rutaCiudad, mexico } from './america.js';
 import { rutaPais as rutaMexico } from './estado.js';
+import { EDITOR, ORGANIZACION, RUTA_QUIENES } from './editorial.js';
 
 const BASE = 'https://noticias-ia.com';
 export const seccionDe = (a) => SECCIONES.find((s) => s.id === a.seccion);
@@ -72,8 +73,10 @@ export function jsonldArticulo(a, lang) {
     url,
     mainEntityOfPage: url,
     articleSection: seccionDe(a).nombre[lang],
-    author: { '@type': 'Organization', name: T.redaccion[lang], url: `${BASE}/` },
-    publisher: { '@type': 'NewsMediaOrganization', name: 'Noticias IA', url: `${BASE}/` },
+    author: { '@type': 'Organization', name: T.redaccion[lang], url: `${BASE}${RUTA_QUIENES[lang]}` },
+    editor: EDITOR,
+    publisher: { '@type': 'NewsMediaOrganization', '@id': ORGANIZACION['@id'], name: 'Noticias IA', url: `${BASE}/`, logo: { '@type': 'ImageObject', url: ORGANIZACION.logo } },
+    publishingPrinciples: ORGANIZACION.publishingPrinciples,
     citation: a.fuentes.map((f) => ({ '@type': 'CreativeWork', name: f.nombre, url: f.url })),
     translationOfWork: lang === 'es' ? undefined : { '@type': a.tipo, url: `${BASE}${rutaArticulo('es', a)}` },
   };
@@ -109,7 +112,7 @@ const cursosMd = (a, lang) => a.cursos ? `| ${T.curso[lang]} | ${T.area[lang]} |
 export function markdownArticulo(a, lang) {
   const rel = relacionados(a, lang);
   let md = `# ${a.titulo[lang]}\n\n> ${a.resumen[lang]}\n\n`;
-  md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]}\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
+  md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]} (${T.editor[lang]}: Noe Dominguez)\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
   if (a.cita) md += `> "${a.cita[lang]}"\n\n`;
   md += fichaMd(a, lang) + cursosMd(a, lang);
   md += `${a.cuerpo[lang].trim()}\n\n## ${T.fuentes[lang]}\n\n${a.fuentes.map((f) => `- [${f.nombre}](${f.url})`).join('\n')}\n`;

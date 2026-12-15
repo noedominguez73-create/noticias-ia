@@ -16,6 +16,7 @@ Periódico de desarrollo de tecnología de IA en español, inglés y portugués,
 - `src/lib/america.js`: contenido de las páginas de país, división y ciudad, en HTML y en Markdown.
 - `src/data/herramientas.json`: herramientas de IA. Pon el enlace de afiliado en `afiliado` cuando lo tengas.
 - `src/data/articulos.js`: los artículos (noticias, blog, etc.), cada uno en español, inglés y portugués, con sus fuentes y enlaces a páginas de país o estado. Para publicar uno nuevo, agrega un objeto a la lista; la página, su versión `.md`, la portada, la sección, `llms.txt` y `sitemap.xml` se actualizan solos.
+- `src/lib/editorial.js`: datos del medio y del editor (Quiénes somos, Política editorial, JSON-LD de Organization).
 - `src/lib/articulos.js`: rutas, JSON-LD (NewsArticle, OpinionNewsArticle, BlogPosting, TechArticle) y Markdown de los artículos.
 - `src/lib/i18n.js`: secciones y textos en los tres idiomas.
 - `src/lib/estado.js`: contenido de cada página "IA en [estado]", también en Markdown.
