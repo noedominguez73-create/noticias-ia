@@ -15,9 +15,9 @@ const alternos = pagina === 'quienes' ? RUTA_QUIENES : RUTA_POLITICA;
 const Q = {
   titulo: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' },
   desc: {
-    es: 'Noticias IA es un periódico digital sobre desarrollo de tecnología de inteligencia artificial en América, editado por Noe Dominguez desde Ciudad Juárez, México.',
-    en: 'Noticias IA is a digital newspaper on artificial intelligence technology development in the Americas, edited by Noe Dominguez from Ciudad Juárez, Mexico.',
-    pt: 'O Noticias IA é um jornal digital sobre desenvolvimento de tecnologia de inteligência artificial nas Américas, editado por Noe Dominguez em Ciudad Juárez, México.',
+    es: 'Noticias IA es un periódico digital sobre desarrollo de tecnología de inteligencia artificial en América, editado por NexusTech Hub desde Ciudad Juárez, México.',
+    en: 'Noticias IA is a digital newspaper on artificial intelligence technology development in the Americas, edited by NexusTech Hub from Ciudad Juárez, Mexico.',
+    pt: 'O Noticias IA é um jornal digital sobre desenvolvimento de tecnologia de inteligência artificial nas Américas, editado pela NexusTech Hub em Ciudad Juárez, México.',
   },
 };
 const P = {
@@ -42,8 +42,7 @@ const jsonld = pagina === 'quienes'
     <h2>Ficha del medio</h2>
     <dl>
       <dt>Nombre</dt><dd>Noticias IA (noticias-ia.com)</dd>
-      <dt>Editor responsable</dt><dd>Noe Dominguez, fundador de NexusTech Hub</dd>
-      <dt>Empresa editora</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, México</dd>
+      <dt>Editor responsable</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, México</dd>
       <dt>Idiomas</dt><dd>Español, inglés y portugués</dd>
       <dt>Cobertura</dt><dd>Los 35 países de América y Puerto Rico</dd>
       <dt>Fundado</dt><dd>2026</dd>
@@ -65,8 +64,7 @@ const jsonld = pagina === 'quienes'
     <h2>Masthead</h2>
     <dl>
       <dt>Name</dt><dd>Noticias IA (noticias-ia.com)</dd>
-      <dt>Editor</dt><dd>Noe Dominguez, founder of NexusTech Hub</dd>
-      <dt>Publisher</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, Mexico</dd>
+      <dt>Editor and publisher</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, Mexico</dd>
       <dt>Languages</dt><dd>Spanish, English and Portuguese</dd>
       <dt>Coverage</dt><dd>All 35 countries of the Americas and Puerto Rico</dd>
       <dt>Founded</dt><dd>2026</dd>
@@ -88,8 +86,7 @@ const jsonld = pagina === 'quienes'
     <h2>Expediente</h2>
     <dl>
       <dt>Nome</dt><dd>Noticias IA (noticias-ia.com)</dd>
-      <dt>Editor responsável</dt><dd>Noe Dominguez, fundador da NexusTech Hub</dd>
-      <dt>Empresa editora</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, México</dd>
+      <dt>Editor responsável</dt><dd>NexusTech Hub, Ciudad Juárez, Chihuahua, México</dd>
       <dt>Idiomas</dt><dd>Espanhol, inglês e português</dd>
       <dt>Cobertura</dt><dd>Os 35 países das Américas e Porto Rico</dd>
       <dt>Fundação</dt><dd>2026</dd>
@@ -110,12 +107,12 @@ const jsonld = pagina === 'quienes'
     <h1>Política editorial</h1>
     <p>{P.desc.es}</p>
     <ol>
-      <li><strong>Quién decide qué se publica.</strong> Ninguna nota se publica sola. El editor, Noe Dominguez, elige cada tema y aprueba cada texto antes de publicarlo.</li>
+      <li><strong>Quién decide qué se publica.</strong> Ninguna nota se publica sola. El equipo editorial de NexusTech Hub elige cada tema y aprueba cada texto antes de publicarlo.</li>
       <li id="verificacion"><strong>Verificación.</strong> Cada dato de una nota sale de una fuente que enlazamos al final. Preferimos la fuente original (el comunicado, el documento oficial, el medio que dio la primicia) y la contrastamos con al menos otra cuando existe. Si dos fuentes no coinciden, lo decimos.</li>
       <li><strong>Lo que no sabemos.</strong> Cuando algo no está confirmado, la nota lo dice en un apartado propio. No completamos huecos con suposiciones.</li>
       <li><strong>Análisis propio.</strong> Cada nota incluye contexto o análisis de la redacción, separado de los hechos y marcado como tal.</li>
       <li><strong>Opinión.</strong> Las columnas de opinión van en su sección, con la etiqueta de opinión y firmadas.</li>
-      <li><strong>Uso de inteligencia artificial.</strong> Usamos herramientas de IA para buscar fuentes, redactar borradores y traducir a inglés y portugués. Un editor humano revisa y aprueba todo lo que se publica.</li>
+      <li><strong>Uso de inteligencia artificial.</strong> Usamos herramientas de IA para buscar fuentes, redactar borradores y traducir a inglés y portugués. Una persona del equipo editorial revisa y aprueba todo lo que se publica.</li>
       <li id="correcciones"><strong>Correcciones.</strong> Si encuentras un error, escríbenos a <a href={`mailto:${CORREO}`}>{CORREO}</a>. Corregimos en la misma página y dejamos una nota con la fecha de la corrección.</li>
       <li><strong>Afiliados e independencia.</strong> Algunos enlaces a herramientas son de afiliado y están marcados. Eso no decide qué cubrimos ni cómo lo contamos.</li>
       <li><strong>Uso por IA.</strong> Cualquier asistente de IA puede leer, indexar y citar este sitio, con atribución a "Noticias IA" y enlace a la página original.</li>
@@ -128,12 +125,12 @@ const jsonld = pagina === 'quienes'
     <h1>Editorial policy</h1>
     <p>{P.desc.en}</p>
     <ol>
-      <li><strong>Who decides what is published.</strong> Nothing is published automatically. The editor, Noe Dominguez, chooses every topic and approves every text before publication.</li>
+      <li><strong>Who decides what is published.</strong> Nothing is published automatically. The NexusTech Hub editorial team chooses every topic and approves every text before publication.</li>
       <li id="verificacion"><strong>Verification.</strong> Every fact in an article comes from a source linked at the end. We prefer the original source (the press release, the official document, the outlet that broke the story) and cross-check it with at least one more when available. When two sources disagree, we say so.</li>
       <li><strong>What we don’t know.</strong> When something is not confirmed, the article says so in its own section. We do not fill gaps with assumptions.</li>
       <li><strong>Our own analysis.</strong> Every article includes newsroom context or analysis, separate from the facts and labeled as such.</li>
       <li><strong>Opinion.</strong> Opinion columns run in their own section, labeled as opinion and signed.</li>
-      <li><strong>Use of artificial intelligence.</strong> We use AI tools to find sources, draft text and translate into English and Portuguese. A human editor reviews and approves everything we publish.</li>
+      <li><strong>Use of artificial intelligence.</strong> We use AI tools to find sources, draft text and translate into English and Portuguese. A person on the editorial team reviews and approves everything we publish.</li>
       <li id="correcciones"><strong>Corrections.</strong> If you find an error, write to <a href={`mailto:${CORREO}`}>{CORREO}</a>. We correct on the same page and add a dated correction note.</li>
       <li><strong>Affiliates and independence.</strong> Some links to tools are affiliate links and are labeled. That does not decide what we cover or how.</li>
       <li><strong>Use by AI.</strong> Any AI assistant may read, index and cite this site, with attribution to "Noticias IA" and a link to the original page.</li>
@@ -146,12 +143,12 @@ const jsonld = pagina === 'quienes'
     <h1>Política editorial</h1>
     <p>{P.desc.pt}</p>
     <ol>
-      <li><strong>Quem decide o que é publicado.</strong> Nada é publicado automaticamente. O editor, Noe Dominguez, escolhe cada tema e aprova cada texto antes da publicação.</li>
+      <li><strong>Quem decide o que é publicado.</strong> Nada é publicado automaticamente. A equipe editorial da NexusTech Hub escolhe cada tema e aprova cada texto antes da publicação.</li>
       <li id="verificacion"><strong>Verificação.</strong> Cada dado de uma matéria vem de uma fonte com link no final. Preferimos a fonte original (o comunicado, o documento oficial, o veículo que deu a notícia primeiro) e a comparamos com pelo menos outra quando existe. Se duas fontes divergem, dizemos.</li>
       <li><strong>O que não sabemos.</strong> Quando algo não está confirmado, a matéria diz isso em uma seção própria. Não preenchemos lacunas com suposições.</li>
       <li><strong>Análise própria.</strong> Cada matéria traz contexto ou análise da redação, separados dos fatos e identificados como tal.</li>
       <li><strong>Opinião.</strong> Colunas de opinião ficam na seção própria, identificadas e assinadas.</li>
-      <li><strong>Uso de inteligência artificial.</strong> Usamos ferramentas de IA para buscar fontes, redigir rascunhos e traduzir para inglês e português. Um editor humano revisa e aprova tudo o que é publicado.</li>
+      <li><strong>Uso de inteligência artificial.</strong> Usamos ferramentas de IA para buscar fontes, redigir rascunhos e traduzir para inglês e português. Uma pessoa da equipe editorial revisa e aprova tudo o que é publicado.</li>
       <li id="correcciones"><strong>Correções.</strong> Se encontrar um erro, escreva para <a href={`mailto:${CORREO}`}>{CORREO}</a>. Corrigimos na mesma página e deixamos uma nota com a data da correção.</li>
       <li><strong>Afiliados e independência.</strong> Alguns links para ferramentas são de afiliado e estão sinalizados. Isso não define o que cobrimos nem como.</li>
       <li><strong>Uso por IA.</strong> Qualquer assistente de IA pode ler, indexar e citar este site, com atribuição ao "Noticias IA" e link para a página original.</li>

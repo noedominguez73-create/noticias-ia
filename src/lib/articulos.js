@@ -112,7 +112,7 @@ const cursosMd = (a, lang) => a.cursos ? `| ${T.curso[lang]} | ${T.area[lang]} |
 export function markdownArticulo(a, lang) {
   const rel = relacionados(a, lang);
   let md = `# ${a.titulo[lang]}\n\n> ${a.resumen[lang]}\n\n`;
-  md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]} (${T.editor[lang]}: Noe Dominguez)\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
+  md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]} (${T.editor[lang]}: NexusTech Hub)\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
   if (a.cita) md += `> "${a.cita[lang]}"\n\n`;
   md += fichaMd(a, lang) + cursosMd(a, lang);
   md += `${a.cuerpo[lang].trim()}\n\n## ${T.fuentes[lang]}\n\n${a.fuentes.map((f) => `- [${f.nombre}](${f.url})`).join('\n')}\n`;

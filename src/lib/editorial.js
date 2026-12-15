@@ -6,10 +6,9 @@ export const LINKEDIN = 'https://www.linkedin.com/in/nexustech-hub-0699a2228';
 const BASE = 'https://noticias-ia.com';
 
 export const EDITOR = {
-  '@type': 'Person',
-  name: 'Noe Dominguez',
-  jobTitle: 'Editor',
-  worksFor: { '@type': 'Organization', name: 'NexusTech Hub' },
+  '@type': 'Organization',
+  name: 'NexusTech Hub',
+  address: { '@type': 'PostalAddress', addressLocality: 'Ciudad Juárez', addressRegion: 'Chihuahua', addressCountry: 'MX' },
   sameAs: [LINKEDIN],
   url: `${BASE}${RUTA_QUIENES.es}`,
 };
@@ -25,7 +24,7 @@ export const ORGANIZACION = {
   foundingDate: '2026',
   areaServed: 'Americas',
   knowsLanguage: ['es', 'en', 'pt'],
-  parentOrganization: { '@type': 'Organization', name: 'NexusTech Hub', address: { '@type': 'PostalAddress', addressLocality: 'Ciudad Juárez', addressRegion: 'Chihuahua', addressCountry: 'MX' } },
+  parentOrganization: EDITOR,
   founder: EDITOR,
   publishingPrinciples: `${BASE}${RUTA_POLITICA.es}`,
   correctionsPolicy: `${BASE}${RUTA_POLITICA.es}#correcciones`,
