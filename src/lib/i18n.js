@@ -91,6 +91,7 @@ export const T = {
     bitacora: { es: 'Bitácora', en: 'Log', pt: 'Diário' },
     comparativa: { es: 'Comparativa', en: 'Comparison', pt: 'Comparativo' },
     explicador: { es: 'Explicador', en: 'Explainer', pt: 'Explicador' },
+    ranking: { es: 'Ranking', en: 'Ranking', pt: 'Ranking' },
   },
   minLectura: { es: 'min de lectura', en: 'min read', pt: 'min de leitura' },
   paises: { es: 'Países', en: 'Countries', pt: 'Países' },

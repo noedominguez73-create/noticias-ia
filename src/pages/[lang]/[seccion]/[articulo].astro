@@ -88,6 +88,13 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
       <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: NexusTech Hub</p>
     </>)}
 
+    {p === 'ranking' && (<>
+      <p><strong>{a.resumen[lang]}</strong></p>
+      <table class="ranking"><caption>{a.ranking.titulo[lang]}</caption><thead><tr>{a.ranking.columnas[lang].map((c) => <th>{c}</th>)}</tr></thead>
+        <tbody>{a.ranking.filas[lang].map((f) => <tr>{f.map((c) => <td>{c}</td>)}</tr>)}</tbody></table>
+      <p><time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: NexusTech Hub</p>
+    </>)}
+
     {p === 'bitacora' && (<>
       <p><time datetime={a.fecha}>{fecha}</time> · {minutos(a, lang)} {T.lectura[lang]}</p>
       <p><strong>{a.resumen[lang]}</strong></p>

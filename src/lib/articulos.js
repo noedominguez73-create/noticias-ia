@@ -1,9 +1,13 @@
-import articulos from '../data/articulos.js';
+import base from '../data/articulos.js';
 import paises from '../data/america.json';
 import { SECCIONES, T, HTML_LANG, LANGS } from './i18n.js';
 import { rutaPais, rutaRegion, rutaCiudad, mexico } from './america.js';
 import { rutaPais as rutaMexico } from './estado.js';
 import { EDITOR, ORGANIZACION, RUTA_QUIENES } from './editorial.js';
+
+// Notas extra por sección: cada archivo de src/data/notas/ exporta un arreglo.
+const extras = Object.values(import.meta.glob('../data/notas/*.js', { eager: true })).flatMap((m) => m.default);
+const articulos = [...base, ...extras];
 
 const BASE = 'https://noticias-ia.com';
 export const seccionDe = (a) => SECCIONES.find((s) => s.id === a.seccion);
@@ -104,11 +108,13 @@ export function jsonldExtra(a, lang) {
     const e = a.evento;
     extra.push({ '@context': 'https://schema.org', '@type': 'Event', name: 'GITEX AI LATAM 2027', startDate: e.inicio, endDate: e.fin, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', url: e.web, location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } }, description: a.resumen[lang] });
   }
-  if (a.presentacion === 'comparativa') {
+  if (a.presentacion === 'comparativa' && a.oferta) {
     const o = a.oferta;
     extra.push({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: o.nombre, applicationCategory: 'BusinessApplication', operatingSystem: o.sistema, publisher: { '@type': 'Organization', name: 'OpenAI' },
       offers: o.planes.map(([n, usd]) => ({ '@type': 'Offer', name: n, price: usd, priceCurrency: 'USD', priceSpecification: { '@type': 'UnitPriceSpecification', price: usd, priceCurrency: 'USD', billingDuration: 'P1M' } })) });
   }
+  if (a.presentacion === 'ranking') extra.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: a.ranking.titulo[lang], inLanguage: HTML_LANG[lang], url, itemListElement: a.ranking.filas[lang].map(([g, p], i) => ({ '@type': 'ListItem', position: i + 1, name: `${g}: ${p}` })) });
+  if (a.modelo) extra.push({ '@context': 'https://schema.org', '@type': 'SoftwareSourceCode', name: a.modelo.nombre, codeRepository: a.modelo.repo, license: a.modelo.licencia, author: { '@type': 'Organization', name: a.modelo.autor } });
   if (a.presentacion === 'catalogo') extra.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: a.titulo[lang], itemListElement: a.cursos.map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Course', name: c.nombre, inLanguage: 'es', isAccessibleForFree: true, provider: { '@type': 'GovernmentOrganization', name: 'MITIC Paraguay', url: 'https://cursos.gov.py/' }, timeRequired: `PT${c.horas}H` } })) });
   return extra;
 }
@@ -122,6 +128,7 @@ export function markdownArticulo(a, lang) {
   md += `- ${T.seccion[lang]}: ${seccionDe(a).nombre[lang]}\n- ${T.publicado[lang]}: ${a.fecha}\n- ${T.autor[lang]}: ${T.redaccion[lang]} (${T.editor[lang]}: NexusTech Hub)\n- URL: ${BASE}${rutaArticulo(lang, a)}\n\n`;
   if (a.cita) md += `> "${a.cita[lang]}"\n\n`;
   if (a.sabemos) md += `## ${T.loQueSabemos[lang]}\n\n${a.sabemos[lang].map((x) => `- ${x}`).join('\n')}\n\n## ${T.loQueFalta[lang]}\n\n${a.noSabemos[lang].map((x) => `- ${x}`).join('\n')}\n\n`;
+  if (a.ranking) md += `## ${a.ranking.titulo[lang]}\n\n| ${a.ranking.columnas[lang].join(' | ')} |\n|---|---|---|\n${a.ranking.filas[lang].map((f) => `| ${f.join(' | ')} |`).join('\n')}\n\n`;
   md += fichaMd(a, lang) + cursosMd(a, lang);
   md += `${a.cuerpo[lang].trim()}\n\n## ${T.fuentes[lang]}\n\n${a.fuentes.map((f) => `- [${f.nombre}](${f.url})`).join('\n')}\n`;
   if (rel.length) md += `\n## ${T.relacionados[lang]}\n\n${rel.map((r) => `- [${r.nombre}](${BASE}${r.url})`).join('\n')}\n`;
