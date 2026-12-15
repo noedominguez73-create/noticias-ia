@@ -4163,14 +4163,78 @@
   "censo": {
    "nombre": "INEC Costa Rica, Censo 2022 (estimación de población)",
    "anio": 2022,
-   "url": "https://inec.cr/"
+   "url": "https://admin.inec.cr/sites/default/files/2023-07/rePoblacResultadosGenerales_Estimacion_poblacion_vivienda_2022.pdf"
   },
   "slug": {
    "es": "costa-rica",
    "en": "costa-rica",
    "pt": "costa-rica"
   },
-  "regiones": []
+  "regiones": [
+   {
+    "slug": "san-jose",
+    "nombre": "San José",
+    "capital": "San José",
+    "poblacion": 1601167,
+    "ciudades": []
+   },
+   {
+    "slug": "alajuela",
+    "nombre": "Alajuela",
+    "capital": "Alajuela",
+    "poblacion": 1035464,
+    "ciudades": []
+   },
+   {
+    "slug": "cartago",
+    "nombre": "Cartago",
+    "capital": "Cartago",
+    "poblacion": 545092,
+    "ciudades": []
+   },
+   {
+    "slug": "heredia",
+    "nombre": "Heredia",
+    "capital": "Heredia",
+    "poblacion": 479117,
+    "ciudades": []
+   },
+   {
+    "slug": "guanacaste",
+    "nombre": "Guanacaste",
+    "capital": "Liberia",
+    "poblacion": 412808,
+    "ciudades": []
+   },
+   {
+    "slug": "puntarenas",
+    "nombre": "Puntarenas",
+    "capital": "Puntarenas",
+    "poblacion": 500166,
+    "ciudades": []
+   },
+   {
+    "slug": "limon",
+    "nombre": "Limón",
+    "capital": "Limón",
+    "poblacion": 470383,
+    "ciudades": []
+   }
+  ],
+  "tipo": {
+   "es": [
+    "provincia",
+    "provincias"
+   ],
+   "en": [
+    "province",
+    "provinces"
+   ],
+   "pt": [
+    "província",
+    "províncias"
+   ]
+  }
  },
  {
   "id": "cu",
@@ -4203,16 +4267,255 @@
   "capital": "Santo Domingo",
   "poblacion": 10760028,
   "censo": {
-   "nombre": "ONE, X Censo Nacional de Población y Vivienda 2022 (resultados preliminares)",
+   "nombre": "ONE, X Censo Nacional de Población y Vivienda 2022 (Boletín censal 26)",
    "anio": 2022,
-   "url": "https://one.gob.do/noticias/2023/one-informa-los-primeros-resultados-preliminares-del-x-censo-nacional-de-poblacion-y-vivienda/"
+   "url": "https://www.one.gob.do/media/0hqd0f5b/bolet%C3%ADn-censal-26.pdf"
   },
   "slug": {
    "es": "republica-dominicana",
    "en": "dominican-republic",
    "pt": "republica-dominicana"
   },
-  "regiones": []
+  "regiones": [
+   {
+    "slug": "distrito-nacional",
+    "nombre": "Distrito Nacional",
+    "capital": "Santo Domingo de Guzmán",
+    "poblacion": 1029110,
+    "ciudades": []
+   },
+   {
+    "slug": "azua",
+    "nombre": "Azua",
+    "capital": "Azua de Compostela",
+    "poblacion": 236478,
+    "ciudades": []
+   },
+   {
+    "slug": "baoruco",
+    "nombre": "Baoruco",
+    "capital": "Neiba",
+    "poblacion": 108717,
+    "ciudades": []
+   },
+   {
+    "slug": "barahona",
+    "nombre": "Barahona",
+    "capital": "Santa Cruz de Barahona",
+    "poblacion": 200884,
+    "ciudades": []
+   },
+   {
+    "slug": "dajabon",
+    "nombre": "Dajabón",
+    "capital": "Dajabón",
+    "poblacion": 74809,
+    "ciudades": []
+   },
+   {
+    "slug": "duarte",
+    "nombre": "Duarte",
+    "capital": "San Francisco de Macorís",
+    "poblacion": 308353,
+    "ciudades": []
+   },
+   {
+    "slug": "elias-pina",
+    "nombre": "Elías Piña",
+    "capital": "Comendador",
+    "poblacion": 64615,
+    "ciudades": []
+   },
+   {
+    "slug": "el-seibo",
+    "nombre": "El Seibo",
+    "capital": "Santa Cruz de El Seibo",
+    "poblacion": 99168,
+    "ciudades": []
+   },
+   {
+    "slug": "espaillat",
+    "nombre": "Espaillat",
+    "capital": "Moca",
+    "poblacion": 233636,
+    "ciudades": []
+   },
+   {
+    "slug": "independencia",
+    "nombre": "Independencia",
+    "capital": "Jimaní",
+    "poblacion": 60692,
+    "ciudades": []
+   },
+   {
+    "slug": "la-altagracia",
+    "nombre": "La Altagracia",
+    "capital": "Salvaleón de Higüey",
+    "poblacion": 446060,
+    "ciudades": []
+   },
+   {
+    "slug": "la-romana",
+    "nombre": "La Romana",
+    "capital": "La Romana",
+    "poblacion": 287915,
+    "ciudades": []
+   },
+   {
+    "slug": "la-vega",
+    "nombre": "La Vega",
+    "capital": "Concepción de La Vega",
+    "poblacion": 442720,
+    "ciudades": []
+   },
+   {
+    "slug": "maria-trinidad-sanchez",
+    "nombre": "María Trinidad Sánchez",
+    "capital": "Nagua",
+    "poblacion": 156633,
+    "ciudades": []
+   },
+   {
+    "slug": "monte-cristi",
+    "nombre": "Monte Cristi",
+    "capital": "San Fernando de Monte Cristi",
+    "poblacion": 123519,
+    "ciudades": []
+   },
+   {
+    "slug": "pedernales",
+    "nombre": "Pedernales",
+    "capital": "Pedernales",
+    "poblacion": 34375,
+    "ciudades": []
+   },
+   {
+    "slug": "peravia",
+    "nombre": "Peravia",
+    "capital": "Baní",
+    "poblacion": 209372,
+    "ciudades": []
+   },
+   {
+    "slug": "puerto-plata",
+    "nombre": "Puerto Plata",
+    "capital": "San Felipe de Puerto Plata",
+    "poblacion": 338354,
+    "ciudades": []
+   },
+   {
+    "slug": "hermanas-mirabal",
+    "nombre": "Hermanas Mirabal",
+    "capital": "Salcedo",
+    "poblacion": 96442,
+    "ciudades": []
+   },
+   {
+    "slug": "samana",
+    "nombre": "Samaná",
+    "capital": "Santa Bárbara de Samaná",
+    "poblacion": 111990,
+    "ciudades": []
+   },
+   {
+    "slug": "san-cristobal",
+    "nombre": "San Cristóbal",
+    "capital": "San Cristóbal",
+    "poblacion": 688828,
+    "ciudades": []
+   },
+   {
+    "slug": "san-juan",
+    "nombre": "San Juan",
+    "capital": "San Juan de la Maguana",
+    "poblacion": 244668,
+    "ciudades": []
+   },
+   {
+    "slug": "san-pedro-de-macoris",
+    "nombre": "San Pedro de Macorís",
+    "capital": "San Pedro de Macorís",
+    "poblacion": 337145,
+    "ciudades": []
+   },
+   {
+    "slug": "sanchez-ramirez",
+    "nombre": "Sánchez Ramírez",
+    "capital": "Cotuí",
+    "poblacion": 162638,
+    "ciudades": []
+   },
+   {
+    "slug": "santiago",
+    "nombre": "Santiago",
+    "capital": "Santiago de los Caballeros",
+    "poblacion": 1074684,
+    "ciudades": []
+   },
+   {
+    "slug": "santiago-rodriguez",
+    "nombre": "Santiago Rodríguez",
+    "capital": "San Ignacio de Sabaneta",
+    "poblacion": 64635,
+    "ciudades": []
+   },
+   {
+    "slug": "valverde",
+    "nombre": "Valverde",
+    "capital": "Mao",
+    "poblacion": 183738,
+    "ciudades": []
+   },
+   {
+    "slug": "monsenor-nouel",
+    "nombre": "Monseñor Nouel",
+    "capital": "Bonao",
+    "poblacion": 195547,
+    "ciudades": []
+   },
+   {
+    "slug": "monte-plata",
+    "nombre": "Monte Plata",
+    "capital": "Monte Plata",
+    "poblacion": 205499,
+    "ciudades": []
+   },
+   {
+    "slug": "hato-mayor",
+    "nombre": "Hato Mayor",
+    "capital": "Hato Mayor del Rey",
+    "poblacion": 100134,
+    "ciudades": []
+   },
+   {
+    "slug": "san-jose-de-ocoa",
+    "nombre": "San José de Ocoa",
+    "capital": "San José de Ocoa",
+    "poblacion": 69081,
+    "ciudades": []
+   },
+   {
+    "slug": "santo-domingo",
+    "nombre": "Santo Domingo",
+    "capital": "Santo Domingo Este",
+    "poblacion": 2769589,
+    "ciudades": []
+   }
+  ],
+  "tipo": {
+   "es": [
+    "provincia",
+    "provincias"
+   ],
+   "en": [
+    "province",
+    "provinces"
+   ],
+   "pt": [
+    "província",
+    "províncias"
+   ]
+  }
  },
  {
   "id": "ht",

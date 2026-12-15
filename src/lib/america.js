@@ -1,5 +1,6 @@
 import paises from '../data/america.json';
 import estadosMx from '../data/estados.json';
+import municipiosMx from '../data/municipios-mx.json';
 import herramientas from '../data/herramientas.json';
 import { T, IA_EN, LANGS, fmt, ACTUALIZADO, HTML_LANG } from './i18n.js';
 import { enlaceHerramienta, FUENTE_CENSO } from './estado.js';
@@ -17,8 +18,22 @@ export const rutaRegionMd = (lang, p, r) => `${rutaPais(lang, p)}${r.slug}.md`;
 export const rutaCiudad = (lang, p, r, c) => `${rutaRegion(lang, p, r)}${c.slug}/`;
 export const rutaCiudadMd = (lang, p, r, c) => `${rutaRegion(lang, p, r)}${c.slug}.md`;
 
+// México: sus estados viven en estados.json (páginas propias); aquí solo se arma
+// para las páginas de municipios, que usan las mismas funciones que las ciudades.
+export const mexico = {
+  id: 'mx',
+  nombre: { es: 'México', en: 'Mexico', pt: 'México' },
+  slug: { es: 'mexico', en: 'mexico', pt: 'mexico' },
+  tipo: { es: ['estado', 'estados'], en: ['state', 'states'], pt: ['estado', 'estados'] },
+  censo: { nombre: FUENTE_CENSO.nombre, anio: 2020, url: FUENTE_CENSO.url },
+  regiones: estadosMx.map((e) => ({
+    slug: e.slug, nombre: e.nombre, capital: e.capital, poblacion: e.poblacion,
+    ciudades: municipiosMx.filter((m) => m.estado === e.slug).map(({ slug, nombre, poblacion }) => ({ slug, nombre, poblacion })),
+  })),
+};
+
 // Rankings calculados una vez
-for (const p of paises) {
+for (const p of [...paises, mexico]) {
   const orden = [...p.regiones].sort((a, b) => b.poblacion - a.poblacion);
   orden.forEach((r, i) => { r.lugar = i + 1; });
   p.ordenRegiones = orden;
@@ -31,9 +46,9 @@ for (const p of paises) {
 
 // Cómo se llama cada división ("un estado", "una provincia"...)
 const TIPO = {
-  es: { us: 'un estado', ca: 'una provincia o territorio', br: 'un estado', co: 'un departamento', pe: 'un departamento', cl: 'una región', ec: 'una provincia', bo: 'un departamento', ar: 'una provincia', ve: 'un estado', uy: 'un departamento', py: 'un departamento', gt: 'un departamento', pa: 'una provincia', gy: 'una región administrativa', jm: 'una parroquia' },
-  en: { us: 'a state', ca: 'a province or territory', br: 'a state', co: 'a department', pe: 'a department', cl: 'a region', ec: 'a province', bo: 'a department', ar: 'a province', ve: 'a state', uy: 'a department', py: 'a department', gt: 'a department', pa: 'a province', gy: 'an administrative region', jm: 'a parish' },
-  pt: { us: 'um estado', ca: 'uma província ou território', br: 'uma unidade da federação', co: 'um departamento', pe: 'um departamento', cl: 'uma região', ec: 'uma província', bo: 'um departamento', ar: 'uma província', ve: 'um estado', uy: 'um departamento', py: 'um departamento', gt: 'um departamento', pa: 'uma província', gy: 'uma região administrativa', jm: 'uma paróquia' },
+  es: { us: 'un estado', ca: 'una provincia o territorio', br: 'un estado', co: 'un departamento', pe: 'un departamento', cl: 'una región', ec: 'una provincia', bo: 'un departamento', ar: 'una provincia', ve: 'un estado', uy: 'un departamento', py: 'un departamento', gt: 'un departamento', pa: 'una provincia', gy: 'una región administrativa', jm: 'una parroquia', do: 'una provincia', cr: 'una provincia' },
+  en: { us: 'a state', ca: 'a province or territory', br: 'a state', co: 'a department', pe: 'a department', cl: 'a region', ec: 'a province', bo: 'a department', ar: 'a province', ve: 'a state', uy: 'a department', py: 'a department', gt: 'a department', pa: 'a province', gy: 'an administrative region', jm: 'a parish', do: 'a province', cr: 'a province' },
+  pt: { us: 'um estado', ca: 'uma província ou território', br: 'uma unidade da federação', co: 'um departamento', pe: 'um departamento', cl: 'uma região', ec: 'uma província', bo: 'um departamento', ar: 'uma província', ve: 'um estado', uy: 'um departamento', py: 'um departamento', gt: 'um departamento', pa: 'uma província', gy: 'uma região administrativa', jm: 'uma paróquia', do: 'uma província', cr: 'uma província' },
 };
 const ESPECIAL = {
   'us/district-of-columbia': { es: 'el distrito federal', en: 'the federal district', pt: 'o distrito federal' },
@@ -43,20 +58,21 @@ const ESPECIAL = {
   'ar/ciudad-autonoma-de-buenos-aires': { es: 'la ciudad autónoma y capital', en: 'the autonomous city and capital', pt: 'a cidade autônoma e capital' },
   've/distrito-capital': { es: 'el Distrito Capital', en: 'the Capital District', pt: 'o Distrito Capital' },
   've/dependencias-federales': { es: 'el conjunto de islas de las Dependencias Federales', en: 'the island group of the Federal Dependencies', pt: 'o conjunto de ilhas das Dependências Federais' },
+  'do/distrito-nacional': { es: 'el Distrito Nacional', en: 'the National District', pt: 'o Distrito Nacional' },
   'py/asuncion': { es: 'la capital', en: 'the capital', pt: 'a capital' },
   'pa/comarca-guna-yala': { es: 'una comarca indígena', en: 'an indigenous region (comarca)', pt: 'uma comarca indígena' },
   'pa/comarca-embera-wounaan': { es: 'una comarca indígena', en: 'an indigenous region (comarca)', pt: 'uma comarca indígena' },
   'pa/comarca-ngabe-bugle': { es: 'una comarca indígena', en: 'an indigenous region (comarca)', pt: 'uma comarca indígena' },
 };
 const tipoRegion = (p, r, lang) => (ESPECIAL[`${p.id}/${r.slug}`] || {})[lang] || TIPO[lang][p.id];
-const esMunicipio = (p) => p.id === 'ca';
+const esMunicipio = (p) => p.id === 'ca' || p.id === 'mx';
 const etiquetaCiudades = (p, lang) => (esMunicipio(p) ? T.municipios[lang] : T.ciudades[lang]);
 const fuenteCiudades = (p) => p.censoCiudades || p.censo;
 
 const EN_THE = new Set(['us', 'do', 'bs']);
 const conArticulo = (p, lang) => (lang === 'en' && EN_THE.has(p.id) ? `the ${p.nombre.en}` : p.nombre[lang]);
-const PT_ART = { us: 'os', ca: 'o', br: 'o', co: 'a', pe: 'o', cl: 'o', ec: 'o', bo: 'a', ar: 'a', ve: 'a', uy: 'o', py: 'o', gt: 'a', pa: 'o', gy: 'a', jm: 'a', ni: 'a', cr: 'a', do: 'a', ht: 'o', bs: 'as', dm: 'a' };
-const PT_DE = Object.fromEntries(paises.map((p) => { const a = PT_ART[p.id]; return [p.id, a ? `d${a} ${p.nombre.pt}` : `de ${p.nombre.pt}`]; }));
+const PT_ART = { us: 'os', ca: 'o', br: 'o', co: 'a', pe: 'o', cl: 'o', ec: 'o', bo: 'a', ar: 'a', ve: 'a', uy: 'o', py: 'o', gt: 'a', pa: 'o', gy: 'a', jm: 'a', ni: 'a', cr: 'a', do: 'a', ht: 'o', bs: 'as', dm: 'a', mx: 'o' };
+const PT_DE = Object.fromEntries([...paises, mexico].map((p) => { const a = PT_ART[p.id]; return [p.id, a ? `d${a} ${p.nombre.pt}` : `de ${p.nombre.pt}`]; }));
 const PT_EM = Object.fromEntries(paises.map((p) => { const a = PT_ART[p.id]; return [p.id, a ? `n${a} ${p.nombre.pt}` : `em ${p.nombre.pt}`]; }));
 const PT_SUJ = (p) => { const a = PT_ART[p.id]; const n = p.nombre.pt; return a ? `${a.toUpperCase().slice(0, 1)}${a.slice(1)} ${n}` : n; };
 const alternosDe = (f) => Object.fromEntries(LANGS.map((l) => [l, f(l)]));
@@ -213,8 +229,9 @@ export function contenidoCiudad(p, r, ci, lang) {
   const n = ci.nombre;
   const pob = fmt(ci.poblacion, lang);
   const f = fuenteCiudades(p);
-  const area = dec(ci.areaKm2, lang);
-  const dens = dec(ci.poblacion / ci.areaKm2, lang);
+  const conArea = typeof ci.areaKm2 === 'number';
+  const area = conArea ? dec(ci.areaKm2, lang) : '';
+  const dens = conArea ? dec(ci.poblacion / ci.areaKm2, lang) : '';
   const pr = pct(ci.poblacion, r.poblacion, lang);
   const M = p.totalCiudades;
   const mun = esMunicipio(p);
@@ -223,33 +240,33 @@ export function contenidoCiudad(p, r, ci, lang) {
     es: {
       titulo: `Inteligencia artificial en ${n}, ${r.nombre} (${P})`,
       descripcion: `Datos sobre inteligencia artificial en ${n}, ${r.nombre}: población oficial, superficie, densidad y herramientas de IA.`,
-      resumen: `${n} es ${mun ? 'un municipio' : 'una ciudad'} de ${r.nombre}, ${P}, con ${pob} habitantes según ${f.nombre}. Su superficie terrestre es de ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} en la fuente)` : ''}, con una densidad de ${dens} habitantes por km². Concentra el ${pr} % de la población de ${r.nombre} y ocupa el lugar ${ci.lugar} entre ${M} ${mun ? 'municipios' : 'ciudades'} de ${P} ${mun ? 'incluidos' : 'incluidas'} en este sitio.`,
+      resumen: `${n} es ${mun ? 'un municipio' : 'una ciudad'} de ${r.nombre}, ${P}, con ${pob} habitantes según ${f.nombre}.${conArea ? ` Su superficie terrestre es de ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} en la fuente)` : ''}, con una densidad de ${dens} habitantes por km².` : ''} Concentra el ${pr} % de la población de ${r.nombre} y ocupa el lugar ${ci.lugar} entre ${M} ${mun ? 'municipios' : 'ciudades'} de ${P} ${mun ? 'incluidos' : 'incluidas'} en este sitio.`,
       faq: [
         [`¿Cuántos habitantes tiene ${n}?`, `${n} tiene ${pob} habitantes según ${f.nombre}.`],
         [`¿En qué ${p.tipo.es[0]} está ${n}?`, `${n} está en ${r.nombre}, ${P}. La capital de ${r.nombre} es ${r.capital}.`],
-        [`¿Qué superficie tiene ${n}?`, `${n} tiene ${area} km² de superficie terrestre, con ${dens} habitantes por km².`],
+        ...(conArea ? [[`¿Qué superficie tiene ${n}?`, `${n} tiene ${area} km² de superficie terrestre, con ${dens} habitantes por km².`]] : []),
         [`¿Qué herramientas de IA se pueden usar en ${n}?`, `Herramientas en línea como ${tools} funcionan en ${n} igual que en el resto de ${P}.`],
       ],
     },
     en: {
       titulo: `Artificial intelligence in ${n}, ${r.nombre} (${P})`,
       descripcion: `Data on artificial intelligence in ${n}, ${r.nombre}: official population, land area, density and AI tools.`,
-      resumen: `${n} is ${mun ? 'a municipality' : 'a city'} in ${r.nombre}, ${P}, with ${pob} inhabitants according to the ${f.nombre}. Its land area is ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} in the source)` : ''}, a density of ${dens} people per km². It holds ${pr}% of the population of ${r.nombre} and ranks ${ci.lugar} among the ${M} ${mun ? 'municipalities' : 'cities'} of ${Pa} covered on this site.`,
+      resumen: `${n} is ${mun ? 'a municipality' : 'a city'} in ${r.nombre}, ${P}, with ${pob} inhabitants according to the ${f.nombre}.${conArea ? ` Its land area is ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} in the source)` : ''}, a density of ${dens} people per km².` : ''} It holds ${pr}% of the population of ${r.nombre} and ranks ${ci.lugar} among the ${M} ${mun ? 'municipalities' : 'cities'} of ${Pa} covered on this site.`,
       faq: [
         [`What is the population of ${n}?`, `${n} has ${pob} inhabitants according to the ${f.nombre}.`],
         [`Which ${p.tipo.en[0]} is ${n} in?`, `${n} is in ${r.nombre}, ${P}. The capital of ${r.nombre} is ${r.capital}.`],
-        [`What is the land area of ${n}?`, `${n} has a land area of ${area} km², with ${dens} people per km².`],
+        ...(conArea ? [[`What is the land area of ${n}?`, `${n} has a land area of ${area} km², with ${dens} people per km².`]] : []),
         [`Which AI tools can be used in ${n}?`, `Online tools such as ${tools} work in ${n} as in the rest of ${Pa}.`],
       ],
     },
     pt: {
       titulo: `Inteligência artificial em ${n}, ${r.nombre} (${P})`,
       descripcion: `Dados sobre inteligência artificial em ${n}, ${r.nombre}: população oficial, área, densidade e ferramentas de IA.`,
-      resumen: `${n} é ${mun ? 'um município' : 'uma cidade'} de ${r.nombre}, ${P}, com ${pob} habitantes segundo ${f.nombre}. Sua área terrestre é de ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} na fonte)` : ''}, com densidade de ${dens} habitantes por km². Concentra ${pr}% da população de ${r.nombre} e ocupa a posição ${ci.lugar} entre ${M} ${mun ? 'municípios' : 'cidades'} ${PT_DE[p.id]} ${mun ? 'incluídos' : 'incluídas'} neste site.`,
+      resumen: `${n} é ${mun ? 'um município' : 'uma cidade'} de ${r.nombre}, ${P}, com ${pob} habitantes segundo ${f.nombre}.${conArea ? ` Sua área terrestre é de ${area} km²${ci.areaOrig ? ` (${ci.areaOrig} na fonte)` : ''}, com densidade de ${dens} habitantes por km².` : ''} Concentra ${pr}% da população de ${r.nombre} e ocupa a posição ${ci.lugar} entre ${M} ${mun ? 'municípios' : 'cidades'} ${PT_DE[p.id]} ${mun ? 'incluídos' : 'incluídas'} neste site.`,
       faq: [
         [`Quantos habitantes tem ${n}?`, `${n} tem ${pob} habitantes segundo ${f.nombre}.`],
         [`Em qual ${p.tipo.pt[0]} fica ${n}?`, `${n} fica em ${r.nombre}, ${P}. A capital de ${r.nombre} é ${r.capital}.`],
-        [`Qual é a área de ${n}?`, `${n} tem ${area} km² de área terrestre, com ${dens} habitantes por km².`],
+        ...(conArea ? [[`Qual é a área de ${n}?`, `${n} tem ${area} km² de área terrestre, com ${dens} habitantes por km².`]] : []),
         [`Quais ferramentas de IA podem ser usadas em ${n}?`, `Ferramentas online como ${tools} funcionam em ${n} como no resto ${PT_DE[p.id]}.`],
       ],
     },
@@ -260,8 +277,7 @@ export function contenidoCiudad(p, r, ci, lang) {
     [p.tipo[lang][0].replace(/^./, (x) => x.toUpperCase()), r.nombre, null],
     [T.poblacionSimple[lang], pob, f],
     [T.anioCenso[lang], String(f.anio), f],
-    [T.superficie[lang], `${area} km²${ci.areaOrig ? ` (${ci.areaOrig})` : ''}`, f],
-    [T.densidad[lang], dens, calc],
+    ...(conArea ? [[T.superficie[lang], `${area} km²${ci.areaOrig ? ` (${ci.areaOrig})` : ''}`, f], [T.densidad[lang], dens, calc]] : []),
     [`${T.pctRegion[lang]} ${r.nombre}`, `${pr} %`, calc],
   ];
   return { ...textos, tabla, alternos: alternosDe((l) => rutaCiudad(l, p, r, ci)), actualizado: ACTUALIZADO, herramientas };

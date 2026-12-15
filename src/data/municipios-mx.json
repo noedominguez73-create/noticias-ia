@@ -1,0 +1,290 @@
+[
+ {
+  "estado": "baja-california",
+  "slug": "tijuana",
+  "nombre": "Tijuana",
+  "poblacion": 1922523
+ },
+ {
+  "estado": "guanajuato",
+  "slug": "leon",
+  "nombre": "León",
+  "poblacion": 1721215
+ },
+ {
+  "estado": "puebla",
+  "slug": "puebla",
+  "nombre": "Puebla",
+  "poblacion": 1692181
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "ecatepec-de-morelos",
+  "nombre": "Ecatepec de Morelos",
+  "poblacion": 1645352
+ },
+ {
+  "estado": "chihuahua",
+  "slug": "juarez",
+  "nombre": "Juárez",
+  "poblacion": 1512450
+ },
+ {
+  "estado": "jalisco",
+  "slug": "zapopan",
+  "nombre": "Zapopan",
+  "poblacion": 1476491
+ },
+ {
+  "estado": "jalisco",
+  "slug": "guadalajara",
+  "nombre": "Guadalajara",
+  "poblacion": 1385629
+ },
+ {
+  "estado": "nuevo-leon",
+  "slug": "monterrey",
+  "nombre": "Monterrey",
+  "poblacion": 1142994
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "nezahualcoyotl",
+  "nombre": "Nezahualcóyotl",
+  "poblacion": 1077208
+ },
+ {
+  "estado": "baja-california",
+  "slug": "mexicali",
+  "nombre": "Mexicali",
+  "poblacion": 1049792
+ },
+ {
+  "estado": "queretaro",
+  "slug": "queretaro",
+  "nombre": "Querétaro",
+  "poblacion": 1049777
+ },
+ {
+  "estado": "sinaloa",
+  "slug": "culiacan",
+  "nombre": "Culiacán",
+  "poblacion": 1003530
+ },
+ {
+  "estado": "yucatan",
+  "slug": "merida",
+  "nombre": "Mérida",
+  "poblacion": 995129
+ },
+ {
+  "estado": "aguascalientes",
+  "slug": "aguascalientes",
+  "nombre": "Aguascalientes",
+  "poblacion": 948990
+ },
+ {
+  "estado": "chihuahua",
+  "slug": "chihuahua",
+  "nombre": "Chihuahua",
+  "poblacion": 937674
+ },
+ {
+  "estado": "sonora",
+  "slug": "hermosillo",
+  "nombre": "Hermosillo",
+  "poblacion": 936263
+ },
+ {
+  "estado": "san-luis-potosi",
+  "slug": "san-luis-potosi",
+  "nombre": "San Luis Potosí",
+  "poblacion": 911908
+ },
+ {
+  "estado": "quintana-roo",
+  "slug": "benito-juarez",
+  "nombre": "Benito Juárez (Cancún)",
+  "poblacion": 911503
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "toluca",
+  "nombre": "Toluca",
+  "poblacion": 910608
+ },
+ {
+  "estado": "coahuila",
+  "slug": "saltillo",
+  "nombre": "Saltillo",
+  "poblacion": 879958
+ },
+ {
+  "estado": "michoacan",
+  "slug": "morelia",
+  "nombre": "Morelia",
+  "poblacion": 849053
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "naucalpan-de-juarez",
+  "nombre": "Naucalpan de Juárez",
+  "poblacion": 834434
+ },
+ {
+  "estado": "guerrero",
+  "slug": "acapulco-de-juarez",
+  "nombre": "Acapulco de Juárez",
+  "poblacion": 779566
+ },
+ {
+  "estado": "jalisco",
+  "slug": "tlajomulco-de-zuniga",
+  "nombre": "Tlajomulco de Zúñiga",
+  "poblacion": 727750
+ },
+ {
+  "estado": "coahuila",
+  "slug": "torreon",
+  "nombre": "Torreón",
+  "poblacion": 720848
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "chimalhuacan",
+  "nombre": "Chimalhuacán",
+  "poblacion": 705193
+ },
+ {
+  "estado": "tamaulipas",
+  "slug": "reynosa",
+  "nombre": "Reynosa",
+  "poblacion": 704767
+ },
+ {
+  "estado": "durango",
+  "slug": "durango",
+  "nombre": "Durango",
+  "poblacion": 688697
+ },
+ {
+  "estado": "jalisco",
+  "slug": "san-pedro-tlaquepaque",
+  "nombre": "San Pedro Tlaquepaque",
+  "poblacion": 687127
+ },
+ {
+  "estado": "tabasco",
+  "slug": "centro",
+  "nombre": "Centro (Villahermosa)",
+  "poblacion": 683607
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "tlalnepantla-de-baz",
+  "nombre": "Tlalnepantla de Baz",
+  "poblacion": 672202
+ },
+ {
+  "estado": "nuevo-leon",
+  "slug": "apodaca",
+  "nombre": "Apodaca",
+  "poblacion": 656464
+ },
+ {
+  "estado": "nuevo-leon",
+  "slug": "guadalupe",
+  "nombre": "Guadalupe",
+  "poblacion": 643143
+ },
+ {
+  "estado": "veracruz",
+  "slug": "veracruz",
+  "nombre": "Veracruz",
+  "poblacion": 607209
+ },
+ {
+  "estado": "chiapas",
+  "slug": "tuxtla-gutierrez",
+  "nombre": "Tuxtla Gutiérrez",
+  "poblacion": 604147
+ },
+ {
+  "estado": "guanajuato",
+  "slug": "irapuato",
+  "nombre": "Irapuato",
+  "poblacion": 592953
+ },
+ {
+  "estado": "jalisco",
+  "slug": "tonala",
+  "nombre": "Tonalá",
+  "poblacion": 569913
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "cuautitlan-izcalli",
+  "nombre": "Cuautitlán Izcalli",
+  "poblacion": 555163
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "tecamac",
+  "nombre": "Tecámac",
+  "poblacion": 547503
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "ixtapaluca",
+  "nombre": "Ixtapaluca",
+  "poblacion": 542211
+ },
+ {
+  "estado": "tamaulipas",
+  "slug": "matamoros",
+  "nombre": "Matamoros",
+  "poblacion": 541979
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "atizapan-de-zaragoza",
+  "nombre": "Atizapán de Zaragoza",
+  "poblacion": 523674
+ },
+ {
+  "estado": "guanajuato",
+  "slug": "celaya",
+  "nombre": "Celaya",
+  "poblacion": 521169
+ },
+ {
+  "estado": "estado-de-mexico",
+  "slug": "tultitlan",
+  "nombre": "Tultitlán",
+  "poblacion": 516341
+ },
+ {
+  "estado": "sinaloa",
+  "slug": "mazatlan",
+  "nombre": "Mazatlán",
+  "poblacion": 501441
+ },
+ {
+  "estado": "veracruz",
+  "slug": "xalapa",
+  "nombre": "Xalapa",
+  "poblacion": 488531
+ },
+ {
+  "estado": "nuevo-leon",
+  "slug": "general-escobedo",
+  "nombre": "General Escobedo",
+  "poblacion": 481213
+ },
+ {
+  "estado": "nuevo-leon",
+  "slug": "juarez",
+  "nombre": "Juárez",
+  "poblacion": 471523
+ }
+]
