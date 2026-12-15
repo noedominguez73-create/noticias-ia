@@ -61,6 +61,7 @@ export const T = {
   superficie: { es: 'Superficie terrestre', en: 'Land area', pt: 'Área terrestre' },
   densidad: { es: 'Densidad (hab./km²)', en: 'Density (people/km²)', pt: 'Densidade (hab./km²)' },
   calculo: { es: 'Cálculo propio con datos del censo', en: 'Own calculation from census data', pt: 'Cálculo próprio com dados do censo' },
+  lugarAmerica: { es: 'Lugar por población en América', en: 'Population rank in the Americas', pt: 'Posição por população nas Américas' },
   divisiones: { es: 'Divisiones', en: 'Divisions', pt: 'Divisões' },
 };
 
