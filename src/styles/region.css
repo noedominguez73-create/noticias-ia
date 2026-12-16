@@ -176,3 +176,106 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
   .rg-sol .rg-cab{background:none}
   .rg-datos .rg-cab{background-image:none}
 }
+
+/* ===== Acomodo distinto por periódico (no solo colores) ===== */
+main > .rg-in{display:flex;flex-direction:column}
+main > .rg-in > *{min-width:0}
+
+/* Monterrey: titular gigante en mayúsculas, noticias en 3 columnas con filete */
+.rg-industrial .rg-h1{text-transform:uppercase;font-size:clamp(1.8rem,5vw,3.2rem);letter-spacing:-.01em}
+.rg-industrial .rg-local{grid-template-columns:1fr 1fr 1fr}
+.rg-industrial .rg-hero{grid-column:1/-1;background:#24292e;color:#fff;border-left:0;border-top:8px solid var(--acento)}
+.rg-industrial .rg-hero .rg-res{color:#c3c8cd}
+.rg-industrial .rg-lista{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:0 1.5rem}
+.rg-industrial .rg-lista li:first-child{padding-top:.7rem}
+
+/* Guadalajara: periódico clásico centrado, notas en columnas de texto */
+.rg-clasica .rg-h1,.rg-clasica .rg-intro{text-align:center;margin-left:auto;margin-right:auto}
+.rg-clasica .rg-h1{font-weight:700;font-style:italic}
+.rg-clasica .rg-bloque > h2{text-align:center}
+.rg-clasica .rg-local{grid-template-columns:1fr}
+.rg-clasica .rg-hero{background:none;border:0;border-bottom:1px solid var(--tinta);text-align:center;padding:0 0 1.2rem}
+.rg-clasica .rg-hero strong{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700}
+.rg-clasica .rg-lista{columns:3 16rem;column-rule:1px solid var(--linea);column-gap:2rem}
+.rg-clasica .rg-lista li{break-inside:avoid}
+.rg-clasica .rg-lista a{font-family:var(--titulo);font-weight:700}
+.rg-clasica .rg-num{display:block;columns:2 20rem;column-rule:1px solid var(--linea);column-gap:2rem}
+.rg-clasica .rg-num li{break-inside:avoid}
+
+/* Bajío: revista, intro con letra capital y notas en tarjetas de color */
+.rg-revista .rg-h1{font-style:italic;font-weight:700;font-size:clamp(2rem,5vw,3rem)}
+.rg-revista .rg-intro{font-size:1.1rem;color:var(--tinta)}
+.rg-revista .rg-intro{border-left:6px solid var(--banda);padding-left:1rem;font-style:italic}
+.rg-revista .rg-num{grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
+.rg-revista .rg-num li{display:block;background:var(--tarjeta);border:0;border-top:5px solid var(--banda);padding:1rem}
+.rg-revista .rg-num li::before{display:block;font-style:italic;font-size:2rem;margin-bottom:.3rem}
+
+/* Tijuana: página nocturna completa con tarjetas de borde neón */
+body.rg-nocturna{--papel:#0b1120 !important;--tinta:#e8eefc !important;--acento:#ff5fa2 !important;--tarjeta:#121b30}
+.rg-nocturna .rg-hero{background:#121b30;border:1px solid #00c2d1;border-left:6px solid var(--acento);box-shadow:0 0 18px rgba(0,194,209,.18)}
+.rg-nocturna .rg-num li{border:1px solid #23314f;padding:.7rem;margin:.25rem 0;background:#0f1729}
+.rg-nocturna .rg-bloque > h2{border-bottom:1px solid #00c2d1}
+.rg-nocturna thead th{background:#00c2d1;color:#0b1120}
+.rg-nocturna .rg-red a{border-color:#23314f;background:#0f1729}
+
+/* Juárez: noticia principal a la derecha y lista a la izquierda, como boletín */
+.rg-sello .rg-local{grid-template-columns:1fr 1.4fr}
+.rg-sello .rg-hero{order:2;background:none;border:3px solid var(--tinta);box-shadow:6px 6px 0 var(--acento)}
+.rg-sello .rg-lista{order:1}
+.rg-sello .rg-lista li{border-bottom:2px dashed var(--linea)}
+.rg-sello .rg-h1{text-transform:uppercase;font-size:clamp(1.7rem,4.5vw,2.7rem)}
+.rg-sello .rg-num li::before{content:"#" counter(n);font-size:1.1rem}
+
+/* Yucatán: tarjetas redondas, el dato de la región antes que México */
+.rg-suave #datos{order:1}
+.rg-suave #mexico{order:2}
+.rg-suave #regiones{order:3}
+.rg-suave .rg-h1{color:var(--acento)}
+.rg-suave .rg-num{grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:.8rem}
+.rg-suave .rg-num li{display:block;border:0;border-radius:16px;background:var(--tarjeta);padding:1rem 1.1rem}
+.rg-suave .rg-num li::before{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--banda);color:#fff;font-size:1rem;margin-bottom:.5rem}
+.rg-suave table{border-radius:14px;overflow:hidden}
+.rg-suave thead th{background:var(--acento)}
+
+/* CDMX: lo último de México como una línea del metro con estaciones */
+.rg-metro .rg-h1{font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.04em;max-width:none}
+.rg-metro .rg-num{display:block;position:relative;padding-left:2.4rem}
+.rg-metro .rg-num::before{content:"";position:absolute;left:.85rem;top:.6rem;bottom:.6rem;width:8px;border-radius:4px;background:var(--acento)}
+.rg-metro .rg-num li{display:block;border:0;padding:.55rem 0;position:relative}
+.rg-metro .rg-num li::before{content:"";position:absolute;left:-1.95rem;top:.75rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--papel);border:4px solid var(--tinta)}
+.rg-metro .rg-num a{font-weight:700;font-size:1.05rem}
+
+/* Querétaro: todo como tabla de datos, México en filas numeradas */
+.rg-datos .rg-h1{font-family:var(--titulo);font-weight:700;letter-spacing:-.04em}
+.rg-datos .rg-local{grid-template-columns:1fr;gap:0}
+.rg-datos .rg-hero{background:none;border:1px solid var(--linea);border-left:4px solid var(--acento);font-family:var(--titulo)}
+.rg-datos .rg-lista li,.rg-datos .rg-num li{font-family:var(--titulo);font-size:.92rem}
+.rg-datos .rg-lista{border:1px solid var(--linea);border-top:0}
+.rg-datos .rg-lista li{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:.55rem .8rem}
+.rg-datos .rg-lista li:first-child{padding-top:.55rem}
+.rg-datos .rg-num{display:block;border:1px solid var(--linea)}
+.rg-datos .rg-num li{grid-template-columns:3rem 1fr;padding:.5rem .8rem}
+.rg-datos .rg-num li:nth-child(odd){background:var(--tarjeta)}
+.rg-datos .rg-num li::before{font-size:.95rem;font-weight:700}
+
+/* Puebla: una sola columna centrada, como un plato de talavera */
+.rg-talavera main > .rg-in{max-width:46rem;align-items:stretch}
+.rg-talavera .rg-h1,.rg-talavera .rg-intro{text-align:center}
+.rg-talavera .rg-h1{color:var(--acento);font-weight:700}
+.rg-talavera .rg-num{display:block}
+.rg-talavera .rg-num li{grid-template-columns:2.6rem 1fr}
+.rg-talavera .rg-num li::before{display:inline-grid;place-items:center;width:2rem;height:2rem;border:2px solid var(--acento);border-radius:50%;font-size:.95rem;color:var(--acento)}
+.rg-talavera .rg-red{grid-template-columns:repeat(auto-fill,minmax(13rem,1fr))}
+.rg-talavera .rg-red a{text-align:center;border:2px solid var(--acento);border-radius:6px}
+
+/* Sonora: franja de sol con la noticia principal a todo lo ancho */
+.rg-sol .rg-local{grid-template-columns:1fr}
+.rg-sol .rg-hero{border:0;background:linear-gradient(110deg,#c25e00,#e0a100);color:#fff;padding:2rem 1.8rem;border-radius:4px}
+.rg-sol .rg-hero .rg-sec,.rg-sol .rg-hero .rg-res{color:#fff3d6}
+.rg-sol .rg-hero strong{font-size:clamp(1.6rem,4vw,2.5rem)}
+.rg-sol .rg-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));gap:0 1.5rem}
+.rg-sol .rg-lista li:first-child{padding-top:.7rem}
+.rg-sol .rg-num li::before{content:"☀";color:#e0a100}
+.rg-sol #mexico{order:3}
+.rg-sol #datos{order:2}
+.rg-sol #regiones{order:4}
