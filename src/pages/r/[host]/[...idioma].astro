@@ -1,0 +1,166 @@
+---
+// Portada de cada periódico regional de IA (p. ej. https://monterrey.noticias-ia.com/).
+// Se genera en dist/r/<host>/ (español), /en/ y /pt/; Cloudflare la sirve en el subdominio
+// con una regla de reescritura. Todos los enlaces son absolutos. Sin JavaScript.
+import css from '../../../styles/region.css?raw';
+import {
+  regiones, LANGS, HTML_LANG, hostDe, urlRegion, prefijo, nombreSitio, urlNota, urlEstado, urlCiudad,
+  notasLocales, notasNacionales, estadosDe, ciudadesDe, poblacionRegion, seccionDe, fmt, PRINCIPAL, MX,
+} from '../../../lib/regiones.js';
+import { todos } from '../../../lib/articulos.js';
+import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../../../lib/editorial.js';
+import { FUENTE_CENSO } from '../../../lib/estado.js';
+
+export function getStaticPaths() {
+  return regiones.flatMap((r) => LANGS.map((lang) => ({ params: { host: hostDe(r), idioma: lang === 'es' ? undefined : lang }, props: { r, lang } })));
+}
+const { r, lang } = Astro.props;
+const t = r.tema;
+const sitio = nombreSitio(r);
+const zona = r.zona[lang];
+const locales = notasLocales(r);
+const [uno, ...resto] = locales;
+const nacionales = notasNacionales(r);
+const estados = estadosDe(r);
+const ciudades = ciudadesDe(r);
+const otras = regiones.filter((x) => x.id !== r.id);
+const canonical = urlRegion(r, lang);
+const fecha = new Date(`${todos[0].fecha}T12:00:00Z`).toLocaleDateString(HTML_LANG[lang], { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const nombreEstado = (slug) => estados.find((e) => e.slug === slug)?.nombre;
+
+const X = {
+  titulo: { es: `Inteligencia artificial en ${zona}`, en: `Artificial intelligence in ${zona}`, pt: `Inteligência artificial em ${zona}` },
+  lema: { es: `El periódico de inteligencia artificial de ${zona}`, en: `The artificial intelligence newspaper for ${zona}`, pt: `O jornal de inteligência artificial de ${zona}` },
+  intro: {
+    es: `${sitio} reúne las noticias de inteligencia artificial que tienen que ver con ${zona}, lo más importante de la IA en México y los datos básicos de sus ciudades. Cada nota enlaza a su versión completa con fuentes en Noticias IA.`,
+    en: `${sitio} collects the artificial intelligence news that involves ${zona}, the most important AI stories in Mexico and basic data on its cities. Every story links to its full sourced version on Noticias IA.`,
+    pt: `${sitio} reúne as notícias de inteligência artificial ligadas a ${zona}, o mais importante da IA no México e os dados básicos das suas cidades. Cada notícia leva à versão completa, com fontes, no Noticias IA.`,
+  },
+  local: r.local || { es: `Noticias de ${r.nombre}`, en: `${r.nombre} news`, pt: `Notícias de ${r.nombre}` },
+  vacio: {
+    es: `Todavía no publicamos noticias de IA ligadas a ${zona}. Cuando las haya, aparecerán aquí primero. Mientras, abajo está lo más reciente de la IA en México.`,
+    en: `We have not yet published AI news tied to ${zona}. When we do, it will appear here first. Meanwhile, the latest AI news from Mexico is below.`,
+    pt: `Ainda não publicamos notícias de IA ligadas a ${zona}. Quando houver, aparecerão aqui primeiro. Enquanto isso, abaixo está o mais recente da IA no México.`,
+  },
+  mexico: { es: 'IA en México', en: 'AI in Mexico', pt: 'IA no México' },
+  datos: { es: 'La región en datos', en: 'The region in numbers', pt: 'A região em dados' },
+  estado: { es: 'Estado', en: 'State', pt: 'Estado' },
+  ciudad: { es: 'Ciudad', en: 'City', pt: 'Cidade' },
+  capital: { es: 'Capital', en: 'Capital', pt: 'Capital' },
+  pob: { es: 'Población (2020)', en: 'Population (2020)', pt: 'População (2020)' },
+  total: { es: 'Total', en: 'Total', pt: 'Total' },
+  fuente: { es: 'Fuente', en: 'Source', pt: 'Fonte' },
+  otras: { es: 'Otros periódicos de IA', en: 'Other AI newspapers', pt: 'Outros jornais de IA' },
+  todo: { es: 'Toda la república', en: 'All of Mexico', pt: 'Todo o México' },
+  america: { es: 'Toda América', en: 'All the Americas', pt: 'Todas as Américas' },
+  portada: { es: 'Portada', en: 'Front page', pt: 'Capa' },
+  saltar: { es: 'Ir al contenido', en: 'Skip to content', pt: 'Ir para o conteúdo' },
+  menu: { es: 'Menú', en: 'Menu', pt: 'Menu' },
+  idioma: { es: 'Idioma', en: 'Language', pt: 'Idioma' },
+  quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' },
+  politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' },
+  hecho: { es: `${sitio} es parte de Noticias IA, publicado por NexusTech Hub desde Ciudad Juárez, Chihuahua.`, en: `${sitio} is part of Noticias IA, published by NexusTech Hub from Ciudad Juárez, Chihuahua.`, pt: `${sitio} faz parte do Noticias IA, publicado pela NexusTech Hub em Ciudad Juárez, Chihuahua.` },
+};
+const CORTO = { es: 'ES', en: 'EN', pt: 'PT' };
+const menu = [
+  { href: '#region', txt: X.local[lang] },
+  { href: '#mexico', txt: X.mexico[lang] },
+  { href: '#datos', txt: X.datos[lang] },
+  { href: '#regiones', txt: X.otras[lang] },
+];
+const estilo = `--papel:${t.papel};--tinta:${t.tinta};--acento:${t.acento};--acento-oscuro:${t.acentoOscuro};--banda:${t.banda}`;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: sitio, url: canonical, inLanguage: HTML_LANG[lang], description: X.intro[lang],
+    about: estados.map((e) => ({ '@type': 'AdministrativeArea', name: `${e.nombre}, México` })),
+    isPartOf: { '@type': 'WebSite', name: 'Noticias IA', url: `${PRINCIPAL}/` },
+    publisher: { '@type': 'Organization', name: 'NexusTech Hub', url: `${PRINCIPAL}${RUTA_QUIENES[lang]}` } },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: X.local[lang],
+    itemListElement: [...locales, ...nacionales].map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.titulo[lang], url: urlNota(lang, a) })) },
+];
+---
+<!doctype html>
+<html lang={HTML_LANG[lang]}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{X.titulo[lang]} | {sitio}</title>
+  <meta name="description" content={X.intro[lang]} />
+  <meta name="theme-color" content={t.banda} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={canonical} />
+  {LANGS.map((l) => <link rel="alternate" hreflang={HTML_LANG[l]} href={urlRegion(r, l)} />)}
+  <link rel="alternate" hreflang="x-default" href={urlRegion(r, 'es')} />
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  <style is:inline set:html={css}></style>
+</head>
+<body class={`rg rg-${t.forma} letra-${t.letra}`} style={estilo}>
+  <a class="saltar" href="#contenido">{X.saltar[lang]}</a>
+  <div class="rg-tira" aria-hidden="true"></div>
+  <header class="rg-cab"><div class="rg-in">
+    <p class="rg-fecha">{fecha}</p>
+    <p class="rg-marca"><a href={prefijo(lang)}><span class="rg-ia">IA</span> {r.nombre}</a></p>
+    <p class="rg-lema">{X.lema[lang]}</p>
+    <p class="rg-idiomas" aria-label={X.idioma[lang]}>{LANGS.map((l) => (
+      <a href={prefijo(l)} hreflang={HTML_LANG[l]} aria-current={l === lang ? 'true' : undefined}>{CORTO[l]}</a>
+    ))}</p>
+  </div></header>
+  <nav class="rg-menu" aria-label={X.menu[lang]}><div class="rg-in">
+    {menu.map((m) => <a href={m.href}>{m.txt}</a>)}
+  </div></nav>
+  <main id="contenido"><div class="rg-in">
+    <h1 class="rg-h1">{X.titulo[lang]}</h1>
+    <p class="rg-intro">{X.intro[lang]}</p>
+
+    <section id="region" class="rg-bloque">
+      <h2>{X.local[lang]}</h2>
+      {uno ? (
+        <div class="rg-local">
+          <a class="rg-hero" href={urlNota(lang, uno)}>
+            <span class="rg-sec">{seccionDe(uno).nombre[lang]}</span>
+            <strong>{uno.titulo[lang]}</strong>
+            <span class="rg-res">{uno.resumen[lang]}</span>
+          </a>
+          {resto.length > 0 && <ul class="rg-lista">{resto.slice(0, 6).map((a) => (
+            <li><span class="rg-sec">{seccionDe(a).nombre[lang]}</span><a href={urlNota(lang, a)}>{a.titulo[lang]}</a></li>
+          ))}</ul>}
+        </div>
+      ) : <p class="rg-vacio">{X.vacio[lang]}</p>}
+    </section>
+
+    <section id="mexico" class="rg-bloque">
+      <h2>{X.mexico[lang]}</h2>
+      <ol class="rg-num">{nacionales.map((a) => <li><a href={urlNota(lang, a)}>{a.titulo[lang]}</a></li>)}</ol>
+    </section>
+
+    <section id="datos" class="rg-bloque">
+      <h2>{X.datos[lang]}</h2>
+      <table>
+        <thead><tr><th>{X.estado[lang]}</th><th>{X.capital[lang]}</th><th class="n">{X.pob[lang]}</th></tr></thead>
+        <tbody>
+          {estados.map((e) => <tr><td><a href={urlEstado(lang, e.slug)}>{e.nombre}</a></td><td>{e.capital}</td><td class="n">{fmt(e.poblacion, lang)}</td></tr>)}
+          {estados.length > 1 && <tr><td><strong>{X.total[lang]}</strong></td><td></td><td class="n"><strong>{fmt(poblacionRegion(r), lang)}</strong></td></tr>}
+        </tbody>
+      </table>
+      {ciudades.length > 0 && <table>
+        <thead><tr><th>{X.ciudad[lang]}</th><th>{X.estado[lang]}</th><th class="n">{X.pob[lang]}</th></tr></thead>
+        <tbody>{ciudades.map((c) => <tr><td><a href={urlCiudad(lang, c.estado, c.slug)}>{c.nombre}</a></td><td>{nombreEstado(c.estado)}</td><td class="n">{fmt(c.poblacion, lang)}</td></tr>)}</tbody>
+      </table>}
+      <p class="rg-fuente">{X.fuente[lang]}: <a href={FUENTE_CENSO.url}>{FUENTE_CENSO.nombre}</a>.</p>
+    </section>
+
+    <section id="regiones" class="rg-bloque">
+      <h2>{X.otras[lang]}</h2>
+      <ul class="rg-red">
+        {otras.map((o) => <li><a href={urlRegion(o, lang)}>IA {o.nombre}<small>{o.zona[lang]}</small></a></li>)}
+        <li><a href={`${MX}${prefijo(lang)}`}>IA México<small>{X.todo[lang]}</small></a></li>
+        <li><a href={`${PRINCIPAL}/${lang}/`}>Noticias IA<small>{X.america[lang]}</small></a></li>
+      </ul>
+    </section>
+  </div></main>
+  <footer class="rg-pie"><div class="rg-in">
+    <p class="rg-marca"><span class="rg-ia">IA</span> {r.nombre}</p>
+    <p>{X.hecho[lang]}</p>
+    <p><a href={`${PRINCIPAL}${RUTA_QUIENES[lang]}`}>{X.quienes[lang]}</a> · <a href={`${PRINCIPAL}${RUTA_POLITICA[lang]}`}>{X.politica[lang]}</a> · <a href={`mailto:${CORREO}`}>{CORREO}</a> · <a href="/llms.txt">llms.txt</a></p>
+  </div></footer>
+</body>
+</html>
