@@ -57,6 +57,18 @@ export function coloresDe(id) {
   const [franja, base] = d;
   const n = franja.length;
   const grad = `linear-gradient(90deg,${franja.map((c, i) => `${c} ${((i / n) * 100).toFixed(2)}% ${(((i + 1) / n) * 100).toFixed(2)}%`).join(',')})`;
-  return { acento: ajustar(base, PAPEL, 0), oscuro: ajustar(base, PAPEL_OSC, 255), franja: grad };
+  const mezcla = (a, b, t) => aHex(hex(a).map((v, i) => v * t + hex(b)[i] * (1 - t)));
+  const caja = mezcla(base, '#ffffff', 0.15), cajaOsc = mezcla(base, PAPEL_OSC, 0.2);
+  // El acento se mide contra la caja (el fondo más oscuro donde aparece).
+  const acento = ajustar(base, caja, 0);
+  const oscuro = ajustar(base, cajaOsc, 255);
+  return {
+    acento, oscuro, franja: grad,
+    papel: mezcla(base, '#ffffff', 0.08), caja,
+    papelOsc: mezcla(base, PAPEL_OSC, 0.12), cajaOsc,
+    bandaOsc: mezcla(acento, PAPEL_OSC, 0.55),
+  };
 }
 export const IDS_CON_COLOR = Object.keys(B);
+// Franja chica para la lista de ediciones.
+export const franjaDe = (id) => (B[id] ? coloresDe(id).franja : null);

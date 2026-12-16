@@ -2,11 +2,14 @@
 import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
 import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
 import '../styles/sitio.css';
-import { coloresDe } from '../lib/colores.js';
+import { coloresDe, franjaDe } from '../lib/colores.js';
+import { listaPaises } from '../lib/america.js';
 const INST = { quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' }, politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' }, contacto: { es: 'Contacto', en: 'Contact', pt: 'Contato' } };
 const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl, edicion, edicionUrl, edicionId } = Astro.props;
 const col = edicionId ? coloresDe(edicionId) : null;
-const estiloEd = col ? `--ed-a:${col.acento};--ed-d:${col.oscuro};--ed-franja:${col.franja}` : undefined;
+const estiloEd = col ? `--ed-a:${col.acento};--ed-d:${col.oscuro};--ed-franja:${col.franja};--ed-p:${col.papel};--ed-c:${col.caja};--ed-po:${col.papelOsc};--ed-co:${col.cajaOsc};--ed-bo:${col.bandaOsc}` : undefined;
+const ediciones = listaPaises(lang).sort((a, b) => a.nombre.localeCompare(b.nombre, lang));
+const TODAS = { es: 'América (todas)', en: 'Americas (all)', pt: 'Américas (todas)' };
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
 const ruta = Astro.url.pathname;
@@ -37,7 +40,15 @@ const NAV = { es: 'Secciones', en: 'Sections', pt: 'Seções' };
 <body class={col ? 'edicion-pais' : undefined} style={estiloEd}>
   <a class="saltar" href="#contenido">{SALTAR[lang]}</a>
   <header class="mancheta">
-    <p class="ed"><span>{edicion ? EDICION_DE[lang](edicion) : EDICION[lang]} · <a href={rutaEdiciones}>{CAMBIAR[lang]}</a></span><span>NexusTech Hub · Ciudad Juárez</span></p>
+    <div class="ed"><span class="ed-izq"><span class="ed-actual">{edicion ? EDICION_DE[lang](edicion) : EDICION[lang]}</span>
+      <details class="ediciones">
+        <summary>{CAMBIAR[lang]}</summary>
+        <ul>
+          <li><a href={`/${lang}/`} aria-current={!edicion ? 'page' : undefined}>{TODAS[lang]}</a></li>
+          {ediciones.map((e) => <li><a href={e.url} aria-current={edicionId === e.id ? 'page' : undefined}><span class="mini-franja" style={`background:${franjaDe(e.id)}`}></span>{e.nombre}</a></li>)}
+          <li><a href={rutaEdiciones}>{T.iaAmerica[lang]} →</a></li>
+        </ul>
+      </details></span><span class="ed-casa">NexusTech Hub · Ciudad Juárez</span></div>
     <p class="nombre"><a href={`/${lang}/`}>Noticias <span>IA</span></a></p>
     {edicion && <p class="edicion-sello"><a href={edicionUrl}>{EDICION_DE[lang](edicion)}</a></p>}
     {col && <div class="franja" aria-hidden="true"></div>}
