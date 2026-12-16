@@ -136,3 +136,15 @@ export function markdownArticulo(a, lang) {
   md += `\n${T.otrosIdiomas[lang]}: ${LANGS.filter((l) => l !== lang).map((l) => `${BASE}${rutaArticuloMd(l, a)}`).join(' · ')}\n`;
   return md;
 }
+
+// Notas que mencionan un lugar. México usa pais 'mx' y region = slug del estado.
+const lugarDe = (r) => (r.mx ? { pais: 'mx', region: r.estado } : { pais: r.pais, region: r.region, ciudad: r.ciudad });
+export function notasDe({ pais, region, ciudad }) {
+  const pos = (a) => a.relacionados.findIndex((r) => {
+    const l = lugarDe(r);
+    return l.pais === pais && (!region || l.region === region) && (!ciudad || l.ciudad === ciudad);
+  });
+  // Primero las notas donde el lugar aparece antes en sus relacionados (más centrales), luego por fecha.
+  return todos.map((a) => [a, pos(a)]).filter(([, i]) => i >= 0)
+    .sort((x, y) => x[1] - y[1] || y[0].fecha.localeCompare(x[0].fecha)).map(([a]) => a);
+}

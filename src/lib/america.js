@@ -312,11 +312,19 @@ export function markdownPais(p, lang) {
 // ---------- Resumen continental (incluye México) ----------
 export function listaPaises(lang) {
   const mx = {
-    nombre: T.mexico[lang], url: `${rutaAmerica(lang)}mexico/`, poblacion: estadosMx.reduce((a, e) => a + e.poblacion, 0),
+    id: 'mx', nombre: T.mexico[lang], url: `${rutaAmerica(lang)}mexico/`, poblacion: estadosMx.reduce((a, e) => a + e.poblacion, 0),
     divisiones: estadosMx.length, censo: FUENTE_CENSO,
   };
-  const otros = paises.map((p) => ({ nombre: p.nombre[lang], url: rutaPais(lang, p), poblacion: p.poblacion, divisiones: p.regiones.length, censo: p.censo }));
+  const otros = paises.map((p) => ({ id: p.id, nombre: p.nombre[lang], url: rutaPais(lang, p), poblacion: p.poblacion, divisiones: p.regiones.length, censo: p.censo }));
   return [mx, ...otros].sort((a, b) => b.poblacion - a.poblacion);
 }
+
+// Zona de cada país para agrupar la portada de IA en América.
+export const ZONAS = [
+  { id: 'norte', nombre: { es: 'Norteamérica', en: 'North America', pt: 'América do Norte' }, paises: ['us', 'mx', 'ca'] },
+  { id: 'centro', nombre: { es: 'Centroamérica', en: 'Central America', pt: 'América Central' }, paises: ['gt', 'bz', 'hn', 'sv', 'ni', 'cr', 'pa'] },
+  { id: 'caribe', nombre: { es: 'El Caribe', en: 'The Caribbean', pt: 'Caribe' }, paises: ['cu', 'do', 'ht', 'pr', 'jm', 'tt', 'bs', 'bb', 'lc', 'gd', 'vc', 'ag', 'dm', 'kn'] },
+  { id: 'sur', nombre: { es: 'Sudamérica', en: 'South America', pt: 'América do Sul' }, paises: ['br', 'co', 'ar', 'pe', 've', 'cl', 'ec', 'bo', 'py', 'uy', 'gy', 'sr'] },
+];
 
 export { paises };

@@ -1,0 +1,16 @@
+---
+// Noticias del sitio que mencionan este lugar. Si no hay del lugar exacto,
+// se usan las del nivel de arriba (región o país) y el título lo dice.
+import ListaArticulos from './ListaArticulos.astro';
+import { notasDe } from '../lib/articulos.js';
+const { lang, niveles } = Astro.props; // [{ nombre, filtro }] del más chico al más grande
+const TIT = { es: 'Noticias sobre', en: 'News about', pt: 'Notícias sobre' };
+let nombre = null, lista = [];
+for (const n of niveles) { const l = notasDe(n.filtro); if (l.length) { nombre = n.nombre; lista = l.slice(0, 4); break; } }
+---
+{lista.length > 0 && (
+  <section class="notas-lugar">
+    <h2>{TIT[lang]} {nombre}</h2>
+    <ListaArticulos lang={lang} articulos={lista} conSeccion />
+  </section>
+)}

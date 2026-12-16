@@ -66,12 +66,60 @@ caption{text-align:left;font-weight:700;padding:.3rem 0 .5rem;font-family:var(--
 blockquote{margin:1.4rem 0}
 hr{border:0;border-top:1px solid var(--linea)}
 
-/* Páginas de lugares y de lectura simple: columna cómoda */
-main > article:not([class]),main > h1,main > h1 ~ p,main > h1 ~ table,main > h1 ~ section,main > h1 ~ ul{max-width:var(--lectura);margin-left:auto;margin-right:auto}
-main > article:not([class]) > p:first-child{font-family:var(--sans);font-size:.82rem;color:var(--suave)}
-main > article:not([class]) h1,main > h1{font-size:clamp(1.8rem,4.5vw,2.6rem);margin:.3rem 0 .6rem}
-main > article:not([class]) h2,main > h1 ~ section h2{font-size:1.35rem;border-top:2px solid var(--linea-fuerte);padding-top:.6rem;margin-top:2rem}
-main > article:not([class]) h3{font-size:1.05rem;margin:1.2rem 0 .2rem}
+/* Páginas de lectura simple (institucionales) */
+main > article:not([class]){max-width:var(--lectura);margin:0 auto}
+main > article:not([class]) h1{font-size:clamp(1.8rem,4.5vw,2.6rem);margin:.3rem 0 .6rem}
+main > article:not([class]) h2{font-size:1.35rem;border-top:2px solid var(--linea-fuerte);padding-top:.6rem;margin-top:2rem}
+
+/* ---------- Páginas de lugares (país, estado, ciudad) ---------- */
+.lugar{max-width:var(--lectura);margin:0 auto}
+.lugar .miga{font-family:var(--sans);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--suave);margin:0}
+.lugar .miga a{color:var(--acento);text-decoration:none}
+.lugar .miga a:hover{text-decoration:underline}
+.lugar h1{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.015em;line-height:1.1;margin:.4rem 0 .6rem}
+.lugar h1 + p{font-family:var(--sans);font-size:.82rem;color:var(--suave);margin:0 0 1rem}
+.lugar .entrada{font-size:1.2rem;line-height:1.5;color:var(--suave)}
+.lugar table.datos{border:1px solid var(--linea);border-top:4px solid var(--acento)}
+.lugar table.datos tbody td:first-child{font-weight:700;background:var(--caja);width:34%}
+.lugar > h2{font-size:1.35rem;border-top:2px solid var(--linea-fuerte);padding-top:.6rem;margin-top:2.2rem}
+.lugar > h3{font-size:1.05rem;margin:1.2rem 0 .2rem;color:var(--acento)}
+.lugar > h3 + p{margin-top:0;border-left:2px solid var(--linea);padding-left:.9rem}
+.lugar > ul{padding-left:1.1rem}
+.notas-lugar{background:var(--tarjeta);border:1px solid var(--linea);border-top:4px solid var(--linea-fuerte);padding:.2rem 1.1rem .4rem;margin:1.6rem 0}
+.notas-lugar > h2{font-family:var(--sans);font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;margin:.8rem 0 .2rem}
+.notas-lugar .articulos h3{font-size:1.1rem}
+
+/* ---------- Portada de IA en América ---------- */
+.entrada{font-size:1.15rem;line-height:1.5;color:var(--suave);max-width:var(--lectura)}
+.america{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:2rem;margin-top:1.2rem}
+.zona > h2{font-family:var(--sans);font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;border-top:4px solid var(--linea-fuerte);padding-top:.6rem;margin:1.6rem 0 .8rem;display:flex;justify-content:space-between;gap:1rem}
+.zona:first-child > h2{margin-top:0}
+.zona > h2 span{color:var(--suave);font-weight:400;letter-spacing:.06em}
+.paises-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5rem),1fr));gap:.9rem}
+.paises-grid li{background:var(--tarjeta);border:1px solid var(--linea);padding:.7rem .9rem .8rem;display:flex;flex-direction:column}
+.paises-grid li.con-notas{border-top:3px solid var(--acento)}
+.paises-grid h3{font-size:1.2rem;margin:0}
+.paises-grid .cifras{font-family:var(--sans);font-size:.75rem;color:var(--suave);margin:.15rem 0 .5rem}
+.paises-grid .titular{font-size:.92rem;line-height:1.35;margin:auto 0 0;padding-top:.5rem;border-top:1px solid var(--linea)}
+.paises-grid .titular a{color:var(--tinta);text-decoration:none}
+.paises-grid .titular a:hover{text-decoration:underline}
+.paises-grid .cuantas{display:block;font-family:var(--sans);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--acento);margin-bottom:.15rem}
+.paises-grid .vacio{font-family:var(--sans);font-size:.78rem;color:var(--suave)}
+.ultimo-america{border-left:1px solid var(--linea);padding-left:1.5rem}
+.ultimo-america > h2{font-family:var(--sans);font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;margin:0 0 .4rem;color:var(--acento)}
+.ultimo-america .articulos h3{font-size:1.02rem}
+.ultimo-america .articulos li > p:not([class]){display:none}
+.datos-censo{margin-top:2.5rem}
+.datos-censo > h2{font-family:var(--sans);font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;border-top:4px solid var(--linea-fuerte);padding-top:.6rem}
+.seccion-cab:has(+ .america){border-bottom:0}
+@media (max-width:40rem){
+  .paises-grid{grid-template-columns:1fr 1fr;gap:.6rem}
+  .paises-grid li{padding:.55rem .65rem .6rem}
+  .paises-grid h3{font-size:1rem}
+  .paises-grid .titular{font-size:.82rem}
+  .paises-grid .vacio{display:none}
+}
+@media (max-width:56rem){.america{grid-template-columns:1fr}.ultimo-america{border-left:0;padding-left:0;border-top:4px solid var(--linea-fuerte);padding-top:.6rem}}
 
 /* ---------- Etiqueta de formato (lista y nota) ---------- */
 .formato{--c:var(--f-cronica);display:inline-block;font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid currentColor;border-radius:2px;padding:.05rem .35rem;line-height:1.4}

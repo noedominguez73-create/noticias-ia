@@ -1,4 +1,5 @@
 ---
+import NotasLugar from '../../../../components/NotasLugar.astro';
 import Base from '../../../../layouts/Base.astro';
 import { LANGS, T, IA_EN, fmt } from '../../../../lib/i18n.js';
 import { estados, rutaEstado, rutaPais } from '../../../../lib/estado.js';
@@ -12,10 +13,14 @@ const jsonld = [{
 }];
 ---
 <Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld}>
-  <p><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a> › {T.mexico[lang]}</p>
+  <article class="lugar">
+  <p class="miga"><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a> › {T.mexico[lang]}</p>
   <h1>{titulo}</h1>
+  <NotasLugar lang={lang} niveles={[{ nombre: T.mexico[lang], filtro: { pais: 'mx' } }]} />
+  <h2>{T.estados[lang]}</h2>
   <table>
     <thead><tr><th>{T.estados[lang]}</th><th>{T.capital[lang]}</th><th>{T.poblacion[lang]}</th></tr></thead>
     <tbody>{estados.map((e) => <tr><td><a href={rutaEstado(lang, e.slug)}>{e.nombre}</a></td><td>{e.capital}</td><td>{fmt(e.poblacion, lang)}</td></tr>)}</tbody>
   </table>
+  </article>
 </Base>
