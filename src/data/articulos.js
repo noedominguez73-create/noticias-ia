@@ -247,7 +247,7 @@ O argumento do USTR se apoia no custo da mão de obra mexicana. As fábricas de 
       pt: 'O Skydive, apresentado pela OpenAI em 14 de dezembro de 2026, controla o Mac por voz ou texto e conclui tarefas em cerca de 2 minutos, contra 11 do sistema anterior. Já está disponível no Brasil para usuários Pro, a partir de US$ 100 por mês (cerca de R$ 578).',
     },
     cuerpo: {
-      es: `OpenAI empezó a liberar **Skydive** el 14 de diciembre de 2026 en la app de ChatGPT para Mac. Es un asistente que ve tu pantalla en tiempo real y mueve el cursor y el teclado mientras le hablas o le escribes. Según OpenAI, responde 17 veces más rápido que su uso de computadora anterior y hasta 26 veces más en el modo más veloz. TechCrunch reportó que en ese modo puede hacer unos 300 clics por minuto. Si quieres activarlo, sigue nuestra [guía paso a paso de Skydive](/es/tutoriales/como-usar-openai-skydive-en-mac/).
+      es: `OpenAI empezó a liberar **Skydive** el 14 de diciembre de 2026 en la app de ChatGPT para Mac. Es un asistente que ve tu pantalla en tiempo real y mueve el cursor y el teclado mientras le hablas o le escribes. Según OpenAI, responde 17 veces más rápido en velocidad Predeterminada y 26 veces más en Máxima (solo Pro 500), comparado con su uso de computadora anterior con GPT-6.1 Terra en velocidad Rápida. En la prueba OSWorld 2.1 terminó cada tarea en unos 2 minutos en vez de 11, más de 5 veces más rápido; a una persona le toma en promedio 1.6 horas. TechCrunch reportó que en ese modo puede hacer unos 300 clics por minuto. Si quieres activarlo, sigue nuestra [guía paso a paso de Skydive](/es/tutoriales/como-usar-openai-skydive-en-mac/).
 
 ## Cuánto cuesta en tu moneda
 
@@ -301,7 +301,7 @@ Varios textos dicen que Skydive "funciona con GPT-6.1 Terra". OpenAI no lo afirm
 ## Nuestra lectura
 
 Para una empresa de la región, US$100 al mes por 5 horas semanales es caro como asistente personal, pero puede pagarse solo en trabajo de oficina repetitivo: capturas en sistemas viejos sin API, conciliaciones o reportes que pasan de un programa a otro. Ese tipo de tarea abunda en las áreas administrativas de las maquiladoras de Ciudad Juárez y del norte de México. El límite real hoy es otro: casi todas esas oficinas usan Windows, y Skydive solo corre en Mac.`,
-      en: `OpenAI began rolling out **Skydive** on December 14, 2026, in the ChatGPT app for Mac. It watches your screen in real time and drives the cursor and keyboard while you talk or type. OpenAI says it responds 17 times faster than its previous computer use, and up to 26 times faster on the fastest setting. TechCrunch reported it can make around 300 clicks per minute in that mode. To set it up, see our [step-by-step Skydive guide](/en/tutorials/how-to-use-openai-skydive-on-mac/).
+      en: `OpenAI began rolling out **Skydive** on December 14, 2026, in the ChatGPT app for Mac. It watches your screen in real time and drives the cursor and keyboard while you talk or type. OpenAI says it responds 17 times faster at Default speed and 26 times faster at Max speed (Pro 500 only), compared with its previous computer use with GPT-6.1 Terra at Fast speed. On OSWorld 2.1 it finished each task in about 2 minutes instead of 11, more than 5 times faster; a person takes 1.6 hours on average. TechCrunch reported it can make around 300 clicks per minute in that mode. To set it up, see our [step-by-step Skydive guide](/en/tutorials/how-to-use-openai-skydive-on-mac/).
 
 ## Plans and limits
 
@@ -349,7 +349,7 @@ Several write-ups say Skydive "runs on GPT-6.1 Terra." OpenAI does not say that 
 ## Our take
 
 The speed claim is the story: going from 11 minutes to about 2 on the same benchmark turns computer use from a demo into something you can work alongside. The catch is reach. At US$100 a month and Mac only, it is a tool for professionals and small teams, not for the Windows-based back offices where repetitive data entry is most common.`,
-      pt: `A OpenAI começou a liberar o **Skydive** em 14 de dezembro de 2026 no app do ChatGPT para Mac. Ele vê sua tela em tempo real e controla cursor e teclado enquanto você fala ou digita. Segundo a OpenAI, responde 17 vezes mais rápido que o uso de computador anterior, e até 26 vezes no modo mais veloz. O TechCrunch informou que nesse modo ele faz cerca de 300 cliques por minuto. Para ativar, veja nosso [guia passo a passo do Skydive](/pt/tutoriais/como-usar-openai-skydive-no-mac/).
+      pt: `A OpenAI começou a liberar o **Skydive** em 14 de dezembro de 2026 no app do ChatGPT para Mac. Ele vê sua tela em tempo real e controla cursor e teclado enquanto você fala ou digita. Segundo a OpenAI, responde 17 vezes mais rápido na velocidade Padrão e 26 vezes na Máxima (só no Pro 500), comparado ao uso de computador anterior com o GPT-6.1 Terra na velocidade Rápida. No teste OSWorld 2.1, concluiu cada tarefa em cerca de 2 minutos em vez de 11, mais de 5 vezes mais rápido; uma pessoa leva em média 1,6 hora. O TechCrunch informou que nesse modo ele faz cerca de 300 cliques por minuto. Para ativar, veja nosso [guia passo a passo do Skydive](/pt/tutoriais/como-usar-openai-skydive-no-mac/).
 
 ## Quanto custa em reais
 
@@ -406,6 +406,7 @@ Para uma empresa brasileira, quase R$ 600 por mês por 5 horas semanais é caro 
     },
     fuentes: [
       { nombre: 'OpenAI: Meet Skydive (14/12/2026), anuncio oficial', url: 'https://openai.com/index/meet-skydive/' },
+      { nombre: 'OpenAI: Conoce Skydive (anuncio oficial en español)', url: 'https://openai.com/es-419/index/meet-skydive/' },
       { nombre: 'OpenAI Help Center: About ChatGPT Pro tiers (precios de Pro 100, 200 y 500)', url: 'https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers' },
       { nombre: 'OpenAI Help Center: ChatGPT and OpenAI API supported countries and territories', url: 'https://help.openai.com/en/articles/7947663-supported-countries' },
       { nombre: 'TechCrunch (Tim Fernholz): OpenAI’s Skydive offers high-speed voice-controlled computer use (14/12/2026)', url: 'https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/' },
