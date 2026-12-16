@@ -25,7 +25,7 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
 ---
 <Base lang={lang} titulo={a.titulo[lang]} descripcion={a.resumen[lang]} alternos={alternos} jsonld={[jsonldArticulo(a, lang), ...jsonldExtra(a, lang), breadcrumb]} mdUrl={rutaArticuloMd(lang, a)}>
   <article class={`p-${p}`}>
-    <p class="kicker"><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></p>
+    <p class="kicker"><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a> <span class={`formato f-${p}`}>{T.formatos[p][lang]}</span></p>
     <h1>{a.titulo[lang]}</h1>
 
     {p === 'cronica' && (<>
@@ -100,25 +100,14 @@ const filas = a.ficha ? a.ficha.filas[lang] : [];
       <p><strong>{a.resumen[lang]}</strong></p>
     </>)}
 
-    <Fragment set:html={mdAHtml(a.cuerpo[lang])} />
+    <div class="cuerpo" set:html={mdAHtml(a.cuerpo[lang])} />
 
     {p === 'columna' && <p>— {T.firma[lang]} ({T.editor[lang]}: NexusTech Hub), <time datetime={a.fecha}>{fecha}</time></p>}
     {p === 'guia' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time> · <a href={RUTA_QUIENES[lang]}>{T.redaccion[lang]}</a>, {T.editor[lang]}: NexusTech Hub</p>}
     {p === 'evento' && <p>{T.publicado[lang]}: <time datetime={a.fecha}>{fecha}</time></p>}
 
-    <h2>{T.fuentes[lang]}</h2>
+    <h2 class="fuentes-cab">{T.fuentes[lang]}</h2>
     <ol>{a.fuentes.map((f) => <li><a href={f.url} rel="nofollow">{f.nombre}</a></li>)}</ol>
-    {rel.length > 0 && (<><h2>{T.relacionados[lang]}</h2><ul>{rel.map((r) => <li><a href={r.url}>{r.nombre}</a></li>)}</ul></>)}
+    {rel.length > 0 && (<><h2 class="fuentes-cab">{T.relacionados[lang]}</h2><ul>{rel.map((r) => <li><a href={r.url}>{r.nombre}</a></li>)}</ul></>)}
   </article>
 </Base>
-<style>
-  .kicker{font-family:system-ui,sans-serif;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
-  .ficha th{width:30%;background:#f5f5f5}
-  .caja{border:1px solid #ccc;padding:.2rem 1rem;margin:1rem 0;background:#fafafa}
-  dt{font-weight:bold}dd{margin:0 0 .4rem 0}
-  blockquote{border-left:4px solid #111;margin:1rem 0;padding-left:1rem;font-size:1.25rem;font-style:italic}
-  .p-columna h1{font-style:italic}
-  .p-bitacora h1{font-family:system-ui,sans-serif}
-  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
-  caption{text-align:left;font-weight:bold;padding:.3rem 0}
-</style>

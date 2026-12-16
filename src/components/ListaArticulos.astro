@@ -12,7 +12,7 @@ const H = nivel;
       <li>
         <p class="meta">
           {conSeccion && <><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a> · </>}
-          <span class="formato">{T.formatos[a.presentacion || 'cronica'][lang]}</span> · <time datetime={a.fecha}>{fechaLarga(a.fecha, lang)}</time> · {minutos(a, lang)} {T.minLectura[lang]}
+          <span class={`formato f-${a.presentacion || 'cronica'}`}>{T.formatos[a.presentacion || 'cronica'][lang]}</span> · <time datetime={a.fecha}>{fechaLarga(a.fecha, lang)}</time> · {minutos(a, lang)} {T.minLectura[lang]}
         </p>
         <H><a href={rutaArticulo(lang, a)}>{a.titulo[lang]}</a></H>
         <p>{a.resumen[lang]}</p>
@@ -21,10 +21,3 @@ const H = nivel;
     );
   })}
 </ul>
-<style>
-  .articulos{list-style:none;padding:0}
-  .articulos li{border-top:1px solid #ddd;padding:.8rem 0}
-  .articulos h2,.articulos h3{font-size:1.25rem;margin:.2rem 0}
-  .meta,.lugares{font-family:system-ui,sans-serif;font-size:.8rem;color:#555;margin:.2rem 0}
-  .formato{text-transform:uppercase;letter-spacing:.04em;font-weight:bold}
-</style>

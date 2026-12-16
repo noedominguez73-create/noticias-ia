@@ -17,9 +17,12 @@ const jsonld = lista.length ? [{
 }] : [];
 ---
 <Base lang={lang} titulo={s.nombre[lang]} descripcion={`${s.nombre[lang]} · ${T.lema[lang]}`} alternos={alternos} jsonld={jsonld}>
-  <h1>{s.nombre[lang]}</h1>
-  <p class="cuenta">{lista.length} {(lista.length === 1 ? T.enEstaSeccion1 : T.enEstaSeccion)[lang]}</p>
-  {lista.length ? <ListaArticulos lang={lang} articulos={lista} nivel="h2" /> : <p>{T.sinPublicaciones[lang]}</p>}
-  {otras.length > 0 && (<section><h2>{T.otrasSecciones[lang]}</h2><ListaArticulos lang={lang} articulos={otras} conSeccion /></section>)}
+  <div class="seccion-cab">
+    <h1>{s.nombre[lang]}</h1>
+    <p class="cuenta">{lista.length} {(lista.length === 1 ? T.enEstaSeccion1 : T.enEstaSeccion)[lang]}</p>
+  </div>
+  <div class="seccion-cuerpo">
+    <div class="seccion-lista">{lista.length ? <ListaArticulos lang={lang} articulos={lista} nivel="h2" /> : <p>{T.sinPublicaciones[lang]}</p>}</div>
+    {otras.length > 0 && (<section><h2>{T.otrasSecciones[lang]}</h2><ListaArticulos lang={lang} articulos={otras} conSeccion /></section>)}
+  </div>
 </Base>
-<style>.cuenta{font-family:system-ui,sans-serif;font-size:.85rem;color:#555}</style>
