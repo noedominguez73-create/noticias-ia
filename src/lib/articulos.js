@@ -104,9 +104,10 @@ export function jsonldExtra(a, lang) {
   const extra = [];
   if (a.presentacion === 'preguntas') extra.push({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: HTML_LANG[lang], url, mainEntity: preguntas(a, lang).map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.r } })) });
   if (a.presentacion === 'guia') extra.push({ '@context': 'https://schema.org', '@type': 'HowTo', name: a.titulo[lang], inLanguage: HTML_LANG[lang], url, totalTime: 'PT2M', step: pasos(a, lang).map((t, i) => ({ '@type': 'HowToStep', position: i + 1, text: t })) });
-  if (a.presentacion === 'evento') {
+  if (a.evento) {
     const e = a.evento;
-    extra.push({ '@context': 'https://schema.org', '@type': 'Event', name: 'GITEX AI LATAM 2027', startDate: e.inicio, endDate: e.fin, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', url: e.web, location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } }, description: a.resumen[lang] });
+    const modo = e.modo === 'mixto' ? 'MixedEventAttendanceMode' : 'OfflineEventAttendanceMode';
+    extra.push({ '@context': 'https://schema.org', '@type': 'Event', name: e.nombre || 'GITEX AI LATAM 2027', startDate: e.inicio, endDate: e.fin, eventAttendanceMode: `https://schema.org/${modo}`, eventStatus: 'https://schema.org/EventScheduled', url: e.web, location: { '@type': 'Place', name: e.lugar, address: { '@type': 'PostalAddress', addressLocality: e.ciudad, addressCountry: e.pais } }, description: a.resumen[lang] });
   }
   if (a.presentacion === 'comparativa' && a.oferta) {
     const o = a.oferta;
