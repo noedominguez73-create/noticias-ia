@@ -4,17 +4,29 @@ import { LANGS, SECCIONES, T, IA_EN } from '../../lib/i18n.js';
 import { ORGANIZACION } from '../../lib/editorial.js';
 import { listaPaises } from '../../lib/america.js';
 import ListaArticulos from '../../components/ListaArticulos.astro';
-import { deSeccion } from '../../lib/articulos.js';
+import { deSeccion, todos } from '../../lib/articulos.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const { lang } = Astro.params;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, `/${l}/`]));
 const jsonld = [ORGANIZACION];
+const ULTIMO = { es: 'Lo último', en: 'Latest', pt: 'Últimas' };
+const PORTADA_DE = { es: 'Portada de', en: 'Front page of', pt: 'Capa do' };
+const fechaHoy = new Intl.DateTimeFormat({ es: 'es-MX', en: 'en-US', pt: 'pt-BR' }[lang], { dateStyle: 'full', timeZone: 'America/Mexico_City' }).format(new Date(todos[0].fecha + 'T12:00:00'));
 ---
 <Base lang={lang} titulo={T.portada[lang]} descripcion={T.lema[lang]} alternos={alternos} jsonld={jsonld}>
-  <h1>{T.sitio[lang]}</h1>
-  <p>{T.lema[lang]}</p>
-  {SECCIONES.map((s) => { const lista = deSeccion(s.id).slice(0, 3); return (<section><h2><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h2>{lista.length ? <ListaArticulos lang={lang} articulos={lista} /> : <p>{T.sinPublicaciones[lang]}</p>}</section>); })}
-  <section><h2><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a></h2>
+  <div class="portada-cab">
+    <h1>{PORTADA_DE[lang]} {T.sitio[lang]}</h1>
+    <p>{fechaHoy}</p>
+  </div>
+  <section class="abre">
+    <h2>{ULTIMO[lang]}</h2>
+    <div class="principal"><ListaArticulos lang={lang} articulos={todos.slice(0, 1)} conSeccion /></div>
+    <div class="lateral"><ListaArticulos lang={lang} articulos={todos.slice(1, 6)} conSeccion /></div>
+  </section>
+  <div class="tarjetas">
+    {SECCIONES.map((s) => { const lista = deSeccion(s.id).slice(0, 3); return (<section class={`tarjeta tarjeta-${s.id}`}><h2><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h2>{lista.length ? <ListaArticulos lang={lang} articulos={lista} /> : <p>{T.sinPublicaciones[lang]}</p>}</section>); })}
+  </div>
+  <section class="paises"><h2><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a></h2>
     <ul>{listaPaises(lang).map((p) => <li><a href={p.url}>{p.nombre}</a></li>)}</ul>
   </section>
 </Base>

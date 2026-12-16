@@ -1,10 +1,16 @@
 ---
 import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
 import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
+import '../styles/sitio.css';
 const INST = { quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' }, politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' }, contacto: { es: 'Contacto', en: 'Contact', pt: 'Contato' } };
 const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
+const ruta = Astro.url.pathname;
+const activa = (href) => (href === `/${lang}/` ? ruta === href : ruta.startsWith(href)) ? 'page' : undefined;
+const EDICION = { es: 'Edición América', en: 'Americas edition', pt: 'Edição Américas' };
+const SALTAR = { es: 'Ir al contenido', en: 'Skip to content', pt: 'Ir para o conteúdo' };
+const NAV = { es: 'Secciones', en: 'Sections', pt: 'Seções' };
 ---
 <!doctype html>
 <html lang={HTML_LANG[lang]}>
@@ -21,29 +27,24 @@ const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
   {alternos.es && <link rel="alternate" hreflang="x-default" href={new URL(alternos.es, Astro.site).href} />}
   {mdUrl && <link rel="alternate" type="text/markdown" href={mdUrl} />}
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
-  <style>
-    body{font-family:Georgia,serif;max-width:52rem;margin:0 auto;padding:1rem;line-height:1.55;color:#111}
-    header a,nav a{color:#111}
-    nav{font-family:system-ui,sans-serif;font-size:.9rem;border-block:1px solid #ccc;padding:.4rem 0;margin-bottom:1rem}
-    nav a{margin-right:.8rem}
-    table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:.35rem .5rem;text-align:left}
-    footer{font-family:system-ui,sans-serif;font-size:.85rem;border-top:1px solid #ccc;margin-top:2rem;padding-top:.5rem}
-  </style>
 </head>
 <body>
-  <header>
-    <p><strong><a href={`/${lang}/`}>{T.sitio[lang]}</a></strong> · {T.lema[lang]}</p>
+  <a class="saltar" href="#contenido">{SALTAR[lang]}</a>
+  <header class="mancheta">
+    <p class="ed"><span>{EDICION[lang]} · ES · EN · PT</span><span>NexusTech Hub · Ciudad Juárez</span></p>
+    <p class="nombre"><a href={`/${lang}/`}>Noticias <span>IA</span></a></p>
+    <p class="lema">{T.lema[lang]}</p>
   </header>
-  <nav>
-    <a href={`/${lang}/`}>{T.portada[lang]}</a>
-    {SECCIONES.map((s) => <a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a>)}
-    <a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a>
-  </nav>
-  <main><slot /></main>
-  <footer>
+  <nav class="secciones" aria-label={NAV[lang]}><div>
+    <a href={`/${lang}/`} aria-current={activa(`/${lang}/`)}>{T.portada[lang]}</a>
+    {SECCIONES.map((s) => <a href={`/${lang}/${s.slug[lang]}/`} aria-current={activa(`/${lang}/${s.slug[lang]}/`)}>{s.nombre[lang]}</a>)}
+    <a class="ia" href={`/${lang}/${IA_EN[lang]}/`} aria-current={activa(`/${lang}/${IA_EN[lang]}/`)}>{T.iaAmerica[lang]}</a>
+  </div></nav>
+  <main id="contenido"><slot /></main>
+  <footer class="pie"><div>
     <p>{T.otrosIdiomas[lang]}: {LANGS.filter((l) => l !== lang && alternos[l]).map((l) => <a href={alternos[l]} hreflang={HTML_LANG[l]} style="margin-right:.6rem">{nombresIdioma[l]}</a>)}</p>
     <p><a href={RUTA_QUIENES[lang]}>{INST.quienes[lang]}</a> · <a href={RUTA_POLITICA[lang]}>{INST.politica[lang]}</a> · <a href="/contacto/">{INST.contacto[lang]}</a> · <a href={`mailto:${CORREO}`}>{CORREO}</a> · NexusTech Hub, Ciudad Juárez</p>
     {mdUrl && <p><a href={mdUrl}>{T.versionTexto[lang]}</a> · <a href="/llms.txt">llms.txt</a></p>}
-  </footer>
+  </div></footer>
 </body>
 </html>
