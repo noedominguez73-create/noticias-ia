@@ -296,9 +296,9 @@ O mais interessante é receber pedidos de agentes como o ChatGPT. Se o consumido
     fecha: '2026-12-15',
     temas: ['Primero', 'Agentes de IA para empresas', 'Capital de riesgo en México'],
     sabemos: {
-      es: ['Primero salió a la luz el 9 de septiembre de 2026 con una ronda semilla de US$12 millones.', 'La co-lideraron Kaszek y General Catalyst; Reuters la llamó una de las rondas semilla más grandes de la región.', 'Tiene oficinas en Ciudad de México, Bogotá y Madrid.', 'Clientes confirmados por Reuters: SmartFit, Verde Valle, Sedeco (gobierno de la CDMX) y Terpel en Colombia.'],
-      en: ['Primero emerged from stealth on September 9, 2026, with a US$12 million seed round.', 'Kaszek and General Catalyst co-led; Reuters called it one of the region\'s largest recent seed rounds.', 'It has offices in Mexico City, Bogotá and Madrid.', 'Customers confirmed by Reuters: SmartFit, Verde Valle, Sedeco (Mexico City government) and Colombia\'s Terpel.'],
-      pt: ['A Primero saiu do sigilo em 9 de setembro de 2026 com uma rodada semente de US$ 12 milhões.', 'Kaszek e General Catalyst colideraram; a Reuters a chamou de uma das maiores rodadas semente recentes da região.', 'Tem escritórios na Cidade do México, em Bogotá e em Madri.', 'Clientes confirmados pela Reuters: SmartFit, Verde Valle, Sedeco (governo da Cidade do México) e a colombiana Terpel.'],
+      es: ['Primero salió a la luz el 25 de agosto de 2026 con una ronda semilla de US$12 millones.', 'La co-lideraron Kaszek y General Catalyst; Reuters la llamó una de las rondas semilla más grandes de la región.', 'Tiene oficinas en Ciudad de México, Bogotá y Madrid.', 'Clientes confirmados por Reuters: SmartFit, Verde Valle, Sedeco (gobierno de la CDMX) y Terpel en Colombia.'],
+      en: ['Primero emerged from stealth on August 25, 2026, with a US$12 million seed round.', 'Kaszek and General Catalyst co-led; Reuters called it one of the region\'s largest recent seed rounds.', 'It has offices in Mexico City, Bogotá and Madrid.', 'Customers confirmed by Reuters: SmartFit, Verde Valle, Sedeco (Mexico City government) and Colombia\'s Terpel.'],
+      pt: ['A Primero saiu do sigilo em 25 de agosto de 2026 com uma rodada semente de US$ 12 milhões.', 'Kaszek e General Catalyst colideraram; a Reuters a chamou de uma das maiores rodadas semente recentes da região.', 'Tem escritórios na Cidade do México, em Bogotá e em Madri.', 'Clientes confirmados pela Reuters: SmartFit, Verde Valle, Sedeco (governo da Cidade do México) e a colombiana Terpel.'],
     },
     noSabemos: {
       es: ['Cuánto cobra: no hay precios públicos.', 'Si sus resultados se sostienen: el 85 % de automatización y los US$10 millones en deducciones erróneas que reporta son cifras de la propia empresa, sin auditar y de clientes sin nombre.'],
@@ -380,6 +380,7 @@ A Primero não anunciou planos para o Brasil. A Kaszek, que coliderou a rodada, 
 A tese dos investidores é que uma empresa local entende melhor os sistemas, as regras fiscais e os processos de uma grande empresa latino-americana. No Brasil vale o mesmo: conectar um ERP adaptado à nota fiscal eletrônica brasileira é outra história. Esta é a nossa leitura, não a da Primero.`,
     },
     fuentes: [
+      { nombre: 'PR Newswire: Primero launches as the AI transformation company for Latin America (25 ago 2026)', url: 'https://www.prnewswire.com/news-releases/primero-launches-as-the-ai-transformation-company-for-latin-america-302859100.html' },
       { nombre: 'Emprendedor: Esta startup mexicana levantó 12 millones de dólares (sep 2026)', url: 'https://emprendedor.com/primero-ai-12-millones-ronda-semilla-agentes-ia-empresas-latinoamerica/' },
       { nombre: 'Milenio: Startup Primero levanta 12 mdd', url: 'https://www.milenio.com/negocios/startup-levanta-12-mdd-acelerar-negocio-ia-america' },
       { nombre: 'El Español: Una IA soberana para Latam, Primero AI consigue 12 millones', url: 'https://www.elespanol.com/invertia/disruptores-americas/20260906/ia-soberana-latam-primero-ai-consigue-millones-lograrla/1003744369687_0.html' },
@@ -419,7 +420,7 @@ A tese dos investidores é que uma empresa local entende melhor os sistemas, as 
       pt: 'Segundo o VC Monitor Latin America 2026, da Cuantico VP, citado pela Forbes Argentina, startups mexicanas captaram US$ 2,021 bilhões de janeiro a novembro, contra US$ 2,020 bilhões das brasileiras. A Kaszek lançou um fundo de US$ 650 milhões com a IA no centro.',
     },
     cuerpo: {
-      es: `Forbes Argentina publicó el 3 de diciembre de 2026 los datos del VC Monitor Latin America 2026 de Cuantico VP. Son cifras de capital accionario, sin contar deuda.
+      es: `Forbes Argentina publicó el 3 de diciembre de 2026 los datos del VC Monitor Latin America 2026 de Cuantico VP. El total regional incluye deuda; el desglose por país es solo de capital accionario.
 
 ## La región en números
 
@@ -439,7 +440,7 @@ Diez fondos anunciaron US$3,710 millones. Entre ellos, el séptimo fondo de Kasz
 ## Análisis: un empate que dice mucho
 
 Que México y Brasil terminen separados por un millón de dólares es casi un empate, pero la composición es distinta: en México pesan las fintech grandes, como Clip, Plata y Kavak. La señal para la IA está en los fondos nuevos: si Kaszek y Mercado Libre ponen la IA en el centro, 2027 debería traer más rondas tempranas de IA en la región, como las de Primero o Jumpad. Esta es nuestra lectura, no la de Cuantico VP.`,
-      en: `Forbes Argentina published figures from Cuantico VP's VC Monitor Latin America 2026 on December 3, 2026. They cover equity only, excluding debt.
+      en: `Forbes Argentina published figures from Cuantico VP's VC Monitor Latin America 2026 on December 3, 2026. The regional total includes debt; the country breakdown is equity only.
 
 ## The region in numbers
 
@@ -459,7 +460,7 @@ Ten funds announced US$3.71 billion, including Kaszek's seventh fund at US$650 m
 ## Our take: a near-tie that says a lot
 
 Mexico and Brazil finishing US$1 million apart is effectively a tie, but the mix differs: in Mexico, large fintechs like Clip, Plata and Kavak dominate. The AI signal is in the new funds: with Kaszek and Mercado Libre putting AI at the center, 2027 should bring more early-stage AI rounds across the region. This is our reading, not Cuantico VP's.`,
-      pt: `A Forbes Argentina publicou em 3 de dezembro de 2026 os dados do VC Monitor Latin America 2026, da Cuantico VP. São números de capital (equity), sem dívida.
+      pt: `A Forbes Argentina publicou em 3 de dezembro de 2026 os dados do VC Monitor Latin America 2026, da Cuantico VP. O total regional inclui dívida; a divisão por país é só de capital (equity).
 
 ## A região em números
 
