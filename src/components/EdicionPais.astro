@@ -1,0 +1,42 @@
+---
+// Portada de la edición de un país: la nota más ligada al país arriba y
+// tarjetas por sección solo con las notas que lo mencionan. Sin JavaScript.
+import ListaArticulos from './ListaArticulos.astro';
+import { notasDe, todos } from '../lib/articulos.js';
+import { SECCIONES } from '../lib/i18n.js';
+const { lang, nombre, filtro } = Astro.props;
+const notas = notasDe(filtro);
+const principal = notas[0];
+const lateral = notas.slice(1, 5);
+const resto = notas.slice(1);
+const porSeccion = SECCIONES.map((s) => ({ s, lista: resto.filter((a) => a.seccion === s.id).slice(0, 3) })).filter((x) => x.lista.length);
+const X = {
+  portada: { es: `Portada de la edición ${nombre}`, en: `${nombre} edition front page`, pt: `Capa da edição ${nombre}` },
+  ultimo: { es: `Lo último en ${nombre}`, en: `Latest in ${nombre}`, pt: `Últimas em ${nombre}` },
+  vacio: {
+    es: `Todavía no hay noticias del sitio sobre ${nombre}. Mientras tanto, esto es lo último de la edición América:`,
+    en: `There is no news on this site about ${nombre} yet. Meanwhile, here is the latest from the Americas edition:`,
+    pt: `Ainda não há notícias do site sobre ${nombre}. Enquanto isso, estas são as últimas da edição Américas:`,
+  },
+  notas: { es: 'notas sobre', en: 'articles about', pt: 'matérias sobre' },
+};
+---
+<section class="portada-pais">
+  <h2 class="portada-pais-cab"><span>{X.portada[lang]}</span>{notas.length > 0 && <span class="cuenta">{notas.length} {X.notas[lang]} {nombre}</span>}</h2>
+  {principal ? (<>
+    <div class="abre">
+      <div class="principal"><ListaArticulos lang={lang} articulos={[principal]} conSeccion /></div>
+      {lateral.length > 0 && <div class="lateral"><p class="lateral-cab">{X.ultimo[lang]}</p><ListaArticulos lang={lang} articulos={lateral} conSeccion /></div>}
+    </div>
+    {porSeccion.length > 0 && (
+      <div class="tarjetas">
+        {porSeccion.map(({ s, lista }) => (
+          <section class={`tarjeta tarjeta-${s.id}`}><h3><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h3><ListaArticulos lang={lang} articulos={lista} nivel="h4" /></section>
+        ))}
+      </div>
+    )}
+  </>) : (<>
+    <p class="vacio">{X.vacio[lang]}</p>
+    <ListaArticulos lang={lang} articulos={todos.slice(0, 3)} conSeccion />
+  </>)}
+</section>

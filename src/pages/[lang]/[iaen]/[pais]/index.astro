@@ -1,7 +1,8 @@
 ---
+import EdicionPais from '../../../../components/EdicionPais.astro';
 import Base from '../../../../layouts/Base.astro';
 import { LANGS, T, IA_EN, HTML_LANG } from '../../../../lib/i18n.js';
-import { paises, contenidoPais, rutaAmerica, rutaPaisMd } from '../../../../lib/america.js';
+import { paises, contenidoPais, rutaAmerica, rutaPais, rutaPaisMd } from '../../../../lib/america.js';
 import { enlaceHerramienta } from '../../../../lib/estado.js';
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => paises.map((p) => ({ params: { lang, iaen: IA_EN[lang], pais: p.slug[lang] }, props: { p } })));
@@ -21,16 +22,21 @@ const jsonld = [
     itemListElement: c.filas.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nombre, url: new URL(f.url, Astro.site).href })) }] : []),
 ];
 ---
-<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaPaisMd(lang, p)}>
-  <article>
-    <p><a href={rutaAmerica(lang)}>{T.iaAmerica[lang]}</a> › {p.nombre[lang]}</p>
+<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaPaisMd(lang, p)} edicionId={p.id} edicion={p.nombre[lang]} edicionUrl={rutaPais(lang, p)}>
+  <article class="lugar edicion">
+    <div class="edicion-cab"><div>
+    <p class="miga"><a href={rutaAmerica(lang)}>{T.iaAmerica[lang]}</a> › {p.nombre[lang]}</p>
     <h1>{c.titulo}</h1>
     <p><small>{T.actualizado[lang]}: <time datetime={c.actualizado}>{c.actualizado}</time></small></p>
-    <p>{c.resumen}</p>
-    <table>
+    <p class="entrada">{c.resumen}</p>
+    </div>
+    <table class="datos">
       <thead><tr><th>{T.dato[lang]}</th><th>{T.valor[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
       <tbody>{c.tabla.map(([d, v, f]) => <tr><td>{d}</td><td>{v}</td><td>{f ? <a href={f.url}>{f.nombre}</a> : '-'}</td></tr>)}</tbody>
     </table>
+    </div>
+    <EdicionPais lang={lang} nombre={p.nombre[lang]} filtro={{ pais: p.id }} />
+    <div class="edicion-resto">
     {c.filas.length > 0 && <>
       <h2>{p.tipo[lang][1].replace(/^./, (x) => x.toUpperCase())}</h2>
       <table>
@@ -43,5 +49,6 @@ const jsonld = [
     <p><small>{T.patrocinado[lang]}</small></p>
     <h2>{T.preguntas[lang]}</h2>
     {c.faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
+    </div>
   </article>
 </Base>

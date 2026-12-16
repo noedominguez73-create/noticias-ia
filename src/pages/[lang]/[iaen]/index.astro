@@ -1,7 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { LANGS, T, IA_EN, fmt } from '../../../lib/i18n.js';
-import { listaPaises, rutaAmerica } from '../../../lib/america.js';
+import { listaPaises, rutaAmerica, ZONAS } from '../../../lib/america.js';
+import { notasDe, rutaArticulo, todos } from '../../../lib/articulos.js';
+import ListaArticulos from '../../../components/ListaArticulos.astro';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang, iaen: IA_EN[lang] } })); }
 const { lang } = Astro.params;
 const titulo = T.iaAmerica[lang];
@@ -13,16 +15,68 @@ const intro = {
   en: `Pages on artificial intelligence development in ${lista.length} countries of the Americas, with official population from each country's latest census. Together they add up to ${fmt(total, lang)} inhabitants according to those censuses.`,
   pt: `Páginas sobre o desenvolvimento de inteligência artificial em ${lista.length} países das Américas, com população oficial do censo mais recente de cada país. Juntos somam ${fmt(total, lang)} habitantes segundo esses censos.`,
 }[lang];
+const porId = Object.fromEntries(lista.map((p) => [p.id, { ...p, notas: notasDe({ pais: p.id }) }]));
+// Titular de cada tarjeta: la nota más reciente que no se haya usado en otra tarjeta.
+const usados = new Set();
+for (const z of ZONAS) for (const id of [...z.paises].sort((a, b) => porId[b].poblacion - porId[a].poblacion)) {
+  const p = porId[id];
+  p.destacada = p.notas.find((a) => !usados.has(a)) || p.notas[0];
+  if (p.destacada) usados.add(p.destacada);
+}
+const conLugar = todos.filter((a) => a.relacionados.length).slice(0, 5);
+const X = {
+  hab: { es: 'hab.', en: 'people', pt: 'hab.' },
+  div: { es: 'divisiones', en: 'divisions', pt: 'divisões' },
+  notas: { es: 'notas', en: 'articles', pt: 'matérias' },
+  nota: { es: 'nota', en: 'article', pt: 'matéria' },
+  sinNotas: { es: 'Datos de censo y herramientas de IA', en: 'Census data and AI tools', pt: 'Dados do censo e ferramentas de IA' },
+  ultimo: { es: 'Lo último con ángulo latino', en: 'Latest with a Latin American angle', pt: 'Últimas com olhar latino' },
+  datos: { es: 'Datos de censo por país', en: 'Census data by country', pt: 'Dados do censo por país' },
+  paises: { es: 'países', en: 'countries', pt: 'países' },
+  abrir: { es: 'Abrir edición', en: 'Open edition', pt: 'Abrir edição' },
+  elige: { es: 'Un solo periódico, una edición por país: elige el tuyo para ver su portada con sus noticias.', en: 'One newspaper, one edition per country: pick yours to see its front page and news.', pt: 'Um só jornal, uma edição por país: escolha o seu para ver a capa com as notícias dele.' },
+};
 const jsonld = [{
   '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
   itemListElement: lista.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.nombre, url: new URL(p.url, Astro.site).href })),
 }];
 ---
 <Base lang={lang} titulo={titulo} descripcion={intro} alternos={alternos} jsonld={jsonld}>
-  <h1>{titulo}</h1>
-  <p>{intro}</p>
-  <table>
-    <thead><tr><th>{T.pais[lang]}</th><th>{T.poblacionSimple[lang]}</th><th>{T.divisiones[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
-    <tbody>{lista.map((p) => <tr><td><a href={p.url}>{p.nombre}</a></td><td>{fmt(p.poblacion, lang)}</td><td>{p.divisiones || '-'}</td><td><a href={p.censo.url}>{p.censo.nombre}</a></td></tr>)}</tbody>
-  </table>
+  <div class="seccion-cab">
+    <h1>{titulo}</h1>
+    <p class="entrada">{intro}</p>
+    <p class="elige">{X.elige[lang]}</p>
+  </div>
+  <div class="america">
+    <div class="zonas">
+      {ZONAS.map((z) => (
+        <section class="zona">
+          <h2>{z.nombre[lang]} <span>{z.paises.length} {X.paises[lang]}</span></h2>
+          <ul class="paises-grid">
+            {z.paises.map((id) => porId[id]).sort((a, b) => b.poblacion - a.poblacion).map((p) => (
+              <li class={p.notas.length ? 'con-notas' : undefined}>
+                <h3><a href={p.url}>{p.nombre}</a></h3>
+                <p class="cifras">{fmt(p.poblacion, lang)} {X.hab[lang]}{p.divisiones ? ` · ${p.divisiones} ${X.div[lang]}` : ''}</p>
+                {p.notas.length
+                  ? <p class="titular"><span class="cuantas">{p.notas.length} {(p.notas.length === 1 ? X.nota : X.notas)[lang]}</span> <a href={rutaArticulo(lang, p.destacada)}>{p.destacada.titulo[lang]}</a></p>
+                  : <p class="titular vacio">{X.sinNotas[lang]}</p>}
+                <p class="abrir"><a href={p.url}>{X.abrir[lang]} →</a></p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+    <aside class="ultimo-america">
+      <h2>{X.ultimo[lang]}</h2>
+      <ListaArticulos lang={lang} articulos={conLugar} conSeccion />
+    </aside>
+  </div>
+  <section class="datos-censo">
+    <h2>{X.datos[lang]}</h2>
+    <table>
+      <thead><tr><th>{T.pais[lang]}</th><th>{T.poblacionSimple[lang]}</th><th>{T.divisiones[lang]}</th><th>{T.fuente[lang]}</th></tr></thead>
+      <tbody>{lista.map((p) => <tr><td><a href={p.url}>{p.nombre}</a></td><td>{fmt(p.poblacion, lang)}</td><td>{p.divisiones || '-'}</td><td><a href={p.censo.url}>{p.censo.nombre}</a></td></tr>)}</tbody>
+    </table>
+  </section>
 </Base>
