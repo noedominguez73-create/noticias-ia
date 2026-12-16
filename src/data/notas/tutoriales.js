@@ -39,7 +39,7 @@ export default [
 1. Entra a platform.openai.com y abre **Organization limits** (en la configuración de la organización).
 2. En la sección **Spend**, haz clic en **Edit spend limit**.
 3. Escribe tu **Monthly spend limit** en dólares. Por ejemplo, US$50 son unos 990 pesos al tipo de cambio del 15 de diciembre de 2026.
-4. Activa **Enforce a hard limit** para que las solicitudes fallen al llegar al tope. Sin esto, solo es un aviso.
+4. Activa **Enforce a hard limit** para que las solicitudes fallen al llegar al tope. Sin esto, solo es un aviso. OpenAI aclara que el bloqueo no es instantáneo: el gasto registrado puede pasarse un poco del límite.
 5. Haz clic en **Save**.
 
 ## Tope por proyecto
@@ -60,7 +60,7 @@ Tu banco puede tardar en mostrar el cargo, y en Brasil se suma el IOF. Pon el to
 1. Go to platform.openai.com and open **Organization limits** in your organization settings.
 2. Under **Spend**, click **Edit spend limit**.
 3. Enter your **Monthly spend limit** in US dollars.
-4. Turn on **Enforce a hard limit** so requests fail once you reach it. Without it, the limit is only a warning.
+4. Turn on **Enforce a hard limit** so requests fail once you reach it. Without it, the limit is only a warning. OpenAI notes enforcement is not instantaneous, so recorded spend can slightly exceed the limit.
 5. Click **Save**.
 
 ## Per-project cap
@@ -81,7 +81,7 @@ Card charges can post late, and banks outside the US may add foreign-transaction
 1. Entre em platform.openai.com e abra **Organization limits** nas configurações da organização.
 2. Na seção **Spend**, clique em **Edit spend limit**.
 3. Informe o **Monthly spend limit** em dólares. Por exemplo, US$ 50 são cerca de R$ 289 no câmbio de 15 de dezembro de 2026, sem IOF.
-4. Ative **Enforce a hard limit** para que as requisições falhem ao chegar no teto. Sem isso, é só um aviso.
+4. Ative **Enforce a hard limit** para que as requisições falhem ao chegar no teto. Sem isso, é só um aviso. A OpenAI avisa que o bloqueio não é instantâneo: o gasto registrado pode passar um pouco do limite.
 5. Clique em **Save**.
 
 ## Teto por projeto
@@ -355,9 +355,9 @@ Um fornecedor brasileiro que vende ao México ou uma empresa com clientes na Arg
     ficha: {
       titulo: { es: 'Requisitos', en: 'Requirements', pt: 'Requisitos' },
       filas: {
-        es: [['Cuenta de Claude', 'Cualquier plan, incluido el gratis'], ['Cuenta de Zapier', 'Se puede crear durante el proceso'], ['Planes Team y Enterprise', 'Un propietario debe habilitar Zapier en la configuración de la organización'], ['Costo', 'Cada llamada exitosa usa 2 tareas de tu plan de Zapier'], ['Tiempo', 'Unos 5 minutos']],
-        en: [['Claude account', 'Any plan, including Free'], ['Zapier account', 'Can be created along the way'], ['Team and Enterprise', 'An owner must enable Zapier in organization settings'], ['Cost', 'Each successful tool call uses 2 tasks from your Zapier plan'], ['Time', 'About 5 minutes']],
-        pt: [['Conta do Claude', 'Qualquer plano, inclusive o grátis'], ['Conta Zapier', 'Pode ser criada no processo'], ['Planos Team e Enterprise', 'Um proprietário precisa habilitar o Zapier nas configurações da organização'], ['Custo', 'Cada chamada bem-sucedida usa 2 tarefas do seu plano Zapier'], ['Tempo', 'Cerca de 5 minutos']],
+        es: [['Cuenta de Claude', 'Cualquier plan, incluido el gratis'], ['Cuenta de Zapier', 'Se puede crear durante el proceso'], ['Planes Team y Enterprise', 'Un propietario debe habilitar Zapier en la configuración de la organización'], ['Costo', 'Gratis hasta el 5 de enero de 2027; después, 1 tarea por llamada exitosa'], ['Tiempo', 'Unos 5 minutos']],
+        en: [['Claude account', 'Any plan, including Free'], ['Zapier account', 'Can be created along the way'], ['Team and Enterprise', 'An owner must enable Zapier in organization settings'], ['Cost', 'Free until January 5, 2027; then 1 task per successful call'], ['Time', 'About 5 minutes']],
+        pt: [['Conta do Claude', 'Qualquer plano, inclusive o grátis'], ['Conta Zapier', 'Pode ser criada no processo'], ['Planos Team e Enterprise', 'Um proprietário precisa habilitar o Zapier nas configurações da organização'], ['Custo', 'Grátis até 5 de janeiro de 2027; depois, 1 tarefa por chamada bem-sucedida'], ['Tempo', 'Cerca de 5 minutos']],
       },
     },
     slug: {
@@ -390,7 +390,7 @@ Si en Claude Desktop no aparecen las herramientas de Zapier, cierra y vuelve a a
 
 ## Cuánto cuesta
 
-Cada llamada exitosa usa dos tareas de tu plan de Zapier, incluidas las de la configuración inicial. Según el anuncio de Zapier, las llamadas por MCP son gratis hasta el 5 de enero de 2027.
+Según la documentación de Zapier, las llamadas exitosas por MCP no usan tareas hasta el 5 de enero de 2027 a las 12:00 (hora del este de EE. UU.); desde entonces, cada una usa 1 tarea. Las llamadas fallidas y las de autenticación y configuración no cuentan.
 
 ## Un primer ejemplo útil para una pyme
 
@@ -409,7 +409,7 @@ If Zapier tools don't show up in Claude Desktop, quit and reopen the app.
 
 ## What it costs
 
-Each successful tool call uses two tasks from your Zapier plan, including onboarding calls. Zapier's announcement says MCP calls are free through January 5, 2027.
+According to Zapier's docs, successful MCP tool calls use no tasks until January 5, 2027 at 12 pm ET; after that, each uses 1 task. Failed calls and authentication or setup calls don't count.
 
 ## A first useful example
 
@@ -428,7 +428,7 @@ Se as ferramentas não aparecerem no Claude Desktop, feche e abra o app de novo.
 
 ## Quanto custa
 
-Cada chamada bem-sucedida usa duas tarefas do seu plano Zapier. Segundo o anúncio da Zapier, chamadas por MCP são grátis até 5 de janeiro de 2027.
+Segundo a documentação da Zapier, chamadas bem-sucedidas por MCP não usam tarefas até 5 de janeiro de 2027, ao meio-dia (horário do leste dos EUA); depois, cada uma usa 1 tarefa. Chamadas com falha e de autenticação e configuração não contam.
 
 ## Um primeiro exemplo útil
 
@@ -436,6 +436,7 @@ Peça ao Claude: "quando chegar um e-mail com nota fiscal em PDF, salve na minha
     },
     fuentes: [
       { nombre: 'Zapier Docs: Connect Zapier MCP to Claude (documentación oficial)', url: 'https://docs.zapier.com/mcp/get-started/connect/claude' },
+      { nombre: 'Zapier Docs: MCP usage and billing (documentación oficial)', url: 'https://docs.zapier.com/mcp/overview/usage' },
       { nombre: 'Zapier: Agent-built Zaps (1 dic 2026)', url: 'https://zapier.com/blog/agent-built-zaps' },
     ],
     relacionados: [{ mx: true }, { pais: 'br' }, { pais: 'pe' }, { pais: 'cl' }],
