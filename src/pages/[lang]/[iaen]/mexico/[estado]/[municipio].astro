@@ -21,7 +21,7 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<BaseMexico lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaCiudadMd(lang, p, r, ci)} activa="ciudades">
+<BaseMexico lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaCiudadMd(lang, p, r, ci)}>
   <article class="lugar">
     <p class="miga"><a href={rutaPais(lang, p)}>{p.nombre[lang]}</a> › <a href={rutaRegion(lang, p, r)}>{r.nombre}</a> › {ci.nombre}</p>
     <h1>{c.titulo}</h1>

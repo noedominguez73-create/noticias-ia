@@ -4,17 +4,15 @@ import EdicionPais from '../../../../components/EdicionPais.astro';
 import BaseMexico from '../../../../layouts/BaseMexico.astro';
 import { LANGS, T, IA_EN, fmt } from '../../../../lib/i18n.js';
 import { estados, rutaEstado, rutaPais } from '../../../../lib/estado.js';
-import { mexico, rutaCiudad } from '../../../../lib/america.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang, iaen: IA_EN[lang] } })); }
 const { lang } = Astro.params;
 const titulo = `${T.iaEn[lang]} ${T.mexico[lang]}`;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaPais(l)]));
-const ciudades = mexico.regiones.flatMap((r) => r.ciudades.map((c) => ({ c, r }))).sort((a, b) => b.c.poblacion - a.c.poblacion);
 const X = {
   intro: {
-    es: 'Noticias, datos y herramientas de inteligencia artificial para cada uno de los 32 estados de México y sus 48 municipios más poblados. Cifras de población del Censo 2020 de INEGI.',
-    en: 'News, data and AI tools for each of Mexico\'s 32 states and its 48 most populous municipalities. Population figures from the INEGI 2020 Census.',
-    pt: 'Notícias, dados e ferramentas de inteligência artificial para cada um dos 32 estados do México e seus 48 municípios mais populosos. População do Censo 2020 do INEGI.',
+    es: 'Lo que pasa con la inteligencia artificial en México: noticias, herramientas con precio en pesos, startups y empresas, investigación, tutoriales, opinión, eventos, empleos y cursos.',
+    en: 'What is happening with artificial intelligence in Mexico: news, tools priced in pesos, startups and companies, research, tutorials, opinion, events, jobs and courses.',
+    pt: 'O que acontece com a inteligência artificial no México: notícias, ferramentas com preço em pesos, startups e empresas, pesquisa, tutoriais, opinião, eventos, empregos e cursos.',
   },
   noticias: { es: 'Lo más reciente sobre México', en: 'Latest on Mexico', pt: 'O mais recente sobre o México' },
   estados: { es: 'Los 32 estados', en: 'The 32 states', pt: 'Os 32 estados' },
@@ -33,14 +31,6 @@ const jsonld = [
   <article class="mx-portada">
     <h1>{titulo}</h1>
     <p class="mx-intro">{X.intro[lang]}</p>
-    <div id="noticias"><EdicionPais lang={lang} nombre={T.mexico[lang]} filtro={{ pais: 'mx' }} cabecera={X.noticias[lang]} /></div>
-    <section id="estados" class="mx-bloque">
-      <h2>{X.estados[lang]}</h2>
-      <ul class="mx-grid">{estados.map((e) => <li><a href={rutaEstado(lang, e.slug)}><strong>{e.nombre}</strong><small>{X.capital[lang]}: {e.capital} · {fmt(e.poblacion, lang)} {X.hab[lang]}</small></a></li>)}</ul>
-    </section>
-    <section id="ciudades" class="mx-bloque">
-      <h2>{X.ciudades[lang]}</h2>
-      <ul class="mx-grid">{ciudades.map(({ c, r }) => <li><a href={rutaCiudad(lang, mexico, r, c)}><strong>{c.nombre}</strong><small>{r.nombre} · {fmt(c.poblacion, lang)} {X.hab[lang]}</small></a></li>)}</ul>
-    </section>
+    <div id="noticias"><EdicionPais lang={lang} nombre={T.mexico[lang]} filtro={{ pais: 'mx' }} cabecera={X.noticias[lang]} baseSecciones={rutaPais(lang)} /></div>
   </article>
 </BaseMexico>
