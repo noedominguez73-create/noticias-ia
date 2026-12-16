@@ -12,7 +12,7 @@ const jsonld = [{
   itemListElement: estados.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.nombre, url: new URL(rutaEstado(lang, e.slug), Astro.site).href })),
 }];
 ---
-<Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld} edicion={T.mexico[lang]} edicionUrl={rutaPais(lang)}>
+<Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld} edicionId={'mx'} edicion={T.mexico[lang]} edicionUrl={rutaPais(lang)}>
   <article class="lugar edicion">
   <p class="miga"><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a> › {T.mexico[lang]}</p>
   <h1>{titulo}</h1>

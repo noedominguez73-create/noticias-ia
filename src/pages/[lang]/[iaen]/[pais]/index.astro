@@ -22,7 +22,7 @@ const jsonld = [
     itemListElement: c.filas.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.nombre, url: new URL(f.url, Astro.site).href })) }] : []),
 ];
 ---
-<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaPaisMd(lang, p)} edicion={p.nombre[lang]} edicionUrl={rutaPais(lang, p)}>
+<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaPaisMd(lang, p)} edicionId={p.id} edicion={p.nombre[lang]} edicionUrl={rutaPais(lang, p)}>
   <article class="lugar edicion">
     <div class="edicion-cab"><div>
     <p class="miga"><a href={rutaAmerica(lang)}>{T.iaAmerica[lang]}</a> › {p.nombre[lang]}</p>

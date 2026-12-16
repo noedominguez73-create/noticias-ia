@@ -314,3 +314,14 @@ dt{font-weight:700}dd{margin:0 0 .5rem}
 .saltar:focus{left:.5rem;top:.5rem}
 @media print{.secciones,.pie{display:none}body{background:#fff}}
 .edicion > h1 + .portada-pais{margin-top:1.2rem;border-top:2px solid var(--linea-fuerte);padding-top:1rem}
+
+/* ---------- Colores de cada edición (bandera del país) ---------- */
+body.edicion-pais{--acento:var(--ed-a);--enlace:var(--ed-a)}
+@media (prefers-color-scheme:dark){body.edicion-pais{--acento:var(--ed-d);--enlace:var(--ed-d)}}
+.edicion-pais .franja{height:8px;background:var(--ed-franja);margin:.9rem auto 0;max-width:22rem;border:1px solid var(--linea);border-radius:2px}
+.edicion-pais .mancheta{border-bottom-color:var(--acento)}
+.edicion-pais .secciones{border-bottom:3px solid var(--acento)}
+.edicion-pais .tarjeta,.edicion-pais .notas-lugar{border-top-color:var(--acento)}
+.edicion-pais .abre,.edicion-pais .edicion-cab{border-bottom-color:var(--acento)}
+.edicion-pais .pie{border-top-color:var(--acento)}
+.edicion-pais .pie a{color:var(--acento)}

@@ -2,8 +2,11 @@
 import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
 import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
 import '../styles/sitio.css';
+import { coloresDe } from '../lib/colores.js';
 const INST = { quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' }, politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' }, contacto: { es: 'Contacto', en: 'Contact', pt: 'Contato' } };
-const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl, edicion, edicionUrl } = Astro.props;
+const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl, edicion, edicionUrl, edicionId } = Astro.props;
+const col = edicionId ? coloresDe(edicionId) : null;
+const estiloEd = col ? `--ed-a:${col.acento};--ed-d:${col.oscuro};--ed-franja:${col.franja}` : undefined;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
 const ruta = Astro.url.pathname;
@@ -31,12 +34,13 @@ const NAV = { es: 'Secciones', en: 'Sections', pt: 'Seções' };
   {mdUrl && <link rel="alternate" type="text/markdown" href={mdUrl} />}
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
-<body>
+<body class={col ? 'edicion-pais' : undefined} style={estiloEd}>
   <a class="saltar" href="#contenido">{SALTAR[lang]}</a>
   <header class="mancheta">
     <p class="ed"><span>{edicion ? EDICION_DE[lang](edicion) : EDICION[lang]} · <a href={rutaEdiciones}>{CAMBIAR[lang]}</a></span><span>NexusTech Hub · Ciudad Juárez</span></p>
     <p class="nombre"><a href={`/${lang}/`}>Noticias <span>IA</span></a></p>
     {edicion && <p class="edicion-sello"><a href={edicionUrl}>{EDICION_DE[lang](edicion)}</a></p>}
+    {col && <div class="franja" aria-hidden="true"></div>}
     <p class="lema">{T.lema[lang]}</p>
   </header>
   <nav class="secciones" aria-label={NAV[lang]}><div>
