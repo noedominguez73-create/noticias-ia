@@ -266,7 +266,7 @@ The Startup Track's first wave closed December 15, 2026. The final deadline is *
 
 The site does not list 2027 research topics or how many startups will be selected.
 
-## Why it matters
+## A free seat at the table
 
 KHIPU puts the region's AI researchers in one room, for free. For a startup from Mexico, Colombia or Chile, two days in São Paulo cost only the trip, and Brazil is the region's largest market.`,
       pt: `O KHIPU é organizado pelo instituto latino-americano KHIPU.AI para impulsionar pesquisa, formação avançada e comunidade de IA na região. Já concedeu mais de 520 bolsas de viagem e hospedagem nas edições de 2019, 2023 e 2025.
