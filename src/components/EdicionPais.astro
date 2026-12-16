@@ -4,7 +4,7 @@
 import ListaArticulos from './ListaArticulos.astro';
 import { notasDe, todos } from '../lib/articulos.js';
 import { SECCIONES } from '../lib/i18n.js';
-const { lang, nombre, filtro } = Astro.props;
+const { lang, nombre, filtro, cabecera, baseSecciones } = Astro.props;
 const notas = notasDe(filtro);
 const principal = notas[0];
 const lateral = notas.slice(1, 5);
@@ -22,7 +22,7 @@ const X = {
 };
 ---
 <section class="portada-pais">
-  <h2 class="portada-pais-cab"><span>{X.portada[lang]}</span>{notas.length > 0 && <span class="cuenta">{notas.length} {X.notas[lang]} {nombre}</span>}</h2>
+  <h2 class="portada-pais-cab"><span>{cabecera || X.portada[lang]}</span>{notas.length > 0 && <span class="cuenta">{notas.length} {X.notas[lang]} {nombre}</span>}</h2>
   {principal ? (<>
     <div class="abre">
       <div class="principal"><ListaArticulos lang={lang} articulos={[principal]} conSeccion /></div>
@@ -31,7 +31,7 @@ const X = {
     {porSeccion.length > 0 && (
       <div class="tarjetas">
         {porSeccion.map(({ s, lista }) => (
-          <section class={`tarjeta tarjeta-${s.id}`}><h3><a href={`/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h3><ListaArticulos lang={lang} articulos={lista} nivel="h4" /></section>
+          <section class={`tarjeta tarjeta-${s.id}`}><h3><a href={baseSecciones ? `${baseSecciones}${s.slug[lang]}/` : `/${lang}/${s.slug[lang]}/`}>{s.nombre[lang]}</a></h3><ListaArticulos lang={lang} articulos={lista} nivel="h4" /></section>
         ))}
       </div>
     )}

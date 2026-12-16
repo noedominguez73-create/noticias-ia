@@ -1,28 +1,35 @@
 ---
-import EdicionPais from '../../../../components/EdicionPais.astro';
-import Base from '../../../../layouts/Base.astro';
+// Portada de IA México (mexico.noticias-ia.com/, /en/ y /pt/).
+import PortadaMx from '../../../../components/PortadaMx.astro';
+import BaseMexico from '../../../../layouts/BaseMexico.astro';
 import { LANGS, T, IA_EN, fmt } from '../../../../lib/i18n.js';
 import { estados, rutaEstado, rutaPais } from '../../../../lib/estado.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang, iaen: IA_EN[lang] } })); }
 const { lang } = Astro.params;
 const titulo = `${T.iaEn[lang]} ${T.mexico[lang]}`;
 const alternos = Object.fromEntries(LANGS.map((l) => [l, rutaPais(l)]));
-const jsonld = [{
-  '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
-  itemListElement: estados.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.nombre, url: new URL(rutaEstado(lang, e.slug), Astro.site).href })),
-}];
+const X = {
+  intro: {
+    es: 'Lo que pasa con la inteligencia artificial en México: noticias, herramientas con precio en pesos, startups y empresas, investigación, tutoriales, opinión, eventos, empleos y cursos.',
+    en: 'What is happening with artificial intelligence in Mexico: news, tools priced in pesos, startups and companies, research, tutorials, opinion, events, jobs and courses.',
+    pt: 'O que acontece com a inteligência artificial no México: notícias, ferramentas com preço em pesos, startups e empresas, pesquisa, tutoriais, opinião, eventos, empregos e cursos.',
+  },
+  estados: { es: 'Los 32 estados', en: 'The 32 states', pt: 'Os 32 estados' },
+  ciudades: { es: 'Las 48 ciudades más pobladas', en: 'The 48 most populous cities', pt: 'As 48 cidades mais populosas' },
+  capital: { es: 'Capital', en: 'Capital', pt: 'Capital' },
+  hab: { es: 'hab.', en: 'people', pt: 'hab.' },
+};
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'IA México', url: new URL(rutaPais(lang), Astro.site).href, inLanguage: lang, description: X.intro[lang],
+    publisher: { '@type': 'Organization', name: 'NexusTech Hub' } },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: X.estados[lang],
+    itemListElement: estados.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.nombre, url: new URL(rutaEstado(lang, e.slug), Astro.site).href })) },
+];
 ---
-<Base lang={lang} titulo={titulo} descripcion={`${titulo}: 32 ${T.estados[lang].toLowerCase()}.`} alternos={alternos} jsonld={jsonld} edicionId={'mx'} edicion={T.mexico[lang]} edicionUrl={rutaPais(lang)}>
-  <article class="lugar edicion">
-  <p class="miga"><a href={`/${lang}/${IA_EN[lang]}/`}>{T.iaAmerica[lang]}</a> › {T.mexico[lang]}</p>
-  <h1>{titulo}</h1>
-  <EdicionPais lang={lang} nombre={T.mexico[lang]} filtro={{ pais: 'mx' }} />
-  <div class="edicion-resto">
-  <h2>{T.estados[lang]}</h2>
-  <table>
-    <thead><tr><th>{T.estados[lang]}</th><th>{T.capital[lang]}</th><th>{T.poblacion[lang]}</th></tr></thead>
-    <tbody>{estados.map((e) => <tr><td><a href={rutaEstado(lang, e.slug)}>{e.nombre}</a></td><td>{e.capital}</td><td>{fmt(e.poblacion, lang)}</td></tr>)}</tbody>
-  </table>
-  </div>
+<BaseMexico lang={lang} titulo={titulo} descripcion={X.intro[lang]} alternos={alternos} jsonld={jsonld} activa="portada">
+  <article class="mx-portada">
+    <h1>{titulo}</h1>
+    <p class="mx-intro">{X.intro[lang]}</p>
+    <PortadaMx lang={lang} base={rutaPais(lang)} />
   </article>
-</Base>
+</BaseMexico>

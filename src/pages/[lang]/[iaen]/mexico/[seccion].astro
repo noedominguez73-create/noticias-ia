@@ -1,0 +1,34 @@
+---
+// Secciones de IA México (mexico.noticias-ia.com/herramientas/, /en/tools/...):
+// solo las notas de la sección que tienen que ver con México.
+import BaseMexico from '../../../../layouts/BaseMexico.astro';
+import { LANGS, SECCIONES, T, IA_EN } from '../../../../lib/i18n.js';
+import { notasDe, rutaArticulo, seccionDe } from '../../../../lib/articulos.js';
+import { rutaPais } from '../../../../lib/estado.js';
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => SECCIONES.map((s) => ({ params: { lang, iaen: IA_EN[lang], seccion: s.slug[lang] }, props: { s } })));
+}
+const { lang } = Astro.params;
+const { s } = Astro.props;
+const deMexico = notasDe({ pais: 'mx' });
+const lista = deMexico.filter((a) => a.seccion === s.id).sort((a, b) => b.fecha.localeCompare(a.fecha));
+const otras = deMexico.filter((a) => a.seccion !== s.id).slice(0, 6);
+const alternos = Object.fromEntries(LANGS.map((l) => [l, `${rutaPais(l)}${s.slug[l]}/`]));
+const ENMX = { es: 'en México', en: 'in Mexico', pt: 'no México' };
+const titulo = `${s.nombre[lang]} ${ENMX[lang]}`;
+const jsonld = lista.length ? [{
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: titulo, inLanguage: lang,
+  about: { '@type': 'Country', name: 'México' },
+  hasPart: lista.map((a) => ({ '@type': a.tipo, headline: a.titulo[lang], url: `https://noticias-ia.com${rutaArticulo(lang, a)}`, datePublished: a.fecha })),
+}] : [];
+---
+<BaseMexico lang={lang} titulo={titulo} descripcion={`${titulo}: ${lista.length} ${(lista.length === 1 ? T.enEstaSeccion1 : T.enEstaSeccion)[lang]}.`} alternos={alternos} jsonld={jsonld} activa={s.id}>
+  <div class="seccion-cab mx-seccion-cab">
+    <h1>{titulo}</h1>
+    <p class="cuenta">{lista.length} {(lista.length === 1 ? T.enEstaSeccion1 : T.enEstaSeccion)[lang]}</p>
+  </div>
+  <div class="seccion-cuerpo">
+    <div class="seccion-lista">{lista.length ? <ul class="mx-lista">{lista.map((a) => <li><a href={rutaArticulo(lang, a)}><strong>{a.titulo[lang]}</strong><span>{a.resumen[lang]}</span></a></li>)}</ul> : <p>{T.sinPublicaciones[lang]}</p>}</div>
+    {otras.length > 0 && (<section><h2>{T.otrasSecciones[lang]}</h2><ul class="mx-lista mx-lista-corta">{otras.map((a) => <li><a href={rutaArticulo(lang, a)}><span class="pmx-sec">{seccionDe(a).nombre[lang]}</span><strong>{a.titulo[lang]}</strong></a></li>)}</ul></section>)}
+  </div>
+</BaseMexico>

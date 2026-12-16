@@ -1,0 +1,113 @@
+/* IA México (mexico.noticias-ia.com): estilo propio, distinto al periódico de América.
+   Moderno y sin serifas, blanco con verde y rojo de la bandera. Solo CSS. */
+body.mx{
+  --papel:#ffffff; --tarjeta:#f6f8f6; --tinta:#111614; --suave:#4b5651; --linea:#dfe5e1; --linea-fuerte:#111614;
+  --acento:#c8102e; --verde:#006847; --enlace:#006847; --caja:#eef3f0;
+  --titulo:"Arial Black","Helvetica Neue",Arial,system-ui,sans-serif;
+  font-family:var(--sans);font-size:1.03rem;line-height:1.65;
+}
+@media (prefers-color-scheme:dark){
+  body.mx{--papel:#0f1412; --tarjeta:#17201c; --tinta:#eef3f0; --suave:#a8b5af; --linea:#2a3631; --linea-fuerte:#eef3f0;
+    --acento:#ff6b7d; --verde:#4fd19b; --enlace:#4fd19b; --caja:#141c18}
+}
+.mx h1,.mx h2,.mx h3,.mx h4{font-family:var(--sans);font-weight:800;letter-spacing:-.015em}
+.mx h1{font-family:var(--titulo);font-weight:900;font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;letter-spacing:-.03em}
+
+/* Franja tricolor arriba */
+.mx-bandera{display:flex;height:6px}
+.mx-bandera span{flex:1}
+.mx-bandera span:nth-child(1){background:#006847}
+.mx-bandera span:nth-child(2){background:#fff;box-shadow:inset 0 -1px 0 #dfe5e1}
+.mx-bandera span:nth-child(3){background:#c8102e}
+
+/* Cabecera: marca a la izquierda, idiomas a la derecha */
+.mx-cab{background:var(--papel);border-bottom:1px solid var(--linea)}
+.mx-cab div{max-width:var(--ancho);margin:0 auto;padding:1rem;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.3rem 1.4rem}
+.mx-cab p{margin:0}
+.mx-marca{font-family:var(--titulo);font-weight:900;font-size:clamp(2rem,6vw,3rem);line-height:1;letter-spacing:-.04em}
+.mx-marca a{text-decoration:none;color:var(--tinta)}
+.mx-ia,.mx-marca-pie .mx-ia{background:var(--verde);color:#fff;padding:0 .18em;margin-right:.12em;border-radius:4px}
+.mx-mex{color:var(--acento)}
+.mx-lema{color:var(--suave);font-size:.92rem;border-left:3px solid var(--acento);padding-left:.8rem;max-width:22rem;line-height:1.35}
+.mx-idiomas{display:flex;gap:.3rem}
+.mx-idiomas a{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-decoration:none;color:var(--suave);border:1px solid var(--linea);border-radius:999px;padding:.2rem .6rem}
+.mx-idiomas a[aria-current]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+@media (max-width:40rem){
+  .mx-cab div{grid-template-columns:1fr auto}
+  .mx-lema{grid-column:1/-1;grid-row:2;max-width:none}
+}
+
+/* Menú: barra verde oscura, pegada arriba */
+.mx-menu{position:sticky;top:0;z-index:5;background:#0b3d2c}
+.mx-menu div{max-width:var(--ancho);margin:0 auto;padding:0 .5rem;display:flex;gap:.2rem;overflow-x:auto}
+.mx-menu a{color:#e9f3ee;text-decoration:none;font-weight:700;font-size:.9rem;padding:.7rem .85rem;white-space:nowrap;border-bottom:3px solid transparent}
+.mx-menu a:hover,.mx-menu a[aria-current]{color:#fff;border-bottom-color:#ff4d63;background:rgba(255,255,255,.06)}
+
+/* Contenido */
+.mx main{padding-top:1.8rem}
+.mx .lugar{max-width:48rem}
+.mx .lugar .miga{color:var(--suave)}
+.mx .lugar .miga a{color:var(--verde)}
+.mx .lugar .entrada{font-size:1.15rem;color:var(--tinta);border-left:4px solid var(--verde);padding-left:1rem}
+.mx table{background:var(--papel);border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px var(--linea)}
+.mx thead th{background:var(--verde);color:#fff;border:0}
+.mx tbody tr:nth-child(even){background:var(--tarjeta)}
+.mx .lugar h2,.mx .mx-bloque > h2{font-size:1.35rem;margin-top:2.2rem;padding-bottom:.3rem;border-bottom:3px solid var(--acento);display:inline-block}
+
+/* Portada */
+.mx .mx-portada{max-width:var(--ancho)}
+.mx .mx-portada > h1{margin:0 0 .3rem}
+.mx .mx-portada > .mx-intro{color:var(--suave);max-width:46rem;margin:0 0 1.6rem}
+.mx .portada-pais-cab{color:var(--verde)}
+.mx .abre{border-bottom:0;background:var(--tarjeta);border-radius:12px;padding:1.4rem 1.4rem .6rem}
+.mx .abre .principal h2,.mx .abre .principal h3{font-family:var(--titulo);font-weight:900}
+.mx .tarjeta{background:var(--tarjeta);border-radius:10px;border-top:4px solid var(--verde) !important;padding:1rem}
+.mx .tarjeta > h3 a{color:var(--verde)}
+.mx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.7rem;list-style:none;padding:0;margin:1rem 0}
+.mx-grid li a{display:block;text-decoration:none;color:var(--tinta);background:var(--tarjeta);border-radius:10px;padding:.75rem .9rem;border-left:4px solid var(--verde)}
+.mx-grid li a:hover{border-left-color:var(--acento);color:var(--tinta)}
+.mx-grid strong{display:block;font-size:1rem}
+.mx-grid small{color:var(--suave);font-size:.8rem}
+.mx :target{scroll-margin-top:3.5rem}
+
+/* Pie */
+.mx-pie{margin-top:3rem;background:#0b3d2c;color:#cfe3d9}
+.mx-pie div{max-width:var(--ancho);margin:0 auto;padding:1.5rem 1rem;font-size:.88rem}
+.mx-pie p{margin:.4rem 0}
+.mx-pie a{color:#fff}
+.mx-marca-pie{font-family:var(--titulo);font-weight:900;font-size:1.6rem;letter-spacing:-.03em}
+.mx-marca-pie .mx-mex{color:#ff8a98}
+
+/* ---------- Portada IA México (PortadaMx) ---------- */
+.pmx a{text-decoration:none;color:var(--tinta)}
+.pmx strong{display:block;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.pmx .pmx-sec{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-bottom:.35rem}
+.pmx .pmx-res{display:block;color:var(--suave);margin-top:.6rem;font-size:1rem;line-height:1.5}
+.pmx a:hover strong{text-decoration:underline;text-decoration-thickness:2px}
+/* B: titular + lista numerada, luego filas por sección */
+.pmx-b-top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid var(--linea)}
+.pmx-b-hero strong{font-family:var(--titulo);font-weight:900;font-size:clamp(1.7rem,4vw,2.8rem)}
+.pmx-b-lista{list-style:none;counter-reset:n;padding:0;margin:0}
+.pmx-b-lista li{counter-increment:n;display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid var(--linea);font-weight:700;line-height:1.3}
+.pmx-b-lista li::before{content:counter(n,decimal-leading-zero);font-family:var(--titulo);font-weight:900;color:var(--acento);font-size:1.3rem;line-height:1;min-width:2.2rem}
+.pmx-b-lista li.pmx-b-cab{counter-increment:none;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);border-bottom:3px solid var(--verde)}
+.pmx-b-lista li.pmx-b-cab::before{content:none}
+.pmx-b-fila{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+.pmx-b-fila h2{margin:0;font-size:1.1rem}
+.pmx-b-fila h2 a{color:var(--verde)}
+.pmx-b-fila ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pmx-b-fila li{font-weight:700;line-height:1.3}
+@media (max-width:48rem){
+  .pmx-b-top,.pmx-b-fila{grid-template-columns:1fr}
+  .pmx-b-fila ul{grid-template-columns:1fr}
+}
+
+/* Lista de sección: solo título y resumen */
+.mx-lista{list-style:none;padding:0;margin:0}
+.mx-lista li{padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+.mx-lista a{text-decoration:none;color:var(--tinta)}
+.mx-lista strong{display:block;font-size:1.3rem;font-weight:800;line-height:1.25}
+.mx-lista a:hover strong{text-decoration:underline}
+.mx-lista span{display:block;color:var(--suave);margin-top:.4rem}
+.mx-lista-corta strong{font-size:1rem}
+.mx-lista-corta .pmx-sec{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-bottom:.25rem}
