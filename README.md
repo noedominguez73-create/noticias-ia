@@ -23,6 +23,10 @@ Periódico de desarrollo de tecnología de IA en español, inglés y portugués,
 - `public/robots.txt`: abierto a los bots de IA.
 - `/llms.txt` y `/sitemap.xml` se generan solos.
 
+## Edición México en su subdominio
+
+La Edición México (32 estados y sus municipios) se publica en https://mexico.noticias-ia.com (español en `/`, inglés en `/en/`, portugués en `/pt/`). `npm run build` corre `astro build` y luego `scripts/separar-mexico.mjs`, que saca esas páginas de `dist/` a `dist-mexico/`, cambia todos los enlaces al subdominio, deja redirecciones 301 de las rutas viejas (`dist/_redirects`) y genera `sitemap.xml`, `robots.txt` y `llms.txt` propios del subdominio. Se escriben igual que siempre en `src/`; no hay que tocar nada para publicarlas.
+
 ## Cloudflare Pages
 
-Build command `npm run build`, output directory `dist`. Astro 7 necesita Node 22.23.4 o superior; `.node-version` fija Node 22.
+Build command `npm run build`, output directory `dist`. El subdominio es un segundo proyecto de Pages (`noticias-ia-mexico`) con el mismo repo y el mismo build command, pero output directory `dist-mexico`. Astro 7 necesita Node 22.23.4 o superior; `.node-version` fija Node 22.
