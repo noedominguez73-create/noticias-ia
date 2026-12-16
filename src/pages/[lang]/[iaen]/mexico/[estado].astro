@@ -1,6 +1,6 @@
 ---
 import NotasLugar from '../../../../components/NotasLugar.astro';
-import Base from '../../../../layouts/Base.astro';
+import BaseMexico from '../../../../layouts/BaseMexico.astro';
 import { LANGS, T, IA_EN, HTML_LANG, fmt } from '../../../../lib/i18n.js';
 import { estados, contenidoEstado, rutaEstadoMd, rutaPais, enlaceHerramienta } from '../../../../lib/estado.js';
 import { mexico, rutaCiudad } from '../../../../lib/america.js';
@@ -17,14 +17,14 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: c.titulo, description: c.descripcion, url, inLanguage: HTML_LANG[lang], dateModified: c.actualizado,
     about: { '@type': 'AdministrativeArea', name: e.nombre, containedInPlace: { '@type': 'Country', name: 'México' } } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: `${T.iaEn[lang]} ${T.mexico[lang]}`, item: new URL(rutaPais(lang), Astro.site).href },
+    { '@type': 'ListItem', position: 1, name: T.mexico[lang], item: new URL(rutaPais(lang), Astro.site).href },
     { '@type': 'ListItem', position: 2, name: e.nombre, item: url } ] },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaEstadoMd(lang, e.slug)} edicionId={'mx'} edicion={T.mexico[lang]} edicionUrl={rutaPais(lang)}>
+<BaseMexico lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaEstadoMd(lang, e.slug)} activa="estados">
   <article class="lugar">
-    <p class="miga"><a href={rutaPais(lang)}>{T.iaEn[lang]} {T.mexico[lang]}</a> › {e.nombre}</p>
+    <p class="miga"><a href={rutaPais(lang)}>{T.mexico[lang]}</a> › {e.nombre}</p>
     <h1>{c.titulo}</h1>
     <p><small>{T.actualizado[lang]}: <time datetime={c.actualizado}>{c.actualizado}</time></small></p>
     <p class="entrada">{c.resumen}</p>
@@ -46,4 +46,4 @@ const jsonld = [
     <h2>{T.preguntas[lang]}</h2>
     {c.faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   </article>
-</Base>
+</BaseMexico>

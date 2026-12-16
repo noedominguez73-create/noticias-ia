@@ -1,0 +1,71 @@
+---
+// Diseño propio de IA México (mexico.noticias-ia.com): cabecera, menú y pie
+// distintos al periódico de América. Sin selector de ediciones ni "IA en América".
+import { LANGS, HTML_LANG, T } from '../lib/i18n.js';
+import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
+import { rutaPais } from '../lib/estado.js';
+import '../styles/sitio.css';
+import '../styles/mexico.css';
+const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl, activa } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const inicio = rutaPais(lang);
+const X = {
+  lema: { es: 'Inteligencia artificial en México, estado por estado', en: 'Artificial intelligence in Mexico, state by state', pt: 'Inteligência artificial no México, estado por estado' },
+  portada: { es: 'Portada', en: 'Front page', pt: 'Capa' },
+  noticias: { es: 'Noticias', en: 'News', pt: 'Notícias' },
+  estados: { es: 'Estados', en: 'States', pt: 'Estados' },
+  ciudades: { es: 'Ciudades', en: 'Cities', pt: 'Cidades' },
+  saltar: { es: 'Ir al contenido', en: 'Skip to content', pt: 'Ir para o conteúdo' },
+  menu: { es: 'Menú', en: 'Menu', pt: 'Menu' },
+  idioma: { es: 'Idioma', en: 'Language', pt: 'Idioma' },
+  quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' },
+  politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' },
+  hecho: { es: 'Hecho en Ciudad Juárez por NexusTech Hub. Datos de población: Censo 2020 de INEGI.', en: 'Made in Ciudad Juárez by NexusTech Hub. Population data: INEGI 2020 Census.', pt: 'Feito em Ciudad Juárez pela NexusTech Hub. População: Censo 2020 do INEGI.' },
+  hermano: { es: 'Noticias de IA de toda América', en: 'AI news from across the Americas', pt: 'Notícias de IA de todas as Américas' },
+};
+const CORTO = { es: 'ES', en: 'EN', pt: 'PT' };
+const menu = [
+  { id: 'portada', href: inicio, txt: X.portada[lang] },
+  { id: 'noticias', href: `${inicio}#noticias`, txt: X.noticias[lang] },
+  { id: 'estados', href: `${inicio}#estados`, txt: X.estados[lang] },
+  { id: 'ciudades', href: `${inicio}#ciudades`, txt: X.ciudades[lang] },
+];
+---
+<!doctype html>
+<html lang={HTML_LANG[lang]}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{titulo} | IA México</title>
+  <meta name="description" content={descripcion} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={canonical} />
+  {LANGS.filter((l) => alternos[l]).map((l) => (
+    <link rel="alternate" hreflang={HTML_LANG[l]} href={new URL(alternos[l], Astro.site).href} />
+  ))}
+  {alternos.es && <link rel="alternate" hreflang="x-default" href={new URL(alternos.es, Astro.site).href} />}
+  {mdUrl && <link rel="alternate" type="text/markdown" href={mdUrl} />}
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+</head>
+<body class="mx">
+  <a class="saltar" href="#contenido">{X.saltar[lang]}</a>
+  <div class="mx-bandera" aria-hidden="true"><span></span><span></span><span></span></div>
+  <header class="mx-cab"><div>
+    <p class="mx-marca"><a href={inicio}><span class="mx-ia">IA</span><span class="mx-mex">México</span></a></p>
+    <p class="mx-lema">{X.lema[lang]}</p>
+    <p class="mx-idiomas" aria-label={X.idioma[lang]}>{LANGS.filter((l) => alternos[l]).map((l) => (
+      <a href={alternos[l]} hreflang={HTML_LANG[l]} aria-current={l === lang ? 'true' : undefined}>{CORTO[l]}</a>
+    ))}</p>
+  </div></header>
+  <nav class="mx-menu" aria-label={X.menu[lang]}><div>
+    {menu.map((m) => <a href={m.href} aria-current={activa === m.id ? 'page' : undefined}>{m.txt}</a>)}
+  </div></nav>
+  <main id="contenido"><slot /></main>
+  <footer class="mx-pie"><div>
+    <p class="mx-marca-pie"><span class="mx-ia">IA</span><span class="mx-mex">México</span></p>
+    <p>{X.hecho[lang]}</p>
+    <p><a href={RUTA_QUIENES[lang]}>{X.quienes[lang]}</a> · <a href={RUTA_POLITICA[lang]}>{X.politica[lang]}</a> · <a href={`mailto:${CORREO}`}>{CORREO}</a></p>
+    <p>{mdUrl && <><a href={mdUrl}>{T.versionTexto[lang]}</a> · </>}<a href="https://mexico.noticias-ia.com/llms.txt">llms.txt</a> · <a href={`/${lang}/`}>{X.hermano[lang]} ↗</a></p>
+  </div></footer>
+</body>
+</html>

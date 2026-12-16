@@ -1,6 +1,6 @@
 ---
 import NotasLugar from '../../../../../components/NotasLugar.astro';
-import Base from '../../../../../layouts/Base.astro';
+import BaseMexico from '../../../../../layouts/BaseMexico.astro';
 import { LANGS, T, IA_EN, HTML_LANG } from '../../../../../lib/i18n.js';
 import { mexico, contenidoCiudad, rutaAmerica, rutaPais, rutaRegion, rutaCiudadMd } from '../../../../../lib/america.js';
 import { enlaceHerramienta } from '../../../../../lib/estado.js';
@@ -15,16 +15,15 @@ const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: c.titulo, description: c.descripcion, url, inLanguage: HTML_LANG[lang], dateModified: c.actualizado,
     about: { '@type': 'City', name: ci.nombre, containedInPlace: { '@type': 'AdministrativeArea', name: r.nombre, containedInPlace: { '@type': 'Country', name: p.nombre[lang] } } } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: T.iaAmerica[lang], item: new URL(rutaAmerica(lang), Astro.site).href },
-    { '@type': 'ListItem', position: 2, name: p.nombre[lang], item: new URL(rutaPais(lang, p), Astro.site).href },
-    { '@type': 'ListItem', position: 3, name: r.nombre, item: new URL(rutaRegion(lang, p, r), Astro.site).href },
-    { '@type': 'ListItem', position: 4, name: ci.nombre, item: url } ] },
+    { '@type': 'ListItem', position: 1, name: p.nombre[lang], item: new URL(rutaPais(lang, p), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: r.nombre, item: new URL(rutaRegion(lang, p, r), Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: ci.nombre, item: url } ] },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
-<Base lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaCiudadMd(lang, p, r, ci)} edicionId={p.id} edicion={p.nombre[lang]} edicionUrl={rutaPais(lang, p)}>
+<BaseMexico lang={lang} titulo={c.titulo} descripcion={c.descripcion} alternos={c.alternos} jsonld={jsonld} mdUrl={rutaCiudadMd(lang, p, r, ci)} activa="ciudades">
   <article class="lugar">
-    <p class="miga"><a href={rutaAmerica(lang)}>{T.iaAmerica[lang]}</a> › <a href={rutaPais(lang, p)}>{p.nombre[lang]}</a> › <a href={rutaRegion(lang, p, r)}>{r.nombre}</a> › {ci.nombre}</p>
+    <p class="miga"><a href={rutaPais(lang, p)}>{p.nombre[lang]}</a> › <a href={rutaRegion(lang, p, r)}>{r.nombre}</a> › {ci.nombre}</p>
     <h1>{c.titulo}</h1>
     <p><small>{T.actualizado[lang]}: <time datetime={c.actualizado}>{c.actualizado}</time></small></p>
     <p class="entrada">{c.resumen}</p>
@@ -39,4 +38,4 @@ const jsonld = [
     <h2>{T.preguntas[lang]}</h2>
     {c.faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
   </article>
-</Base>
+</BaseMexico>
