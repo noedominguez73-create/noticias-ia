@@ -33,6 +33,8 @@ const X = {
   ultimo: { es: 'Lo último con ángulo latino', en: 'Latest with a Latin American angle', pt: 'Últimas com olhar latino' },
   datos: { es: 'Datos de censo por país', en: 'Census data by country', pt: 'Dados do censo por país' },
   paises: { es: 'países', en: 'countries', pt: 'países' },
+  abrir: { es: 'Abrir edición', en: 'Open edition', pt: 'Abrir edição' },
+  elige: { es: 'Un solo periódico, una edición por país: elige el tuyo para ver su portada con sus noticias.', en: 'One newspaper, one edition per country: pick yours to see its front page and news.', pt: 'Um só jornal, uma edição por país: escolha o seu para ver a capa com as notícias dele.' },
 };
 const jsonld = [{
   '@context': 'https://schema.org', '@type': 'ItemList', name: titulo,
@@ -43,6 +45,7 @@ const jsonld = [{
   <div class="seccion-cab">
     <h1>{titulo}</h1>
     <p class="entrada">{intro}</p>
+    <p class="elige">{X.elige[lang]}</p>
   </div>
   <div class="america">
     <div class="zonas">
@@ -57,6 +60,7 @@ const jsonld = [{
                 {p.notas.length
                   ? <p class="titular"><span class="cuantas">{p.notas.length} {(p.notas.length === 1 ? X.nota : X.notas)[lang]}</span> <a href={rutaArticulo(lang, p.destacada)}>{p.destacada.titulo[lang]}</a></p>
                   : <p class="titular vacio">{X.sinNotas[lang]}</p>}
+                <p class="abrir"><a href={p.url}>{X.abrir[lang]} →</a></p>
               </li>
             ))}
           </ul>

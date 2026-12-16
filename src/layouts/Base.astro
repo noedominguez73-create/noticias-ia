@@ -3,12 +3,15 @@ import { LANGS, HTML_LANG, SECCIONES, T, IA_EN } from '../lib/i18n.js';
 import { RUTA_QUIENES, RUTA_POLITICA, CORREO } from '../lib/editorial.js';
 import '../styles/sitio.css';
 const INST = { quienes: { es: 'Quiénes somos', en: 'About us', pt: 'Quem somos' }, politica: { es: 'Política editorial', en: 'Editorial policy', pt: 'Política editorial' }, contacto: { es: 'Contacto', en: 'Contact', pt: 'Contato' } };
-const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl } = Astro.props;
+const { lang, titulo, descripcion, alternos = {}, jsonld = [], mdUrl, edicion, edicionUrl } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nombresIdioma = { es: 'Español', en: 'English', pt: 'Português' };
 const ruta = Astro.url.pathname;
 const activa = (href) => (href === `/${lang}/` ? ruta === href : ruta.startsWith(href)) ? 'page' : undefined;
 const EDICION = { es: 'Edición América', en: 'Americas edition', pt: 'Edição Américas' };
+const EDICION_DE = { es: (n) => `Edición ${n}`, en: (n) => `${n} edition`, pt: (n) => `Edição ${n}` };
+const CAMBIAR = { es: 'Cambiar de edición', en: 'Change edition', pt: 'Mudar de edição' };
+const rutaEdiciones = `/${lang}/${IA_EN[lang]}/`;
 const SALTAR = { es: 'Ir al contenido', en: 'Skip to content', pt: 'Ir para o conteúdo' };
 const NAV = { es: 'Secciones', en: 'Sections', pt: 'Seções' };
 ---
@@ -31,8 +34,9 @@ const NAV = { es: 'Secciones', en: 'Sections', pt: 'Seções' };
 <body>
   <a class="saltar" href="#contenido">{SALTAR[lang]}</a>
   <header class="mancheta">
-    <p class="ed"><span>{EDICION[lang]} · ES · EN · PT</span><span>NexusTech Hub · Ciudad Juárez</span></p>
+    <p class="ed"><span>{edicion ? EDICION_DE[lang](edicion) : EDICION[lang]} · <a href={rutaEdiciones}>{CAMBIAR[lang]}</a></span><span>NexusTech Hub · Ciudad Juárez</span></p>
     <p class="nombre"><a href={`/${lang}/`}>Noticias <span>IA</span></a></p>
+    {edicion && <p class="edicion-sello"><a href={edicionUrl}>{EDICION_DE[lang](edicion)}</a></p>}
     <p class="lema">{T.lema[lang]}</p>
   </header>
   <nav class="secciones" aria-label={NAV[lang]}><div>
