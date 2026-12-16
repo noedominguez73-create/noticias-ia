@@ -1,0 +1,34 @@
+---
+// Portada de IA México: titular grande, lista numerada de lo último y una fila
+// de titulares por sección. Menos datos por nota que el periódico de América. Sin JavaScript.
+import { notasDe, rutaArticulo, seccionDe } from '../lib/articulos.js';
+import { SECCIONES } from '../lib/i18n.js';
+const { lang, base } = Astro.props;
+const notas = notasDe({ pais: 'mx' }).slice().sort((x, y) => y.fecha.localeCompare(x.fecha));
+const [uno, ...resto] = notas;
+const porSeccion = SECCIONES.map((s) => ({ s, lista: notas.filter((a) => a.seccion === s.id).slice(0, 4) })).filter((x) => x.lista.length);
+const X = {
+  ultimas: { es: 'Últimas', en: 'Latest', pt: 'Últimas' },
+};
+const sec = (a) => seccionDe(a);
+const urlSec = (s) => `${base}${s.slug[lang]}/`;
+---
+  <div class="pmx pmx-b">
+    <div class="pmx-b-top">
+      <a class="pmx-b-hero" href={rutaArticulo(lang, uno)}>
+        <span class="pmx-sec">{sec(uno).nombre[lang]}</span>
+        <strong>{uno.titulo[lang]}</strong>
+        <span class="pmx-res">{uno.resumen[lang]}</span>
+      </a>
+      <ol class="pmx-b-lista">
+        <li class="pmx-b-cab">{X.ultimas[lang]}</li>
+        {resto.slice(0, 6).map((a) => <li><a href={rutaArticulo(lang, a)}>{a.titulo[lang]}</a></li>)}
+      </ol>
+    </div>
+    {porSeccion.map(({ s, lista }) => (
+      <section class="pmx-b-fila">
+        <h2><a href={urlSec(s)}>{s.nombre[lang]}</a></h2>
+        <ul>{lista.slice(0, 3).map((a) => <li><a href={rutaArticulo(lang, a)}>{a.titulo[lang]}</a></li>)}</ul>
+      </section>
+    ))}
+  </div>

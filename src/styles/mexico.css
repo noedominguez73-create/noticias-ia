@@ -77,3 +77,37 @@ body.mx{
 .mx-pie a{color:#fff}
 .mx-marca-pie{font-family:var(--titulo);font-weight:900;font-size:1.6rem;letter-spacing:-.03em}
 .mx-marca-pie .mx-mex{color:#ff8a98}
+
+/* ---------- Portada IA México (PortadaMx) ---------- */
+.pmx a{text-decoration:none;color:var(--tinta)}
+.pmx strong{display:block;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.pmx .pmx-sec{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-bottom:.35rem}
+.pmx .pmx-res{display:block;color:var(--suave);margin-top:.6rem;font-size:1rem;line-height:1.5}
+.pmx a:hover strong{text-decoration:underline;text-decoration-thickness:2px}
+/* B: titular + lista numerada, luego filas por sección */
+.pmx-b-top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid var(--linea)}
+.pmx-b-hero strong{font-family:var(--titulo);font-weight:900;font-size:clamp(1.7rem,4vw,2.8rem)}
+.pmx-b-lista{list-style:none;counter-reset:n;padding:0;margin:0}
+.pmx-b-lista li{counter-increment:n;display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid var(--linea);font-weight:700;line-height:1.3}
+.pmx-b-lista li::before{content:counter(n,decimal-leading-zero);font-family:var(--titulo);font-weight:900;color:var(--acento);font-size:1.3rem;line-height:1;min-width:2.2rem}
+.pmx-b-lista li.pmx-b-cab{counter-increment:none;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);border-bottom:3px solid var(--verde)}
+.pmx-b-lista li.pmx-b-cab::before{content:none}
+.pmx-b-fila{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+.pmx-b-fila h2{margin:0;font-size:1.1rem}
+.pmx-b-fila h2 a{color:var(--verde)}
+.pmx-b-fila ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pmx-b-fila li{font-weight:700;line-height:1.3}
+@media (max-width:48rem){
+  .pmx-b-top,.pmx-b-fila{grid-template-columns:1fr}
+  .pmx-b-fila ul{grid-template-columns:1fr}
+}
+
+/* Lista de sección: solo título y resumen */
+.mx-lista{list-style:none;padding:0;margin:0}
+.mx-lista li{padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+.mx-lista a{text-decoration:none;color:var(--tinta)}
+.mx-lista strong{display:block;font-size:1.3rem;font-weight:800;line-height:1.25}
+.mx-lista a:hover strong{text-decoration:underline}
+.mx-lista span{display:block;color:var(--suave);margin-top:.4rem}
+.mx-lista-corta strong{font-size:1rem}
+.mx-lista-corta .pmx-sec{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-bottom:.25rem}
