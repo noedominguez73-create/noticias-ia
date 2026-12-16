@@ -1,25 +1,33 @@
 User-agent: *
 Allow: /
+Disallow: /r/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /r/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /r/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /r/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /r/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /r/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /r/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /r/
 
 Sitemap: https://noticias-ia.com/sitemap.xml
