@@ -28,9 +28,11 @@ h1,h2,h3{font-family:var(--titulo);line-height:1.15;margin:0}
 .rg-cab{border-bottom:1px solid var(--linea)}
 .rg-cab .rg-in{display:grid;grid-template-columns:1fr auto;align-items:end;gap:.2rem 1.5rem;padding-top:1.1rem;padding-bottom:1rem}
 .rg-cab p{margin:0}
-.rg-marca{font-family:var(--titulo);font-weight:900;font-size:clamp(2.2rem,7vw,3.6rem);line-height:.95;letter-spacing:-.02em}
+.rg-marca{font-family:var(--titulo);font-weight:900;font-size:clamp(1.9rem,6vw,3.2rem);line-height:.95;letter-spacing:-.02em}
 .rg-marca a{color:var(--tinta);text-decoration:none}
 .rg-ia{color:var(--acento)}
+.rg-centro{font-size:.62em;font-weight:700;letter-spacing:0;white-space:nowrap}
+.rg-cab .rg-aviso{grid-column:1/-1;font-size:.78rem;color:var(--suave);margin-top:.25rem}
 .rg-lema{grid-column:1;color:var(--suave);font-size:.95rem}
 .rg-idiomas{grid-column:2;grid-row:1;display:flex;gap:.3rem;align-self:start}
 .rg-idiomas a{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-decoration:none;color:var(--suave);border:1px solid var(--linea);padding:.15rem .5rem}
@@ -89,7 +91,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .rg-industrial .rg-cab{background:#24292e;border:0}
 .rg-industrial .rg-marca a,.rg-industrial .rg-idiomas a[aria-current]{color:#fff}
 .rg-industrial .rg-marca{text-transform:uppercase;letter-spacing:.01em}
-.rg-industrial .rg-lema,.rg-industrial .rg-fecha{color:#c3c8cd}
+.rg-industrial .rg-lema,.rg-industrial .rg-fecha,.rg-industrial .rg-aviso{color:#c3c8cd}
 .rg-industrial .rg-idiomas a{color:#c3c8cd;border-color:#4a5157}
 .rg-industrial .rg-idiomas a[aria-current]{background:var(--acento);border-color:var(--acento)}
 .rg-industrial .rg-menu{background:#16181a;border-top:4px solid var(--acento)}
@@ -116,7 +118,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .rg-nocturna .rg-marca a{color:#fff}
 .rg-nocturna .rg-marca{font-weight:800;letter-spacing:-.04em}
 .rg-nocturna .rg-ia{color:#00c2d1}
-.rg-nocturna .rg-lema,.rg-nocturna .rg-fecha{color:#9fb0cc}
+.rg-nocturna .rg-lema,.rg-nocturna .rg-fecha,.rg-nocturna .rg-aviso{color:#9fb0cc}
 .rg-nocturna .rg-idiomas a{color:#9fb0cc;border-color:#2a3a5c}
 .rg-nocturna .rg-idiomas a[aria-current]{background:#00c2d1;color:#0d1424;border-color:#00c2d1}
 .rg-nocturna .rg-menu{background:#141e36}
@@ -148,7 +150,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 /* Querétaro: datos, cuadrícula de fondo y titulares de código */
 .rg-datos .rg-cab{background-image:linear-gradient(var(--linea) 1px,transparent 1px),linear-gradient(90deg,var(--linea) 1px,transparent 1px);background-size:22px 22px}
 .rg-datos .rg-marca{font-weight:700;letter-spacing:-.05em}
-.rg-datos .rg-ia::after{content:"_";color:var(--tinta)}
+.rg-datos .rg-centro::after{content:"_";color:var(--acento)}
 .rg-datos .rg-bloque > h2{font-weight:700;border-bottom:2px solid var(--acento)}
 .rg-datos .rg-bloque > h2::before{content:"// ";color:var(--acento)}
 .rg-datos .rg-num li::before{content:counter(n,decimal-leading-zero)}

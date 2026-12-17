@@ -12,7 +12,13 @@ export const hostDe = (r) => `${r.id}.${DOMINIO}`;
 export const prefijo = (lang) => (lang === 'es' ? '/' : `/${lang}/`);
 export const urlRegion = (r, lang) => `https://${hostDe(r)}${prefijo(lang)}`;
 export const regionDeHost = (host) => regiones.find((r) => hostDe(r) === host);
-export const nombreSitio = (r) => `IA ${r.nombre}`;
+export const nombreSitio = (r) => `${r.medio} IA del Centro`;
+// Aclaración visible en cada página: el sitio no pertenece al periódico cuyo nombre lleva.
+export const avisoIndependiente = (r) => ({
+  es: `Sitio independiente de NexusTech Hub, sin relación con ${r.medio}.`,
+  en: `An independent site by NexusTech Hub, not affiliated with ${r.medio}.`,
+  pt: `Site independente da NexusTech Hub, sem relação com ${r.medio}.`,
+});
 export { regiones, LANGS, HTML_LANG };
 
 // Enlaces absolutos: las notas viven en noticias-ia.com; estados y ciudades en mexico.noticias-ia.com.

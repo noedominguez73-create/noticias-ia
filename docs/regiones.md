@@ -1,6 +1,6 @@
 # Periódicos regionales de IA (subdominios)
 
-Diez periódicos regionales (IA Monterrey, IA Guadalajara, …) definidos en `src/data/regiones-mx.js`.
+Diez periódicos regionales («El Norte IA del Centro», «El Informador IA del Centro», …; el nombre del periódico de cada ciudad + "IA del Centro", con aviso visible de sitio independiente) definidos en `src/data/regiones-mx.js`.
 
 ## Cómo se sirven (sin proyectos de Pages extra)
 
