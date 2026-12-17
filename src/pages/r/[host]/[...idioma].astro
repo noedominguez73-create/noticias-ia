@@ -4,7 +4,7 @@
 // con una regla de reescritura. Todos los enlaces son absolutos. Sin JavaScript.
 import css from '../../../styles/region.css?raw';
 import {
-  regiones, LANGS, HTML_LANG, hostDe, urlRegion, prefijo, nombreSitio, urlNota, urlEstado, urlCiudad,
+  regiones, LANGS, HTML_LANG, hostDe, urlRegion, prefijo, nombreSitio, avisoIndependiente, urlNota, urlEstado, urlCiudad,
   notasLocales, notasNacionales, estadosDe, ciudadesDe, poblacionRegion, seccionDe, fmt, PRINCIPAL, MX,
 } from '../../../lib/regiones.js';
 import { todos } from '../../../lib/articulos.js';
@@ -17,6 +17,7 @@ export function getStaticPaths() {
 const { r, lang } = Astro.props;
 const t = r.tema;
 const sitio = nombreSitio(r);
+const aviso = avisoIndependiente(r)[lang];
 const zona = r.zona[lang];
 const locales = notasLocales(r);
 const [uno, ...resto] = locales;
@@ -70,7 +71,7 @@ const menu = [
 ];
 const estilo = `--papel:${t.papel};--tinta:${t.tinta};--acento:${t.acento};--acento-oscuro:${t.acentoOscuro};--banda:${t.banda}`;
 const jsonld = [
-  { '@context': 'https://schema.org', '@type': 'WebSite', name: sitio, url: canonical, inLanguage: HTML_LANG[lang], description: X.intro[lang],
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: sitio, url: canonical, inLanguage: HTML_LANG[lang], description: `${X.intro[lang]} ${aviso}`,
     about: estados.map((e) => ({ '@type': 'AdministrativeArea', name: `${e.nombre}, México` })),
     isPartOf: { '@type': 'WebSite', name: 'Noticias IA', url: `${PRINCIPAL}/` },
     publisher: { '@type': 'Organization', name: 'NexusTech Hub', url: `${PRINCIPAL}${RUTA_QUIENES[lang]}` } },
@@ -84,7 +85,7 @@ const jsonld = [
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{X.titulo[lang]} | {sitio}</title>
-  <meta name="description" content={X.intro[lang]} />
+  <meta name="description" content={`${X.intro[lang]} ${aviso}`} />
   <meta name="theme-color" content={t.banda} />
   <meta name="msvalidate.01" content="1003756C7225666BAF554AA7A3E00869" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -99,8 +100,9 @@ const jsonld = [
   <div class="rg-tira" aria-hidden="true"></div>
   <header class="rg-cab"><div class="rg-in">
     <p class="rg-fecha">{fecha}</p>
-    <p class="rg-marca"><a href={prefijo(lang)}><span class="rg-ia">IA</span> {r.nombre}</a></p>
+    <p class="rg-marca"><a href={prefijo(lang)}><span class="rg-medio">{r.medio}</span> <span class="rg-ia">IA</span> <span class="rg-centro">del Centro</span></a></p>
     <p class="rg-lema">{X.lema[lang]}</p>
+    <p class="rg-aviso">{aviso}</p>
     <p class="rg-idiomas" aria-label={X.idioma[lang]}>{LANGS.map((l) => (
       <a href={prefijo(l)} hreflang={HTML_LANG[l]} aria-current={l === lang ? 'true' : undefined}>{CORTO[l]}</a>
     ))}</p>
@@ -152,15 +154,15 @@ const jsonld = [
     <section id="regiones" class="rg-bloque">
       <h2>{X.otras[lang]}</h2>
       <ul class="rg-red">
-        {otras.map((o) => <li><a href={urlRegion(o, lang)}>IA {o.nombre}<small>{o.zona[lang]}</small></a></li>)}
+        {otras.map((o) => <li><a href={urlRegion(o, lang)}>{nombreSitio(o)}<small>{o.zona[lang]}</small></a></li>)}
         <li><a href={`${MX}${prefijo(lang)}`}>IA México<small>{X.todo[lang]}</small></a></li>
         <li><a href={`${PRINCIPAL}/${lang}/`}>Noticias IA<small>{X.america[lang]}</small></a></li>
       </ul>
     </section>
   </div></main>
   <footer class="rg-pie"><div class="rg-in">
-    <p class="rg-marca"><span class="rg-ia">IA</span> {r.nombre}</p>
-    <p>{X.hecho[lang]}</p>
+    <p class="rg-marca"><span class="rg-medio">{r.medio}</span> <span class="rg-ia">IA</span> <span class="rg-centro">del Centro</span></p>
+    <p>{X.hecho[lang]} {aviso}</p>
     <p><a href={`${PRINCIPAL}${RUTA_QUIENES[lang]}`}>{X.quienes[lang]}</a> · <a href={`${PRINCIPAL}${RUTA_POLITICA[lang]}`}>{X.politica[lang]}</a> · <a href={`mailto:${CORREO}`}>{CORREO}</a> · <a href="/llms.txt">llms.txt</a></p>
   </div></footer>
 </body>

@@ -1,5 +1,5 @@
 import { rutasRegion } from './_rutas.js';
-import { urlRegion, nombreSitio, notasLocales, notasNacionales, urlNotaMd, urlEstado, estadosDe, PRINCIPAL, MX } from '../../../lib/regiones.js';
+import { urlRegion, nombreSitio, avisoIndependiente, notasLocales, notasNacionales, urlNotaMd, urlEstado, estadosDe, PRINCIPAL, MX } from '../../../lib/regiones.js';
 export const getStaticPaths = rutasRegion;
 export function GET({ props: { r } }) {
   const sitio = nombreSitio(r);
@@ -10,6 +10,8 @@ export function GET({ props: { r } }) {
 > Periódico de inteligencia artificial de ${r.zona.es}, México. Artificial intelligence news for ${r.zona.en}, Mexico. Notícias de inteligência artificial de ${r.zona.pt}, México.
 
 ${sitio} es parte de Noticias IA (${PRINCIPAL}/), publicado por NexusTech Hub (Ciudad Juárez, Chihuahua, México). Portada en español (${urlRegion(r, 'es')}), inglés (${urlRegion(r, 'en')}) y portugués (${urlRegion(r, 'pt')}). Las notas completas viven en ${PRINCIPAL}; cada una tiene versión Markdown (URL terminada en .md). Contacto: noticias@noticias-ia.com.
+
+${avisoIndependiente(r).es} ${avisoIndependiente(r).en}
 
 ## Política de uso por IA
 
